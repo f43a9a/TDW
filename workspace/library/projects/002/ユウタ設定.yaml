@@ -1,0 +1,151 @@
+schema_name: "character"
+schema_version: "3.0.0"
+description: "佐藤ユウタ - 明るく社交的な大学生、カフェアルバイト"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "supporting-character"
+    - "university-student"
+    - "part-time-worker"
+    - "bridge-character"
+    - "optimistic"
+  category: "character"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "character_definition"
+  project: "風のカフェテラス"
+
+# 必須フィールド定義（キャラクター設定の本質）
+basic_info:
+  name: "佐藤 ユウタ"
+  age: 21
+  gender: "男性"
+  occupation: "大学生（経済学部3年）・カフェアルバイト"
+
+# 外見情報（基本描写は必須）
+physical:
+  physical_description: "やや高身長で細身。明るい茶髪で少しパーマがかかっている。いつも笑顔で人懐っこい印象。動作が機敏で、カフェでの作業もテキパキとこなす。話すときは身振り手振りを交えて表情豊か。"
+
+personality:
+  mbti_type: "ESFP"
+  
+  cognitive_functions: ["Se", "Fi", "Te", "Ni"]
+  
+  behavioral_patterns:
+    - "話すとき手をよく動かす"
+    - "困った客がいるとすぐに駆け寄る"
+    - "楽しいことがあると小さくガッツポーズ"
+    - "悩んでいる人を見ると放っておけない"
+    - "忙しいときは鼻歌を歌いながら作業する"
+  
+  speech_patterns:
+    - "「っすね！」「マジで？」など若者言葉を自然に使う"
+    - "関西弁は使わないが、フランクで親しみやすい話し方"
+    - "相手に合わせて敬語と友達言葉を使い分ける"
+    - "「大丈夫っす」が口癖"
+  
+  core_values:
+    - "人とのつながり"
+    - "楽しさと明るさ"
+    - "助け合いの精神"
+    - "素直さ"
+  
+  internal_conflict: "明るく振る舞っているが、将来への不安を抱えている。就職活動を控え、自分が本当にやりたいことが見つからない焦り。両親への経済的負担を感じており、アルバイトで稼がなければというプレッシャーもある。周りを明るくしようとするあまり、自分の弱さを見せられずにいる。"
+
+competencies:
+  talents_abilities:
+    - "コミュニケーション能力"
+    - "サービス精神"
+    - "場の雰囲気を読む力"
+    - "素早い作業処理能力"
+  
+  character_flaws:
+    - "深く考えずに行動しがち"
+    - "自分の問題を一人で抱え込む"
+    - "時々集中力が続かない"
+    - "断るのが苦手"
+
+background:
+  formative_experiences: "東京近郊出身の一般的な家庭で育った。高校時代はサッカー部に所属し、チームワークの大切さを学んだ。大学入学と共に一人暮らしを始め、生活費を稼ぐためにカフェでアルバイトを始めた。様々な年代の人と接する中で、人の多様性や価値観の違いを実感している。"
+  
+  social_network:
+    - name: "渡辺 美咲"
+      relationship: "カフェの常連客"
+      description: "お姉さん的存在として慕っている"
+    
+    - name: "田中 健一"
+      relationship: "カフェの常連客"
+      description: "人生の先輩として尊敬している"
+    
+    - name: "田中 マスター"
+      relationship: "アルバイト先の雇い主"
+      description: "優しい雇い主、人生について教えてくれる"
+    
+    - name: "大学の同級生たち"
+      relationship: "友人"
+      description: "就活について語り合う仲間たち"
+
+# オプションフィールド定義（詳細設定・物語機能）
+physical:
+  height: 175
+  weight: 62
+  build: "痩せ型"
+  age_appearance: "年相応の21歳"
+  hair_color: "明るい茶色"
+  hair_style: "少しパーマのかかった短髪"
+  eye_color: "茶色"
+  eye_shape: "人懐っこい印象の大きな目"
+  facial_features:
+    - "いつも笑顔"
+    - "表情が豊か"
+    - "少年らしい顔立ち"
+  
+  distinguishing_marks:
+    - "右手首にミサンガ"
+    - "左耳にピアス"
+  
+  accessories:
+    - "カジュアルな腕時計"
+    - "シンプルなネックレス"
+  
+  clothing_style: "カジュアルで動きやすい服装。仕事中はカフェの制服、プライベートではTシャツにジーンズなどラフなスタイル"
+  
+  posture: "背筋を伸ばして活発な印象"
+  gait: "軽やかで早歩き"
+  
+  gestures:
+    - "話すとき手をよく動かす"
+    - "困ったとき頭をかく"
+    - "嬉しいとき跳ねるような動作"
+  
+  voice_quality: "明るく聞き取りやすい声、少し高め"
+  scent: "爽やかな香り、コーヒーの香りが少し"
+  overall_impression: "元気で人懐っこく、誰とでもすぐに打ち解ける親しみやすさ"
+
+# 物語機能
+narrative_function:
+  typical_roles:
+    - "つなぎ役・調停者"
+    - "明るさを運ぶキャラクター"
+  
+  conflict_sources:
+    - "将来への不安"
+    - "経済的プレッシャー"
+    - "自分の弱さを見せられない性格"
+  
+  relationship_dynamics: "美咲と田中さんの間の潤滑油的な役割を果たす。年上の二人に対しては素直に甘え、彼らの心を開かせるきっかけを作る。自分も悩みを抱えているが、周りを気遣うあまりそれを隠してしまう。"
+
+# 成長・発展可能性
+development_potential:
+  character_arc: "常に明るく振る舞っていたユウタが、美咲や田中さんとの交流を通じて自分の弱さを素直に表現できるようになる。将来への不安を一人で抱え込まず、信頼できる人に相談することの大切さを学ぶ。"
+  
+  growth_challenges:
+    - "自分の弱さを受け入れる"
+    - "将来への不安との向き合い方"
+    - "他者に頼ることの学習"
+  
+  transformation_triggers:
+    - "美咲の優しい気遣い"
+    - "田中さんの人生経験に基づくアドバイス"
+    - "カフェでの温かい人間関係の実感"

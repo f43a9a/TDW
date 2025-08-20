@@ -1,0 +1,147 @@
+schema_name: "character"
+schema_version: "3.0.0"
+description: "ガイオン - 賢者の書庫を守る古代の司書長"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "mentor"
+    - "ancient-librarian"
+    - "wisdom-keeper"
+    - "fantasy-guide"
+    - "knowledge-guardian"
+  category: "character"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "character_definition"
+  project: "失われた記憶の図書館"
+
+# 必須フィールド定義（キャラクター設定の本質）
+basic_info:
+  name: "ガイオン"
+  age: 450
+  gender: "男性"
+  occupation: "賢者の書庫・司書長"
+
+# 外見情報（基本描写は必須）
+physical:
+  physical_description: "長身で威厳のある体格。深い茶色の髪に銀色の糸が混じり、知的な顔立ちに優しい眼差し。常に古風で品格のある服装を身に着けている。知恵を感じさせる深い緑色の瞳が印象的で、古い羊皮紙のような落ち着いた香りが漂う。"
+  height: 185
+  weight: 75
+  build: "標準"
+  age_appearance: "40代前半に見える（実年齢450歳）"
+  hair_color: "深い茶色に銀色混じり"
+  hair_style: "肩までの長さで後ろで軽く束ねる"
+  eye_color: "深い緑色"
+  eye_shape: "知的で優しい印象の切れ長の目"
+  facial_features:
+    - "高い鼻梁"
+    - "整った顎のライン"
+    - "思慮深い表情じわ"
+  distinguishing_marks:
+    - "額に小さな古傷"
+    - "左手薬指に古代の指輪"
+  accessories:
+    - "古代文字が刻まれた懐中時計"
+    - "司書長の証のペンダント"
+  clothing_style: "古風な長いローブに革のベルト。深い藍色や茶色を基調とした落ち着いた色合いを好む"
+  posture: "背筋が伸び、威厳のある立ち姿"
+  gait: "ゆったりとした足取りだが一歩一歩に確かさがある"
+  gestures:
+    - "話す時は両手を前で組む"
+    - "考える時は顎に手を当てる"
+    - "重要な話の前に眼鏡を外して拭く仕草"
+  voice_quality: "低く落ち着いた声で、聞く者を安心させる響き"
+  scent: "古い羊皮紙とインクの香り"
+  overall_impression: "数百年の知識と経験を内に秘めた、威厳と優しさを併せ持つ賢者の風格"
+
+personality:
+  mbti_type: "INFJ"
+  
+  cognitive_functions: ["Ni", "Fe", "Ti", "Se"]
+  
+  behavioral_patterns:
+    - "古い書物を愛撫するように丁寧に扱う"
+    - "重要な話をする時は深く息を吸ってから話し始める"
+    - "相手の本質を見抜く鋭い観察力を持つ"
+    - "一人でいる時は古代の文字を空中に描く習慣"
+    - "困難な判断の前には長い沈黙を置く"
+  
+  speech_patterns:
+    - "「時が教えてくれるでしょう」が口癖"
+    - "古風で品格のある敬語を使う"
+    - "重要な真実を語る時は声が静かになる"
+    - "「古き良き時代には」と過去を引き合いに出す"
+  
+  core_values:
+    - "知識の継承と保護"
+    - "真理への献身"
+    - "次世代への責任"
+    - "時の流れへの敬意"
+  
+  internal_conflict: "数百年間図書館を守り続けてきた使命感と、次世代に託す時期が来たという認識の間での葛藤。リアの可能性を信じつつも、彼女を危険に晒すことへの不安。過去の弟子シルヴィアの裏切りから立ち直れていない自責の念。"
+
+competencies:
+  primary_skills:
+    ancient_knowledge:
+      skill_name: "古代文献解読"
+      proficiency_level: "master"
+      description: "数千年の歴史を持つあらゆる言語と文字体系に精通"
+    
+    magical_abilities:
+      skill_name: "記憶魔法"
+      proficiency_level: "expert"
+      description: "記憶の保存・復元・共有に関する高度な魔法技術"
+    
+    guidance:
+      skill_name: "指導・メンタリング"
+      proficiency_level: "expert"
+      description: "若い世代の潜在能力を引き出し導く能力"
+  
+  secondary_skills:
+    - "図書館管理・組織化"
+    - "古代言語の翻訳"
+    - "魔法的防護の設置"
+    - "知識の体系化"
+  
+  talents_abilities:
+    - "古代文献解読"
+    - "記憶魔法"
+    - "指導・メンタリング"
+    - "図書館管理"
+    - "歴史的知識"
+  
+  character_flaws:
+    - "過度の慎重さ"
+    - "過去への執着"
+    - "他者を信頼することへの恐れ"
+    - "現代技術への疎さ"
+
+background:
+  life_events:
+    - age_period: "0-50歳"
+      event_description: "古代魔法文明の末期に生まれ、賢者たちから直接指導を受ける"
+    
+    - age_period: "51-200歳"
+      event_description: "図書館の設立に参加し、初代司書として知識保護システムを構築"
+    
+    - age_period: "201-400歳"
+      event_description: "数多くの災厄から図書館を守り、知識を次世代に継承"
+    
+    - age_period: "401-450歳"
+      event_description: "リアとの出会いまで、孤独に図書館を守り続ける"
+  
+  formative_experiences: "古代魔法文明の末期に生まれ、賢者たちから直接指導を受けた。師である大賢者の最期を看取り、知識継承の重責を背負う。古代文明の崩壊を目の当たりにし、知識保護の使命に目覚める。弟子シルヴィアの裏切りによる深い失望と自己反省。これらの経験が現在の慎重で責任感の強い性格を形成した。"
+  
+  social_network:
+    - name: "リア"
+      relationship: "弟子・後継者候補"
+      description: "記憶を失った少女。図書館の真の後継者としての可能性を秘める"
+    
+    - name: "シルヴィア・レイブン"
+      relationship: "元弟子（現在は敵対）"
+      description: "かつての愛弟子。知識への欲望に飲み込まれ道を踏み外した"
+    
+    - name: "古代の賢者たち"
+      relationship: "師匠（故人）"
+      description: "ガイオンに古代の知識と使命を託した偉大な先達たち"

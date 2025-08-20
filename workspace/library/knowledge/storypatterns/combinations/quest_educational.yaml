@@ -1,0 +1,149 @@
+# ストーリーパターン組み合わせ: Quest × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+# Case 03 並行プロットで実証済みパターン
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Educational"
+  pattern_id: "quest_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "validated_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "教訓的"  # Educational
+    validation_status: "tested"  # Case 03で検証済み
+    
+  # タグ
+  tags:
+    - "quest"
+    - "educational"
+    - "friendship"
+    - "cooperation"
+    - "growth"
+    - "team_building"
+    - "validated"
+
+# パターン概要
+concept: "仲間と共に目標を達成する過程で、真の価値は目的地ではなく旅路そのものにあることを学ぶ成長物語"
+
+central_theme: "人間関係と協力の価値、個人の成長と学習"
+
+target_message: "一人では達成できないことも、仲間との絆があれば乗り越えられる。真の宝は探し求めたものではなく、旅で得た友情と自己成長である"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "探求者たち vs 探求の障害・試練"
+    secondary: "探求者たち vs 敵対勢力"
+  
+  internal_conflict:
+    primary: "個人主義 vs 協力・依存への学習"
+    secondary: "目標達成への焦り vs プロセスを大切にする心"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "探求の動機となる問題提起と仲間との出会い"
+    pattern_role: ["【Quest】探求への召命", "【Educational】学習の必要性認識"]
+    key_events:
+      - "重要な目標・課題の提示"
+      - "仲間となる人物との出会い"
+      - "一人では困難であることの認識"
+    character_dynamics: "主人公 → 目標（興味・関心）、主人公 🤝 仲間（初期的な協力関係）"
+    conflict_state: "問題 ⚔️ 現状、個人の限界への気づき"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "協力の喜びと最初の成功体験"
+    pattern_role: ["【Quest】旅の開始と進展", "【Educational】協力の価値発見"]
+    key_events:
+      - "仲間との本格的な協力開始"
+      - "最初の障害の克服"
+      - "協力することの効果実感"
+    character_dynamics: "主人公 🤝 仲間（強化された絆）、チーム → 障害（初期的勝利）"
+    conflict_state: "チームワーク 🤝 個人の力の統合"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "協力関係の試練と内部対立"
+    pattern_role: ["【Quest】重大な障害との遭遇", "【Educational】関係性の試練"]
+    key_events:
+      - "大きな障害や強敵の出現"
+      - "仲間間の意見対立・不信"
+      - "個人主義への一時的逆戻り"
+    character_dynamics: "主人公 ⚔️ 仲間（一時的対立）、強敵 ⚔️ チーム（圧倒的劣勢）"
+    conflict_state: "内部分裂 ⚔️ 外部脅威への対応"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "関係破綻の危機と真の学習の始まり"
+    pattern_role: ["【Quest】絶望的状況", "【Educational】真の理解への転機"]
+    key_events:
+      - "仲間関係の破綻または分離"
+      - "一人での挑戦と限界の痛感"
+      - "仲間の大切さの真の理解"
+    character_dynamics: "主人公 ⚔️ 孤独（内面的危機）、主人公 → 仲間（理解と和解への意志）"
+    conflict_state: "孤立 ⚔️ 課題、真の気づき → 関係修復への意志"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の協力による目標達成と成長の完成"
+    pattern_role: ["【Quest】目標達成", "【Educational】学習の完成と新たな価値観"]
+    key_events:
+      - "仲間との和解と関係の深化"
+      - "真の協力による最終的な目標達成"
+      - "旅で得たものの価値の確認"
+    character_dynamics: "主人公 🤝 仲間（深化した絆）、チーム → 目標（真の達成）"
+    conflict_state: "調和 🤝 成長、新しい価値観 → 未来"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "成長志向だが未熟な探求者"
+  companions: "多様な能力と性格を持つ仲間たち"
+  mentor: "間接的な導き手（必要に応じて）"
+  antagonist: "協力を阻む障害・敵対者"
+
+object_types:
+  quest_object: "探し求める目標（宝物・知識・救うべき対象）"
+  bonding_items: "仲間との絆を象徴するアイテム"
+  trial_objects: "協力を試す課題・試練"
+
+location_functions:
+  starting_point: "安全な出発地点"
+  journey_stages: "協力が試される様々な場所"
+  trial_grounds: "最大の試練の場所"
+  resolution_space: "達成と和解の場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "仲間それぞれの個性と役割を明確にする"
+    - "協力の喜びと困難を両方丁寧に描く"
+    - "目標よりもプロセスの価値を重視する"
+    - "内面的成長を具体的な行動変化で表現する"
+  
+  common_pitfalls:
+    - "説教臭くなりすぎる"
+    - "仲間の関係性が浅い"
+    - "対立が一方的で解決が安易"
+    - "個人の成長が曖昧"
+  
+  success_keys:
+    - "自然で説得力のある仲間関係"
+    - "段階的で具体的な学習プロセス"
+    - "読者が共感できる普遍的テーマ"
+    - "感動的だが押し付けがましくない結末"
+
+# 参考事例
+reference_examples:
+  literary: "指輪物語（フロドとサムの友情）"
+  modern: "ONE PIECE（仲間との冒険）"
+  case_study: "Case 03: リア（研究者）とガイオン（情報屋）の協力関係"
+

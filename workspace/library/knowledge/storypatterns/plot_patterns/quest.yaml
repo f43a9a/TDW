@@ -1,0 +1,174 @@
+# 基本プロットパターン: Quest (探求)
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Quest"
+  pattern_id: "quest"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "plot_pattern"
+  category: "basic_plot"
+  
+  # 分類情報
+  classification:
+    plot_family: "Adventure"
+    complexity: "high"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "quest"
+    - "adventure"
+    - "journey"
+    - "goal_pursuit"
+    - "heroic_journey"
+    - "treasure_hunt"
+
+# プロット概要
+concept: "明確な目標や宝物を求めて主人公が困難な旅に出かけ、様々な試練を乗り越えながら最終的に目的を達成する冒険物語の基本パターン。外的な探求を通じて内的成長も遂げる"
+
+central_theme: "目標達成、困難克服、成長、発見、冒険"
+
+# 基本構造（5段階）
+basic_structure:
+  phase_1:
+    name: "召命"
+    purpose: "探求の動機と目標の設定"
+    description: "主人公が特別な使命や目標を見つけ、冒険の旅に出ることを決意"
+    key_elements:
+      - "明確な目標や宝物の提示"
+      - "探求への強い動機"
+      - "出発の決意"
+    typical_length: "10-15%"
+    
+  phase_2:
+    name: "出発"
+    purpose: "旅の始まりと初期の困難"
+    description: "実際に旅を始め、最初の困難や障害に直面し、探求の困難さを実感"
+    key_elements:
+      - "旅の実際の開始"
+      - "初期の困難や試練"
+      - "仲間との出会い"
+    typical_length: "20-25%"
+    
+  phase_3:
+    name: "試練"
+    purpose: "様々な障害と困難の克服"
+    description: "より大きな困難や敵対勢力との戦い、仲間の喪失など深刻な試練"
+    key_elements:
+      - "重大な障害や敵との戦い"
+      - "仲間の試練や犠牲"
+      - "目標達成への疑問"
+    typical_length: "25-30%"
+    
+  phase_4:
+    name: "最終試練"
+    purpose: "最も困難な試練と危機"
+    description: "目標達成直前の最大の困難、すべてを失いかける絶望的状況"
+    key_elements:
+      - "最大の敵や困難との対峙"
+      - "すべてを失いかける危機"
+      - "内的変化の必要性"
+    typical_length: "15-20%"
+    
+  phase_5:
+    name: "報酬"
+    purpose: "目標達成と帰還"
+    description: "困難を乗り越えて目標を達成し、成長した姿で故郷に帰還"
+    key_elements:
+      - "目標の達成"
+      - "内的成長の完成"
+      - "故郷への帰還"
+    typical_length: "10-15%"
+
+# 登場要素の典型
+character_archetypes:
+  hero: "探求を行う主人公・英雄"
+  mentor: "知恵や指導を与える賢者"
+  companions: "旅を共にする仲間たち"
+  guardian: "道を阻む門番や敵"
+  helper: "重要な局面で助けを与える支援者"
+  villain: "最終的な敵対者"
+
+object_types:
+  quest_object: "探求の目標となる宝物や聖杯"
+  magical_tools: "旅を助ける魔法の道具"
+  map_guide: "目的地を示す地図や手がかり"
+  obstacles: "道を阻む物理的・精神的障害"
+
+location_functions:
+  departure_point: "旅の出発地点・故郷"
+  threshold: "日常世界と冒険世界の境界"
+  wilderness: "試練が行われる未知の土地"
+  enemy_stronghold: "最終的な敵の本拠地"
+  treasure_location: "目標が隠されている場所"
+
+# 変種とバリエーション
+variations:
+  treasure_quest: "物理的な宝物を求める探求"
+  knowledge_quest: "知識や真理を求める探求"
+  rescue_quest: "人を救うための探求"
+  spiritual_quest: "精神的・宗教的目標の探求"
+  revenge_quest: "復讐や正義を求める探求"
+
+# メッセージパターンとの相性
+message_compatibility:
+  high_compatibility:
+    - "moral"
+    - "educational" 
+    - "philosophical"
+  medium_compatibility:
+    - "social"
+    - "existential"
+  creative_challenge:
+    - "paradoxical"
+    - "emotional"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "明確な構造で読者を引き込みやすい"
+    - "冒険と成長を両立できる"
+    - "様々なジャンルに応用可能"
+    - "普遍的な魅力を持つ"
+  
+  challenges:
+    - "ありふれたパターンになりやすい"
+    - "内的成長と外的冒険のバランス"
+    - "中だるみを避ける必要"
+    - "独創性を保つのが困難"
+  
+  tips:
+    - "目標設定を読者が共感できるものに"
+    - "各試練に意味と進歩を持たせる"
+    - "仲間との関係性を重視"
+    - "内的変化を外的行動で示す"
+
+# 参考事例
+classic_examples:
+  literature: "『指輪物語』、『オデュッセイア』、『ドン・キホーテ』"
+  modern: "『スター・ウォーズ』、『インディ・ジョーンズ』、『ハリー・ポッター』"
+  animation: "『となりのトトロ』、『魔女の宅急便』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "主人公が求める目標は何か？"
+    - "なぜその目標が重要なのか？"
+    - "どんな困難が待ち受けているか？"
+    - "旅を通じてどう成長するか？"
+  
+  common_pitfalls:
+    - "目標が曖昧で魅力に欠ける"
+    - "試練が単調で変化がない"
+    - "仲間が個性に欠ける"
+    - "成長が表面的"
+  
+  success_factors:
+    - "魅力的で明確な目標設定"
+    - "段階的で意味のある試練"
+    - "魅力的な仲間とその関係性"
+    - "内的・外的成長の調和"

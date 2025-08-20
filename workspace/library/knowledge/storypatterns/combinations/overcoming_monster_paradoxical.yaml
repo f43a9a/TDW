@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Paradoxical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Paradoxical"
+  pattern_id: "overcoming_monster_paradoxical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "逆説的"  # Paradoxical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "paradoxical"
+    - "moral_ambiguity"
+    - "price_of_victory"
+    - "dark_hero"
+    - "pyrrhic_victory"
+
+# パターン概要
+concept: "正義の代償と善悪の相対性を問うダークファンタジー。怪物を倒す過程で主人公自身が怪物化していく皮肉な物語"
+
+central_theme: "正義の代償、善悪の境界の曖昧さ、力の腐敗性"
+
+target_message: "正義のために戦う者も、その過程で自らが怪物となるリスクを負う。真の勝利とは何かを問いかける"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 怪物（善悪が曖昧で、互いが鏡写しのような関係性）"
+    secondary: "主人公 vs 怪物を倒すことに反対する人々"
+  
+  internal_conflict:
+    primary: "復讐心・正義感 vs 人間性を保ちたい願い（物語の核）"
+    secondary: "目的達成への渇望 vs 手段に対する倫理的疑念"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "呪いの蔓延と復讐への召命"
+    pattern_role: ["【Overcoming Monster】脅威の認識", "【Paradoxical】復讐の動機形成"]
+    key_events:
+      - "怪物による個人的な被害や喪失"
+      - "復讐への強い動機と決意"
+      - "正義と復讐の境界線の曖昧化"
+    character_dynamics: "怪物 ⚔️ 主人公（個人的恨み）、復讐心 → 主人公（動機の支配）"
+    conflict_state: "正義感 🤝 復讐心、人間性 ⚔️ 復讐への渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "非情な手段での初期成功"
+    pattern_role: ["【Overcoming Monster】力の獲得", "【Paradoxical】倫理的境界の越境"]
+    key_events:
+      - "怪物と戦うための危険な力の獲得"
+      - "怪物化した人々を「処理」する非情な行動"
+      - "目的達成のためなら手段を選ばない姿勢"
+    character_dynamics: "主人公 🤝 危険な力（禁断の調和）、主人公 ⚔️ 人間性（徐々に失われる）"
+    conflict_state: "効率 🤝 非情さ、倫理 ⚔️ 実用主義"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "怪物の正体発覚と道徳的ジレンマ"
+    pattern_role: ["【Overcoming Monster】真実の発覚", "【Paradoxical】善悪の逆転"]
+    key_events:
+      - "怪物が元々人間だった、または正当な理由があることの発覚"
+      - "自分の行動が新たな被害を生んでいる認識"
+      - "復讐の正当性への深刻な疑問"
+    character_dynamics: "真実 ⚔️ 復讐の動機（動機の崩壊）、主人公 ⚔️ 自己の行動（自己嫌悪）"
+    conflict_state: "真実 ⚔️ 思い込み、道徳的混乱 ⚔️ 確信"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "禁断の力の代償と自己の怪物化"
+    pattern_role: ["【Overcoming Monster】力の代償", "【Paradoxical】完全な逆転"]
+    key_events:
+      - "危険な力の副作用による自己の変化"
+      - "周囲の人々からの恐怖と拒絶"
+      - "自分が新たな怪物になっていることの認識"
+    character_dynamics: "主人公 🤝 怪物の力（同化の完成）、人々 ⚔️ 主人公（恐怖と拒絶）"
+    conflict_state: "力 ⚔️ 人間性（人間性の敗北）、孤立 ⚔️ 社会復帰"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "怪物打倒と自己の犠牲的結末"
+    pattern_role: ["【Overcoming Monster】怪物の撃破", "【Paradoxical】皮肉な結末"]
+    key_events:
+      - "怪物を倒すが自らも怪物となった状態"
+      - "世界を救ったが社会復帰は不可能"
+      - "真の怪物は何だったのかの皮肉な提示"
+    character_dynamics: "主人公 ⚔️ 元の怪物（両者の撃破）、社会 ⚔️ 主人公（永続的な対立）"
+    conflict_state: "勝利 ⚔️ 代償、救済 ⚔️ 孤立"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "復讐に燃える過去に傷を持つ者"
+  monster: "主人公の鏡写し、元英雄、被害者"
+  curse_bearer: "力の代償を警告する者"
+  innocent_victims: "主人公の行動の犠牲者"
+  moral_voice: "倫理的疑問を投げかける存在"
+
+object_types:
+  cursed_power: "怪物と戦うための危険な力"
+  corruption_mark: "主人公の堕落を示すシンボル"
+  humanity_anchor: "人間性を保つための重要なもの"
+
+location_functions:
+  corruption_source: "力を得るが代償を払う場所"
+  moral_crossroads: "善悪の判断を迫られる場所"
+  isolation_space: "社会から隔離される最終地点"
+  mirror_battleground: "自己と向き合う戦いの場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "善悪の境界線を徐々に曖昧にする"
+    - "主人公の変化を段階的かつ説得力を持って描く"
+    - "道徳的ジレンマを読者も感じられるように"
+    - "皮肉な結末に深い意味を込める"
+  
+  common_pitfalls:
+    - "単なるダークヒーロー物になってしまう"
+    - "道徳的メッセージが説教的すぎる"
+    - "主人公の変化が急激すぎる"
+    - "皮肉が浅く表面的"
+  
+  success_keys:
+    - "複雑で説得力のある道徳的対立"
+    - "読者を考えさせる深いテーマ"
+    - "予測できない展開と結末"
+    - "心に残る余韻のある終わり方"
+
+# 参考事例
+reference_examples:
+  literary: "白鯨（エイハブの復讐）"
+  modern: "ベルセルク（ガッツの復讐の旅）"
+  case_study: "正義の代償を描くダークヒーロー物語パターン"

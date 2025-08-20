@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Tragedy × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Existential"
+  pattern_id: "tragedy_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "存在的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "existential"
+    - "existential_despair"
+    - "authenticity_tragedy"
+    - "existential_isolation"
+    - "freedom_burden"
+
+# パターン概要
+concept: "存在的自由への過度な追求や本来性への執着が原因で、主人公が社会や他者との繋がりを拒絶し、最終的には完全な孤立と虚無感に陥り、存在の意味と他者との繋がりの重要性を悲劇的に理解する物語"
+
+central_theme: "存在的孤立、自由の重荷、本来性の執着、他者との繋がりの価値"
+
+target_message: "真の存在的自由は他者からの完全な独立ではなく、意味ある関係性の中での自己実現にある。過度な本来性の追求は孤立と虚無を生み、人間の根本的な社会性と相互依存の必要性を見失わせる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "存在的自由への執着 vs 社会的関係や責任"
+    secondary: "本来的自己の追求 vs 他者との協調や妥協"
+  
+  internal_conflict:
+    primary: "絶対的自由への渇望 vs 他者との繋がりへの渇望（物語の核）"
+    secondary: "孤立による純粋性 vs 関係による意味の創造"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "存在的自由への強い渇望と社会への違和感"
+    pattern_role: ["【Tragedy】存在的野心を持つ主人公", "【Existential】本来性への渇望"]
+    key_events:
+      - "社会的役割や他者の期待に強い違和感と抵抗感を持つ"
+      - "本来的で自由な自己でありたいという強い存在的欲望"
+      - "他者や社会の制約から完全に解放されたいという願望"
+    character_dynamics: "主人公 ⚔️ 社会的制約（存在的反発）、自由への渇望 → 孤立への動機（独立欲求）"
+    conflict_state: "存在的自由 ⚔️ 社会的制約、本来性 → 解放への渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "存在的自由の実現と孤立的自立の絶頂"
+    pattern_role: ["【Tragedy】存在的成功の絶頂", "【Existential】自由の達成"]
+    key_events:
+      - "社会的制約や他者の期待から解放され、完全に自由な存在状態"
+      - "本来的な自己でいられる充実感と存在的満足感の最高潮"
+      - "他者に依存しない独立した存在としての誇りと確信"
+    character_dynamics: "主人公 🤝 存在的自由（絶頂的充実）、独立 → 存在的確信（自立の完成）"
+    conflict_state: "自由 🤝 本来性、独立 → 存在的満足"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "孤立による空虚感と意味の欠如"
+    pattern_role: ["【Tragedy】孤立の問題露呈", "【Existential】存在的空虚の発生"]
+    key_events:
+      - "完全な自由を得たが、意味や目的を見つけられない空虚感"
+      - "他者との繋がりを失ったことで生じる孤独感と無意味感"
+      - "自由だが何をすべきかわからない、存在的不安の増大"
+    character_dynamics: "孤立 ⚔️ 意味への渇望（空虚感の発生）、自由 ⚔️ 無目的感（存在的迷い）"
+    conflict_state: "自由 ⚔️ 意味の欠如、独立 ⚔️ 孤独感"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な存在的孤立と虚無感の絶頂"
+    pattern_role: ["【Tragedy】悲劇的破滅", "【Existential】存在的絶望の極限"]
+    key_events:
+      - "他者との全ての繋がりを失い、完全に孤立した存在状態"
+      - "自由を得たが、それが虚無と無意味さしかもたらさないことを実感"
+      - "存在することの意味を完全に見失った絶望的な虚無状態"
+    character_dynamics: "完全孤立 ⚔️ 存在意義（最深の虚無）、自由 ⚔️ 意味への絶望（存在的危機）"
+    conflict_state: "虚無 ⚔️ 存在への意志、孤立 ⚔️ 繋がりへの渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "他者との繋がりの価値理解と存在的受容"
+    pattern_role: ["【Tragedy】悲劇的カタルシス", "【Existential】存在的調和の発見"]
+    key_events:
+      - "他者との関係の中でこそ意味が生まれることを悲劇的に理解"
+      - "完全な自由ではなく、関係性の中での自己実現が真の道だと悟る"
+      - "孤立から脱却するか、存在的教訓を残して悲劇的に終わる"
+    character_dynamics: "主人公 🤝 関係性の価値（存在的知恵）、繋がり → 意味の創造（存在的カタルシス）"
+    conflict_state: "関係性 🤝 存在的意味（悲劇的調和）、受容 → 存在的平和"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "存在的自由を強く求めるが孤立しやすい個人主義者"
+  social_anchor: "社会的繋がりや関係性の価値を体現する人物"
+  freedom_enabler: "主人公の孤立を助長する絶対的自由の提唱者"
+  connection_seeker: "主人公との繋がりを求め続ける愛情深い人物"
+  existential_mirror: "主人公の存在的ジレンマを映し出す同じ道を歩む人物"
+
+object_types:
+  isolation_symbols: "孤立と独立を象徴する物や環境"
+  connection_artifacts: "失われた人間関係や繋がりの証"
+  meaning_void: "存在的空虚と意味の欠如を表すシンボル"
+
+location_functions:
+  freedom_wilderness: "完全な自由と孤立が可能な荒野"
+  abandoned_society: "主人公が去った社会的共同体"
+  isolation_chamber: "存在的孤立と虚無感に支配された空間"
+  reconnection_bridge: "他者との繋がりを回復する関係の橋"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "存在的自由の魅力と危険性を両面的に描く"
+    - "孤立の過程を段階的かつ説得力ある形で表現"
+    - "他者との繋がりの価値を深く感動的に描写"
+    - "存在的教訓を希望と共に提示"
+  
+  common_pitfalls:
+    - "自由や個人主義を一方的に否定する"
+    - "主人公の孤立が極端すぎて非現実的"
+    - "存在主義が抽象的で理解困難"
+    - "結末が絶望的で建設的教訓がない"
+  
+  success_keys:
+    - "読者が共感できる存在的欲求の描写"
+    - "自由と孤立の微妙な関係性の探求"
+    - "人間関係の意味を深く洞察"
+    - "存在的知恵への感動的到達"
+
+# 参考事例
+reference_examples:
+  literary: "カミュ『異邦人』の極端版（孤立による存在的破綻）"
+  modern: "『イントゥ・ザ・ワイルド』（自由追求による孤立と悲劇）"
+  case_study: "存在的自由への執着により孤立と虚無に陥り、関係性の価値を悲劇的に理解する存在的成熟物語パターン"

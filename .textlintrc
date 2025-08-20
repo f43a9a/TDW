@@ -1,0 +1,15 @@
+{
+  "plugins": ["@gyugyu/textlint-plugin-yaml"],
+  "filters": {},
+  "rules": {
+    "preset-ja-spacing": true,
+    "preset-ja-technical-writing": {
+      "no-exclamation-question-mark": false,
+      "no-doubled-joshi": true,
+      "ja-no-weak-phrase": true,
+      "ja-no-successive-word": true,
+      "ja-no-redundant-expression": true,
+      "ja-no-mixed-period": false
+    }
+  }
+}

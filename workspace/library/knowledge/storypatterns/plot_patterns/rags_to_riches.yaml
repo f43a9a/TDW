@@ -1,0 +1,174 @@
+# 基本プロットパターン: Rags to Riches (立身出世)
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches"
+  pattern_id: "rags_to_riches"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "plot_pattern"
+  category: "basic_plot"
+  
+  # 分類情報
+  classification:
+    plot_family: "Achievement"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "success"
+    - "transformation"
+    - "achievement"
+    - "social_mobility"
+    - "personal_growth"
+
+# プロット概要
+concept: "貧困や劣悪な状況から始まった主人公が、才能の発見、努力、運、または特別な出会いによって成功や富、地位を獲得し、社会的に上昇する物語の基本パターン。外的成功と内的成長が連動する"
+
+central_theme: "向上心、才能の開花、努力の報酬、社会的上昇、自己実現"
+
+# 基本構造（5段階）
+basic_structure:
+  phase_1:
+    name: "初期の困窮"
+    purpose: "劣悪な状況と向上への渇望"
+    description: "主人公が貧困や低い地位、困難な環境に置かれており、より良い人生への憧れを抱く"
+    key_elements:
+      - "貧困や困難な初期状況"
+      - "潜在的な才能や特質の暗示"
+      - "より良い生活への渇望"
+    typical_length: "15-20%"
+    
+  phase_2:
+    name: "召命"
+    purpose: "機会の発見と才能の発露"
+    description: "特別な機会や出会いにより、主人公の才能や可能性が発見される"
+    key_elements:
+      - "才能や能力の発見"
+      - "特別な機会の出現"
+      - "成功への第一歩"
+    typical_length: "20-25%"
+    
+  phase_3:
+    name: "脱出"
+    purpose: "困難からの脱出と初期成功"
+    description: "才能を活かして困難な状況から脱出し、社会的地位の向上を始める"
+    key_elements:
+      - "困難な状況からの脱出"
+      - "初期の成功体験"
+      - "新しい世界への適応"
+    typical_length: "25-30%"
+    
+  phase_4:
+    name: "最初の危機"
+    purpose: "挫折と試練による成長"
+    description: "成功の過程で大きな挫折や試練に直面し、真の成長が試される"
+    key_elements:
+      - "重大な挫折や失敗"
+      - "内的成長の必要性"
+      - "価値観の見直し"
+    typical_length: "15-20%"
+    
+  phase_5:
+    name: "最終的成功"
+    purpose: "真の成功と成熟の達成"
+    description: "試練を乗り越えて真の成功を達成し、人格的にも成熟した存在となる"
+    key_elements:
+      - "真の成功の達成"
+      - "人格的成熟の完成"
+      - "社会への貢献"
+    typical_length: "10-15%"
+
+# 登場要素の典型
+character_archetypes:
+  protagonist: "才能を秘めた貧しい主人公"
+  mentor: "才能を見抜き指導する恩師"
+  benefactor: "機会や支援を提供する援助者"
+  rival: "競争相手や同じ道を歩む者"
+  gatekeeper: "成功への道を阻む既得権益者"
+  transformed_self: "成功を達成した新しい自己"
+
+object_types:
+  hidden_talent: "主人公の秘められた才能や能力"
+  opportunity: "成功への扉となる機会"
+  achievement_symbol: "成功を象徴する地位や富"
+  growth_catalyst: "成長を促す試練や経験"
+
+location_functions:
+  humble_origin: "主人公の貧しい出身地"
+  opportunity_space: "才能が発見される場"
+  success_arena: "成功を競う舞台"
+  trial_ground: "試練が待ち受ける場"
+  achievement_palace: "成功を達成した新しい居場所"
+
+# 変種とバリエーション
+variations:
+  material_success: "物質的な富や地位の獲得"
+  artistic_recognition: "芸術的才能による名声"
+  intellectual_achievement: "学問的成功や発見"
+  social_leadership: "社会的影響力の獲得"
+  spiritual_elevation: "精神的・道徳的向上"
+
+# メッセージパターンとの相性
+message_compatibility:
+  high_compatibility:
+    - "educational"
+    - "social"
+    - "emotional"
+  medium_compatibility:
+    - "moral"
+    - "philosophical"
+  creative_challenge:
+    - "paradoxical"
+    - "existential"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "普遍的な憧れとしての魅力"
+    - "明確な成長軌道"
+    - "社会的メッセージの組み込み可能"
+    - "読者の共感を得やすい"
+  
+  challenges:
+    - "単純な成功物語に陥りやすい"
+    - "物質主義的になる危険"
+    - "試練の設定が重要"
+    - "内的成長と外的成功のバランス"
+  
+  tips:
+    - "才能発見の瞬間を印象的に描く"
+    - "成功の代償や責任も描く"
+    - "支援者との関係を大切に"
+    - "謙虚さと感謝の気持ちを保つ"
+
+# 参考事例
+classic_examples:
+  literature: "『シンデレラ』、『ディケンズの小説群』、『アラジン』"
+  modern: "『ロッキー』、『ブリジット・ジョーンズの日記』、『スラムドッグ・ミリオネア』"
+  biography: "『スティーブ・ジョブズ』、『オプラ・ウィンフリーの伝記』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "主人公の初期状況はどの程度困難か？"
+    - "どんな才能や特質を持っているか？"
+    - "成功への転機は何か？"
+    - "どんな試練が成長を促すか？"
+  
+  common_pitfalls:
+    - "成功が偶然や運に依存しすぎる"
+    - "努力の過程が描かれない"
+    - "成功後の責任や課題を無視"
+    - "物質的成功のみに焦点"
+  
+  success_factors:
+    - "魅力的で共感できる初期状況"
+    - "説得力のある才能と努力の描写"
+    - "意味のある試練と成長"
+    - "成功の意味と価値の深い探求"

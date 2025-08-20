@@ -1,0 +1,490 @@
+# キャラクター設定スキーマ
+# 小説、物語作成時のキャラクター定義用
+# v3.0.0: 必須/オプション再分類・外見要素大幅拡張
+
+schema_name: "character"
+schema_version: "3.0.0"
+description: "小説・物語のキャラクター設定定義（設定重視・物語機能分離版）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "character"
+    - "fiction"
+    - "creative-writing"
+    - "mbti"
+    - "psychology"
+  category: "narrative"
+  last_updated: "2025-01-15"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "romance"
+    - "drama"
+    - "mystery"
+    - "fantasy"
+    - "slice-of-life"
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "novel"
+    - "short-story"
+    - "screenplay"
+    - "game-scenario"
+  required_knowledge:
+    - "基本的な文学理論"
+    - "MBTI理論の理解"
+    - "心理学的性格分類"
+  character_complexity: "high"
+  related_schemas:
+    - "plot"
+    - "worldview" 
+    - "location"
+    - "writing_style"
+
+# テスト設定
+test_file: ["test_schema.py", "test_textlint.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/character_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ overview_schema.yaml - 作品の基本設計
+     → 作品のテーマ・価値観とキャラクターの内的葛藤を連動させる
+     → ジャンルに応じたキャラクタータイプを選択
+  
+  【後続スキーマでの活用注意事項】
+  ⚠️  plot_schema.yaml作成時は必ずこのキャラクター設定を参照
+     → internal_conflict（内的葛藤）をプロット転換点に活用
+     → behavioral_patterns（行動パターン）を物語展開に反映
+  
+  ⚠️  scene_schema.yaml作成時は以下の要素を必ず具体化
+     → speech_patterns（口癖・語調）を台詞に反映
+     → behavioral_patterns（行動の癖）を描写に含める
+     → internal_conflict（内的葛藤）を心理描写に活用
+     → MBTI認知機能に基づく思考・反応パターンを考慮
+
+# 作成ガイダンス
+guidance: |
+  魅力的で一貫したキャラクター設定を作成してください。
+  MBTI性格タイプを活用し、内的葛藤を明確に設定することで
+  読者に共感される深みのあるキャラクターを目指してください。
+  行動傾向・口癖・価値観の一貫性を重視し、
+  形成的体験が現在の性格にどう影響しているかを意識して設定してください。  
+  必須項目でキャラクターの本質を定義し、オプション項目で物語展開要素を補完してください。
+
+# 必須フィールド定義（キャラクター設定の本質）
+required_fields:
+  basic_info:
+    name:
+      type: "string"
+      min_length: 1
+      max_length: 50
+      description: "キャラクターの名前"
+      examples: 
+        - "田中 花子"
+        - "佐藤 健太"
+        - "鈴木 あかり"
+      
+    age:
+      type: "integer"
+      min_value: 0
+      max_value: 10000
+      description: "キャラクターの年齢"
+      examples:
+        - 25
+        - 17
+        - 42
+        - 450
+      
+    gender:
+      type: "string"
+      allowed_values: ["男性", "女性", "その他", "未設定"]
+      description: "キャラクターの性別"
+      examples:
+        - "女性"
+        - "男性"
+        - "その他"
+      
+    occupation:
+      type: "string"
+      min_length: 2
+      max_length: 100
+      description: "職業・身分"
+      examples:
+        - "看護師"
+        - "高校生"
+        - "会社員"
+
+  # 外見情報（基本描写は必須）
+  physical:
+    physical_description:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "外見的特徴（読者の視覚的イメージ形成要素）"
+      examples:
+        - "黒い髪をひとつに結んでいることが多い。笑顔が印象的で、患者からも慕われる。"
+        - "細身で長身。眼鏡をかけており、いつも本を手にしている。物静かな印象を与える。"
+        - "がっちりした体型で手が大きい。作業着姿が板についており、職人らしい風格がある。"
+
+  personality:
+    mbti_type:
+      type: "string"
+      pattern: "^[EI][SN][TF][JP]$"
+      description: "MBTI性格タイプ（キャラクターアーキタイプの心理学的基盤）"
+      examples:
+        - "ESFJ"  # 看護師タイプ - 外向・感覚・感情・判断
+        - "INFP"  # 作家志望タイプ - 内向・直観・感情・知覚
+        - "ISTJ"  # 職人タイプ - 内向・感覚・思考・判断
+    
+    cognitive_functions:
+      type: "array"
+      min_items: 4
+      max_items: 4
+      item_type: "string"
+      description: "認知機能スタック（主機能から劣等機能まで。MBTIタイプの深層構造）"
+      examples:
+        - ["Fe", "Si", "Ne", "Ti"]  # ESFJ: 外向的感情→内向的感覚→外向的直観→内向的思考
+        - ["Fi", "Ne", "Si", "Te"]  # INFP: 内向的感情→外向的直観→内向的感覚→外向的思考
+        - ["Si", "Te", "Fi", "Ne"]  # ISTJ: 内向的感覚→外向的思考→内向的感情→外向的直観
+    
+    behavioral_patterns:
+      type: "array"
+      min_items: 3
+      max_items: 6
+      item_type: "string"
+      description: "行動傾向・習慣（キャラクターの外的表現）"
+      examples:
+        - ["人の話を聞く時は身を乗り出す", "困った人がいると放っておけない", "疲れた時は温かい飲み物を飲む"]
+        - ["考え事をする時は髪をいじる", "一人でいる時間を大切にする", "好きな本は何度も読み返す"]
+        - ["作業前に道具の点検を欠かさない", "決めた時間は必ず守る", "手先で何かを触りながら考える"]
+    
+    speech_patterns:
+      type: "array"
+      min_items: 2
+      max_items: 5
+      item_type: "string"
+      description: "口癖・言語的特徴（ダイアローグの個性化要素）"
+      examples:
+        - ["「大丈夫ですか？」が口癖", "敬語を崩さない", "相手の名前をよく呼ぶ"]
+        - ["「うーん...」と考え込む", "比喩表現を多用する", "小声でつぶやく癖"]
+        - ["「そうだな」で返答を始める", "関西弁が時々出る", "専門用語を使いがち"]
+      
+    core_values:
+      type: "array"
+      min_items: 2
+      max_items: 4
+      item_type: "string"
+      description: "価値体系（キャラクターの動機的基盤）"
+      examples:
+        - ["利他主義", "責任感", "調和"]
+        - ["真正性", "創造性", "個人の成長"]
+        - ["伝統尊重", "職人気質", "継続性"]
+      
+    internal_conflict:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "内的葛藤（キャラクターアークの原動力）"
+      examples:
+        - "患者のために尽くしたい気持ちと、自分の人生も大切にしたいという欲求の間での葛藤。職業倫理と個人的な幸福の両立への悩み。"
+        - "世間に認められたい承認欲求と、純粋な創作への想いとの間の矛盾。商業的成功と芸術的価値のバランスに苦しむ。"
+        - "伝統を守りたい気持ちと時代の変化に適応しなければならない現実の間での板挟み。古き良きものを残しつつ革新する難しさ。"
+
+  # 能力・弱点（キャラクターの本質的特徴）
+  competencies:
+    talents_abilities:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string"
+      description: "才能・技能（キャラクターの強みとなる能力）"
+      examples:
+        - ["医療知識", "英語", "ピアノ"]
+        - ["文章執筆", "速読", "語学（英・仏）"]
+        - ["金属加工", "設計図作成", "機械修理"]
+      
+    character_flaws:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string" 
+      description: "欠陥・弱点（キャラクターの人間的な不完全さ）"
+      examples:
+        - ["高所恐怖症", "お酒が弱い"]
+        - ["人前で話すこと", "運動全般"]
+        - ["ITスキル", "整理整頓"]
+
+  background:
+    formative_experiences:
+      type: "string"
+      min_length: 100
+      max_length: 1000
+      description: "形成的体験（キャラクターの現在を規定する過去の出来事群）"
+      examples:
+        - "地方都市の医師の家庭に生まれ、幼い頃から病院の雰囲気に慣れ親しんだ。高校時代に祖母の看病を通じて看護の重要性を実感し、看護師を志した。"
+        - "都内のサラリーマン家庭で育つ。中学時代に学校図書館で出会った海外文学に魅了され、大学では文学部に進学。卒業後は出版社で働きながら小説を書いている。"
+        - "代々続く町工場の三代目。幼い頃から工場で遊び、ものづくりの楽しさを知って育った。大学で機械工学を学び、家業を継いだ後は伝統技術の保存と革新に取り組んでいる。"
+      
+    social_network:
+      type: "array"
+      min_items: 0
+      max_items: 10
+      description: "社会的ネットワーク（キャラクターの関係性生態系）"
+      examples:
+        - - name: "田中 一郎"
+            relationship: "父"
+            description: "開業医。娘の選択を応援している"
+          - name: "佐藤 美咲"
+            relationship: "親友"
+            description: "同期の看護師。お互い励まし合う仲"
+        - - name: "山田 太郎"
+            relationship: "兄"
+            description: "大手商社勤務。弟の芸術活動を理解してくれない"
+          - name: "鈴木 恵子"
+            relationship: "恋人"
+            description: "同じ出版社の編集者。お互いの夢を支え合っている"
+        - - name: "工藤 幸助"
+            relationship: "祖父"
+            description: "工場創業者。厳格だが孫の革新的な取り組みを見守っている"
+          - name: "中村 健"
+            relationship: "工場従業員"
+            description: "ベテラン職人。伝統技術の継承者として頼れる存在"
+
+# オプションフィールド定義（物語展開・詳細設定）
+optional_fields:
+  # 詳細な外見情報
+  physical:
+    # 身体測定値・基本情報
+    height:
+      type: "integer"
+      min_value: 100
+      max_value: 250
+      description: "身長（cm）"
+      examples: [165, 178, 152]
+    
+    weight:
+      type: "integer"
+      min_value: 30
+      max_value: 200
+      description: "体重（kg）"
+      examples: [55, 72, 48]
+    
+    build:
+      type: "string"
+      allowed_values: ["痩せ型", "標準", "筋肉質", "ぽっちゃり", "がっちり", "華奢", "均整"]
+      description: "体型・体格"
+      examples: ["筋肉質", "華奢", "がっちり"]
+    
+    age_appearance:
+      type: "string"
+      max_length: 100
+      description: "見た目年齢・年齢印象"
+      examples:
+        - "実年齢より若く見える"
+        - "年相応"
+        - "落ち着いて見える"
+
+    # 顔・頭部の特徴
+    hair_color:
+      type: "string"
+      max_length: 50
+      description: "髪の色"
+      examples: ["黒", "茶色", "金髪", "赤毛", "白髪混じり", "染めた青"]
+    
+    hair_style:
+      type: "string"
+      max_length: 100
+      description: "髪型・髪質"
+      examples:
+        - "ショートカット、くせ毛"
+        - "ロングヘア、ストレート"
+        - "ツーブロック"
+        - "ポニーテール"
+    
+    eye_color:
+      type: "string"
+      max_length: 50
+      description: "瞳の色"
+      examples: ["黒", "茶色", "青", "緑", "灰色", "琥珀色"]
+    
+    eye_shape:
+      type: "string"
+      max_length: 100
+      description: "目の形・印象"
+      examples:
+        - "切れ長の目"
+        - "大きくて丸い目"
+        - "垂れ目で優しい印象"
+        - "鋭い眼光"
+    
+    facial_features:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "顔の特徴的な部分"
+      examples:
+        - ["高い鼻梁", "薄い唇", "えくぼ"]
+        - ["そばかす", "八重歯", "太い眉"]
+        - ["面長", "丸顔", "ほうれい線"]
+
+    # 特徴的な外見要素
+    distinguishing_marks:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "特徴的な印・傷跡・ほくろなど"
+      examples:
+        - ["左頬に小さな傷跡", "首筋にほくろ"]
+        - ["右手にタトゥー", "眉間に縦じわ"]
+        - ["笑うと目尻にしわ", "手術跡"]
+    
+    accessories:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "常に身に着けているアクセサリー・小物"
+      examples:
+        - ["黒縁メガネ", "シルバーのピアス"]
+        - ["腕時計", "指輪", "ネックレス"]
+        - ["カチューシャ", "リストバンド"]
+    
+    clothing_style:
+      type: "string"
+      max_length: 200
+      description: "服装の傾向・ファッションスタイル"
+      examples:
+        - "カジュアルでラフな格好を好む。ジーンズとTシャツが定番"
+        - "きちんとしたスーツ姿が多い。ネクタイの色にこだわりがある"
+        - "ゴスロリファッション。黒を基調とした服装"
+
+    # 身体的な動き・仕草
+    posture:
+      type: "string"
+      max_length: 100
+      description: "姿勢・立ち振る舞い"
+      examples:
+        - "背筋がピンと伸びている"
+        - "やや猫背気味"
+        - "胸を張って堂々としている"
+    
+    gait:
+      type: "string"
+      max_length: 100
+      description: "歩き方・動作の特徴"
+      examples:
+        - "早足で颯爽と歩く"
+        - "ゆったりとした歩調"
+        - "少し内股気味"
+    
+    gestures:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "特徴的なジェスチャー・仕草"
+      examples:
+        - ["話すときに手振りが大きい", "考えるとき顎に手を当てる"]
+        - ["緊張すると髪を触る", "笑うとき口元を隠す"]
+        - ["腕を組む癖", "メガネを直す仕草"]
+
+    # 感覚的印象
+    voice_quality:
+      type: "string"
+      max_length: 100
+      description: "声質・話し方の特徴"
+      examples:
+        - "低くて落ち着いた声"
+        - "高めで明るい声質"
+        - "ハスキーボイス"
+    
+    scent:
+      type: "string"
+      max_length: 100
+      description: "香り・匂いの印象"
+      examples:
+        - "かすかに香水の香り"
+        - "石鹸の清潔な匂い"
+        - "タバコの匂いが少し"
+    
+    overall_impression:
+      type: "string"
+      max_length: 200
+      description: "全体的な印象・オーラ"
+      examples:
+        - "清潔感があり、きちんとした印象を与える"
+        - "親しみやすく温かい雰囲気"
+        - "クールで近寄りがたい雰囲気"
+  
+  # 物語機能（必須から移動）
+  narrative_function:
+    typical_roles:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      item_type: "string"
+      description: "物語で果たす典型的な役割（主人公、メンター、敵対者、相棒、トリックスター等）"
+      examples:
+        - ["主人公", "成長型ヒーロー"]
+        - ["メンター", "知恵の授与者"]
+        - ["影の存在", "内的対立の投影"]
+    
+    conflict_sources:
+      type: "array"
+      min_items: 1
+      max_items: 4
+      item_type: "string"
+      description: "このキャラクターが生み出す・巻き込まれる対立の源泉"
+      examples:
+        - ["価値観の衝突", "世代間の対立"]
+        - ["理想と現実のギャップ", "自己矛盾"]
+        - ["過去のトラウマ", "復讐心"]
+    
+    relationship_dynamics:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "他キャラクターとの関係性パターン（対立・協調・変化の軸）"
+      examples:
+        - "初期は対立関係にあるが、共通の目的を通じて理解し合う。最終的には最も信頼できるパートナーとなる。"
+        - "表面的には協力関係を装うが、根底では価値観が異なる。クライマックスで真の対立が明らかになる。"
+        - "師弟関係から始まり、やがて対等な関係へ。最終的には弟子が師を超える成長を遂げる。"
+
+  # 成長・発展可能性
+  development_potential:
+    character_arc:
+      type: "string"
+      min_length: 50
+      max_length: 500
+      description: "キャラクターアーク（物語を通じた変化・成長の軌跡）"
+      examples:
+        - "自己犠牲的な献身から自己肯定へ。他者を救うことで自分も救われることを学び、バランスの取れた人生観を獲得する。"
+        - "理想主義から現実的理想主義へ。挫折を経験しながらも、妥協ではなく実現可能な理想を追求する道を見出す。"
+        - "伝統の守護者から革新的継承者へ。古きを守るだけでなく、新しい価値を創造することの重要性に目覚める。"
+    
+    growth_challenges:
+      type: "array"
+      min_items: 2
+      max_items: 4
+      item_type: "string"
+      description: "成長のために乗り越えるべき課題・試練"
+      examples:
+        - ["自己の限界を認める勇気", "他者への依存を受け入れる"]
+        - ["完璧主義からの脱却", "失敗を恐れない心"]
+        - ["過去との決別", "新しい価値観の受容"]
+    
+    transformation_triggers:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      item_type: "string"
+      description: "キャラクターが大きく変化するきっかけとなる出来事・気づき"
+      examples:
+        - ["大切な人の喪失", "予期せぬ裏切り", "自己の限界への直面"]
+        - ["新たな出会い", "価値観の転換点", "隠された真実の発見"]
+        - ["重大な選択の瞬間", "取り返しのつかない失敗", "奇跡的な成功体験"]

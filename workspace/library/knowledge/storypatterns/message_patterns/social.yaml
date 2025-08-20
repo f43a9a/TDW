@@ -1,0 +1,201 @@
+# 基本メッセージパターン: Social (社会的)
+# TDWストーリーパターン体系
+
+# メタデータ
+metadata:
+  pattern_name: "Social"
+  pattern_id: "social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "message_pattern"
+  category: "basic_message"
+  
+  # 分類情報
+  classification:
+    message_family: "Community-focused"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "social"
+    - "community"
+    - "society"
+    - "relationships"
+    - "collective_action"
+    - "social_change"
+
+# メッセージ概要
+concept: "人間関係、共同体、社会システムの重要性を伝える物語メッセージ。個人と社会の相互作用、協力の力、社会的責任、集団の中での個人の役割などを通じて、より良い社会の実現を促す"
+
+central_theme: "社会的絆、協力の力、共同体の価値、社会的責任、相互依存"
+
+# 基本要素
+core_elements:
+  community_connection:
+    description: "個人と共同体の密接な関係性"
+    purpose: "社会的絆の重要性を示す"
+    examples:
+      - "隣人との助け合い"
+      - "地域コミュニティの結束"
+      - "世代を超えた絆"
+  
+  collective_action:
+    description: "協力によって達成される目標"
+    purpose: "団結の力と効果を証明"
+    examples:
+      - "社会問題の共同解決"
+      - "災害時の相互支援"
+      - "共通目標への協力"
+  
+  social_responsibility:
+    description: "社会に対する個人の義務と責任"
+    purpose: "社会的意識の向上を促す"
+    examples:
+      - "環境保護への参加"
+      - "弱者への支援"
+      - "社会的不正義への対抗"
+
+# メッセージ伝達の仕組み
+delivery_mechanisms:
+  individual_transformation:
+    description: "個人の変化が社会に与える影響"
+    function: "一人一人の行動の社会的意義を示す"
+    
+  community_healing:
+    description: "分裂した共同体の修復過程"
+    function: "対話と理解による社会的結束の回復"
+    
+  collective_empowerment:
+    description: "協力による問題解決や目標達成"
+    function: "団結の力と可能性の実証"
+    
+  social_awareness:
+    description: "社会問題への認識と理解の深化"
+    function: "社会的課題への関心と行動の促進"
+
+# 社会的テーマの領域
+social_themes:
+  interpersonal_relationships:
+    - "家族の絆と責任"
+    - "友情と信頼関係"
+    - "恋愛と結婚の社会的意味"
+    - "世代間の理解と継承"
+  
+  community_dynamics:
+    - "地域社会の結束"
+    - "文化的多様性の受容"
+    - "伝統の継承と革新"
+    - "地域問題の共同解決"
+  
+  social_justice:
+    - "平等と公正の追求"
+    - "差別や偏見の克服"
+    - "権利の保護と拡大"
+    - "社会的弱者への支援"
+  
+  collective_challenges:
+    - "環境問題への取り組み"
+    - "経済格差の解消"
+    - "教育機会の平等化"
+    - "平和と安全の確保"
+
+# プロットパターンとの相性
+plot_compatibility:
+  high_compatibility:
+    - "comedy": "社会的調和の回復"
+    - "rebirth": "社会的統合による再生"
+    - "overcoming_the_monster": "共同での脅威への対処"
+  
+  medium_compatibility:
+    - "quest": "社会的使命の探求"
+    - "voyage_and_return": "社会的視野の拡大"
+  
+  creative_challenge:
+    - "rags_to_riches": "社会貢献を伴う成功"
+    - "tragedy": "社会的孤立の危険性"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "読者の社会的意識向上"
+    - "現実的な社会問題の扱い"
+    - "協力の具体的効果の示示"
+    - "共感と連帯感の促進"
+  
+  challenges:
+    - "説教臭さの回避"
+    - "複雑な社会問題の適切な描写"
+    - "個人と集団のバランス"
+    - "特定のイデオロギーの押し付け回避"
+  
+  effective_techniques:
+    - "具体的な人間関係の描写"
+    - "小さな行動の大きな影響の表現"
+    - "多様な視点からの問題提示"
+    - "解決策の具体的な示唆"
+
+# 避けるべき落とし穴
+common_pitfalls:
+  oversimplification: "複雑な社会問題の単純化"
+  ideological_bias: "特定の政治的立場の押し付け"
+  unrealistic_solutions: "非現実的な社会問題解決"
+  individual_neglect: "個人の価値や権利の軽視"
+  cultural_insensitivity: "文化的多様性への配慮不足"
+
+# 成功要因
+success_factors:
+  authentic_relationships: "リアルで深い人間関係の描写"
+  balanced_perspective: "多角的で公平な社会問題の提示"
+  practical_solutions: "現実的で実行可能な解決策の示唆"
+  emotional_connection: "読者の感情に訴える社会的絆"
+  hope_and_agency: "希望と行動の可能性の提示"
+
+# 社会的メッセージの手法
+social_techniques:
+  micro_to_macro:
+    description: "個人の小さな行動から社会全体への影響"
+    effect: "行動の社会的意義を実感させる"
+    
+  diversity_celebration:
+    description: "多様性の価値と美しさの表現"
+    effect: "包摂的な社会への意識向上"
+    
+  conflict_resolution:
+    description: "対立する立場の理解と和解"
+    effect: "対話と協調の重要性を示す"
+    
+  empowerment_narrative:
+    description: "弱い立場の人々の力の発見"
+    effect: "社会参加と自己実現の促進"
+
+# 応用例と参考事例
+example_applications:
+  community_stories: "『となりのトトロ』『サマーウォーズ』"
+  social_justice: "『アラバマ物語』『風が吹くとき』"
+  multicultural: "『ズートピア』『リメンバー・ミー』"
+  environmental: "『もののけ姫』『ウォーリー』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "どんな社会的課題を扱いたいか？"
+    - "個人と社会の関係をどう描くか？"
+    - "協力や連帯をどう表現するか？"
+    - "読者にどんな社会的行動を促したいか？"
+  
+  development_process:
+    1. "扱う社会的テーマの特定"
+    2. "関連する人間関係の設計"
+    3. "問題の具体的表現方法の検討"
+    4. "協力や解決の道筋の構築"
+    5. "読者への行動促進メッセージの組み込み"
+  
+  evaluation_criteria:
+    - "社会問題の適切な理解"
+    - "人間関係の真実性"
+    - "解決策の現実性"
+    - "メッセージの押し付けがましさの回避"
+    - "多様な視点への配慮"

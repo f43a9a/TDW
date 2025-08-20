@@ -1,0 +1,66 @@
+schema_name: "story_overview"
+schema_version: "1.0.0"
+description: "テスト小説：知識の探求者の成長物語"
+
+# 作品の基本コンセプト
+core_concept:
+  title: "失われた記憶の図書館"
+  genre: "ファンタジー・冒険小説"
+  logline: "記憶を失った若い司書が、消失した古代図書館の謎を解き明かしながら自分の使命と世界の真理を発見する物語"
+  target_audience: "young-adult"
+  estimated_length: "novella"
+
+# ストーリーパターン設定
+story_pattern:
+  primary_plot: "quest"
+  message_pattern: "educational"
+  pattern_reasoning: "主人公が知識と自己理解を求める旅を通じて成長する物語。教育的メッセージにより、学習と発見の価値を読者に伝える"
+  
+# コアテーマ
+thematic_foundation:
+  central_theme: "知識の探求と自己発見"
+  secondary_themes:
+    - "記憶と アイデンティティの関係"
+    - "真の知識とは何か"
+    - "過去と現在を繋ぐもの"
+  message: "真の学びは外部の知識を得ることではなく、自分自身を理解し成長することである"
+
+# 基本設定概要
+setting_overview:
+  primary_world: "現代世界に隠された魔法的要素を持つ異世界"
+  time_period: "現代（異世界の現在）"
+  cultural_context: "古代の知識が失われ、図書館制度が衰退した社会"
+  tone_atmosphere: "神秘的で知的、時に切ない郷愁を帯びた冒険"
+
+# 主要要素の概要
+major_elements:
+  protagonist_concept: "記憶喪失の若い司書。直感的に古い知識に惹かれる特殊能力を持つ"
+  central_conflict: "失われた図書館を見つける物理的探求 vs 自分の過去を受け入れる内面的成長"
+  quest_objective: "伝説の「アカシック図書館」の発見と、そこに隠された自分の過去の真実"
+  
+# 物語の軸
+narrative_spine:
+  opening_situation: "小さな町の図書館で働く主人公が、謎めいた古書から手がかりを発見"
+  journey_challenges:
+    - "古代文字の解読"
+    - "図書館の守護者たちとの対話"  
+    - "自分の記憶の欠片との向き合い"
+    - "真の知識の意味の理解"
+  climactic_revelation: "失われた図書館の発見と、自分が図書館の最後の継承者だった事実"
+  resolution_growth: "記憶を取り戻し、新たな図書館制度復活の使命を受け入れる"
+
+# 想定読者体験
+reader_journey:
+  emotional_arc: "好奇心→冒険感→困惑→理解→感動"
+  learning_elements:
+    - "知識の多様性と価値"
+    - "記憶と学習の関係"
+    - "伝統と革新のバランス"
+  takeaway_message: "学ぶことは単に情報を得ることではなく、自分自身と世界とのつながりを深めること"
+
+# 制作方針
+production_approach:
+  narrative_style: "三人称限定視点（主人公中心）"
+  writing_tone: "親しみやすく知的、冒険感のある文体"
+  complexity_level: "中級（読みやすいが深みのある内容）"
+  focus_balance: "冒険60% + 内面成長40%"

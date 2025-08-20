@@ -1,0 +1,149 @@
+# ストーリーパターン組み合わせ: Rebirth × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+# Case 05で実証済みパターン
+
+# メタデータ
+metadata:
+  pattern_name: "Rebirth × Educational"
+  pattern_id: "rebirth_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "validated_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Rebirth"  # 再生
+    message_type: "教訓的"  # Educational
+    validation_status: "tested"  # Case 05で検証済み
+    
+  # タグ
+  tags:
+    - "rebirth"
+    - "educational"
+    - "forgiveness"
+    - "acceptance"
+    - "growth"
+    - "healing"
+    - "tested"
+
+# パターン概要
+concept: "過去の過ちと向き合い、それを受け入れ、赦すことでのみ、人は本当に生まれ変われるという成長物語"
+
+central_theme: "自己受容、赦しの力、過去からの解放、人間的成長"
+
+target_message: "過去の過ちや痛みから逃げるのではなく、それと向き合い受け入れることで真の成長と新生が可能になる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 過去の過ちを思い出させる人や物事"
+    secondary: "主人公 vs 自己受容を妨げる外部の声"
+  
+  internal_conflict:
+    primary: "過去のトラウマ・罪悪感 vs 未来へ進みたいという願い・自己受容"
+    secondary: "自己否定の習慣 vs 新しい自分への信頼"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "過去の過ちに囚われた苦痛な現状の提示"
+    pattern_role: ["【Rebirth】闇の状態での停滞", "【Educational】学習の必要性の認識"]
+    key_events:
+      - "過去のトラウマや罪悪感に苛まれる日々"
+      - "自らを罰するような生き方の継続"
+      - "変化の必要性への薄い気づき"
+    character_dynamics: "主人公 ⚔️ トラウマ/罪（支配された状態）、現在 ⚔️ 過去の記憶（過去に囚われた状態）"
+    conflict_state: "罪悪感 🤝 自己処罰、潜在的成長欲求 ⚔️ 現状維持"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "希望の光と自己受容への最初の一歩"
+    pattern_role: ["【Rebirth】救済の可能性", "【Educational】新しい視点との出会い"]
+    key_events:
+      - "理解者や導師との出会い"
+      - "過去を乗り越える希望の発見"
+      - "自己受容への小さな体験"
+    character_dynamics: "希望 🤝 主人公（新しい可能性）、導師 → 主人公（指導と支援）"
+    conflict_state: "希望 🤝 学習意欲、過去の痛み ⚔️ 前進への意志"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "過去の記憶の再来と自己受容の困難"
+    pattern_role: ["【Rebirth】闇の状態への逆戻り", "【Educational】真の学習の試練"]
+    key_events:
+      - "過去のトラウマを象徴する出来事の再現"
+      - "一時的な希望の挫折と心の閉鎖"
+      - "自己否定パターンへの逆戻り"
+    character_dynamics: "トラウマ/罪 ⚔️ 希望（過去が希望を打ち砕く）、主人公 ⚔️ 導師（支援の拒絶）"
+    conflict_state: "過去の痛み ⚔️ 成長への意志、孤立 ⚔️ 支援の手"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "過去と完全に向き合うか逃げ続けるかの究極の選択"
+    pattern_role: ["【Rebirth】最深の闇への直面", "【Educational】真の理解への転機"]
+    key_events:
+      - "過去の最も辛い記憶との直面"
+      - "逃げ続けるか受け入れるかの究極の選択"
+      - "自己受容か自己破壊かの分岐点"
+    character_dynamics: "主人公 ⚔️ 最深の過去（内面の最終決戦）、恐怖 ⚔️ 勇気（究極の内的対立）"
+    conflict_state: "絶望 ⚔️ 受容への勇気、自己破壊 ⚔️ 自己再生"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "自己受容と赦しによる真の再生の達成"
+    pattern_role: ["【Rebirth】完全な再生", "【Educational】学習の完成と智慧の獲得"]
+    key_events:
+      - "過去の過ちの完全な受容"
+      - "他者と自己への赦しの実現"
+      - "新しい自己として生まれ変わる"
+    character_dynamics: "主人公 🤝 過去（和解と受容）、主人公 🤝 赦し（内的調和）"
+    conflict_state: "受容 🤝 過去、新しい自己 → 未来への展望"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "過去の過ちに囚われている苦悩する人物"
+  mentor_figure: "赦しと受容を教える導師的存在"
+  past_victim: "主人公が傷つけた人物（実在・象徴的）"
+  inner_critic: "自己否定の声を体現する存在"
+  new_self: "生まれ変わった主人公の理想像"
+
+object_types:
+  guilt_symbols: "罪悪感を象徴するアイテム"
+  healing_tools: "癒しをもたらす道具や方法"
+  forgiveness_tokens: "赦しを象徴するもの"
+
+location_functions:
+  pain_space: "過去の痛みが蘇る場所"
+  healing_sanctuary: "癒しと学習の場所"
+  confrontation_ground: "過去と向き合う決戦の場"
+  rebirth_space: "新生を迎える聖なる場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "過去の痛みを具体的かつ共感できるように描く"
+    - "自己受容のプロセスを段階的に丁寧に表現"
+    - "赦しの力を説教臭くならずに示す"
+    - "新生した主人公の変化を明確に表現"
+  
+  common_pitfalls:
+    - "過去の痛みが浅く表面的"
+    - "自己受容が安易で説得力がない"
+    - "教訓が押し付けがましい"
+    - "変化が急激すぎて不自然"
+  
+  success_keys:
+    - "読者が感情移入できる普遍的な痛み"
+    - "段階的で説得力のある成長プロセス"
+    - "自然で心に響く教訓の提示"
+    - "希望に満ちた感動的な結末"
+
+# 参考事例
+reference_examples:
+  literary: "クリスマス・キャロル（スクルージの心の変化）"
+  modern: "アナと雪の女王（エルサの自己受容）"
+  case_study: "Case 05: 過去と向き合い成長する教訓的再生パターン"

@@ -1,0 +1,173 @@
+# 基本プロットパターン: Tragedy (悲劇)
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy"
+  pattern_id: "tragedy"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "plot_pattern"
+  category: "basic_plot"
+  
+  # 分類情報
+  classification:
+    plot_family: "Downfall"
+    complexity: "high"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "downfall"
+    - "hubris"
+    - "catharsis"
+    - "moral_lesson"
+    - "human_flaw"
+
+# プロット概要
+concept: "主人公が致命的な欠陥や過ちにより破滅に向かう物語の基本パターン。英雄的な人物が持つ欠点や傲慢さが原因で、最終的には死や完全な敗北に至り、読者に深い感情的浄化（カタルシス）と教訓をもたらす"
+
+central_theme: "傲慢の代償、人間の欠陥、道徳的教訓、運命との対峙、破滅と浄化"
+
+# 基本構造（5段階）
+basic_structure:
+  phase_1:
+    name: "予兆"
+    purpose: "英雄的人物の登場と欠陥の暗示"
+    description: "優れた能力を持つ主人公が登場するが、致命的な欠陥や危険な傾向を暗示"
+    key_elements:
+      - "英雄的・魅力的な主人公"
+      - "優れた能力や地位"
+      - "致命的欠陥の暗示"
+    typical_length: "15-20%"
+    
+  phase_2:
+    name: "夢"
+    purpose: "成功の絶頂と傲慢の高まり"
+    description: "主人公が最高の成功を収め、自信と傲慢さが最高潮に達する"
+    key_elements:
+      - "最大の成功と栄光"
+      - "傲慢さや過信の増大"
+      - "警告の無視"
+    typical_length: "20-25%"
+    
+  phase_3:
+    name: "挫折"
+    purpose: "欠陥の露呈と最初の報い"
+    description: "主人公の欠陥が明らかになり、行動の結果として最初の報いを受ける"
+    key_elements:
+      - "致命的欠陥の明確な露呈"
+      - "行動の負の結果"
+      - "状況の悪化"
+    typical_length: "25-30%"
+    
+  phase_4:
+    name: "悪夢"
+    purpose: "破滅への加速と最後の抵抗"
+    description: "状況が急速に悪化し、主人公は破滅に向かって転落していく"
+    key_elements:
+      - "急速な状況悪化"
+      - "絶望的な抵抗"
+      - "運命への最後の挑戦"
+    typical_length: "15-20%"
+    
+  phase_5:
+    name: "破滅"
+    purpose: "最終的破滅とカタルシス"
+    description: "主人公が完全に破滅し、読者に深い感情的浄化と教訓をもたらす"
+    key_elements:
+      - "主人公の完全な破滅"
+      - "深い教訓の提示"
+      - "読者のカタルシス"
+    typical_length: "10-15%"
+
+# 登場要素の典型
+character_archetypes:
+  tragic_hero: "致命的欠陥を持つ英雄的主人公"
+  loyal_supporter: "主人公を支える忠実な支持者"
+  wise_warner: "危険を警告する賢者"
+  antagonistic_force: "主人公の破滅を促進する敵対勢力"
+  innocent_victim: "主人公の行動により犠牲となる無実の人"
+  moral_chorus: "道徳的教訓を体現する声"
+
+object_types:
+  fatal_flaw: "破滅をもたらす致命的な性格的欠陥"
+  hubris_symbol: "傲慢さを象徴する物や行動"
+  warning_signs: "破滅を予告する前兆や警告"
+  destruction_catalyst: "破滅を加速させる出来事"
+
+location_functions:
+  glory_peak: "成功と栄光の頂点を表す場"
+  moral_crossroads: "重要な道徳的選択の分岐点"
+  downfall_spiral: "破滅への転落を象徴する場"
+  tragic_end: "最終的な破滅の舞台"
+
+# 変種とバリエーション
+variations:
+  classical_tragedy: "古典的な英雄の破滅"
+  modern_tragedy: "現代的設定での悲劇"
+  family_tragedy: "家族を巻き込む悲劇"
+  social_tragedy: "社会的な破滅"
+  psychological_tragedy: "内面的な自己破壊"
+
+# メッセージパターンとの相性
+message_compatibility:
+  high_compatibility:
+    - "moral"
+    - "philosophical"
+    - "existential"
+  medium_compatibility:
+    - "social"
+    - "educational"
+  creative_challenge:
+    - "paradoxical"
+    - "emotional"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "深い感情的インパクト"
+    - "強力な道徳的教訓"
+    - "人間性の深い探求"
+    - "カタルシス効果"
+  
+  challenges:
+    - "読者の感情的負担"
+    - "主人公への共感維持"
+    - "教訓の押し付けを避ける"
+    - "絶望的すぎない程度の調整"
+  
+  tips:
+    - "主人公を魅力的に描く"
+    - "欠陥を理解可能なものに"
+    - "段階的な破滅の描写"
+    - "教訓を自然に浮かび上がらせる"
+
+# 参考事例
+classic_examples:
+  literature: "『マクベス』、『ハムレット』、『キング・リア』（シェイクスピア）"
+  modern: "『華麗なるギャツビー』、『市民ケーン』、『デス・オブ・ア・セールスマン』"
+  film: "『スカーフェイス』、『ウォール街』、『アマデウス』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "主人公の致命的欠陥は何か？"
+    - "なぜその欠陥が破滅につながるのか？"
+    - "どんな警告が無視されるのか？"
+    - "読者にどんな教訓を伝えたいか？"
+  
+  common_pitfalls:
+    - "主人公が一方的に悪人"
+    - "破滅が偶然や運に依存"
+    - "教訓が説教臭い"
+    - "絶望的すぎて救いがない"
+  
+  success_factors:
+    - "共感できる魅力的な主人公"
+    - "説得力のある致命的欠陥"
+    - "段階的で必然的な破滅過程"
+    - "深く意味のある教訓"

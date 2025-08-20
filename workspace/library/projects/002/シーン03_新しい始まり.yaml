@@ -1,0 +1,157 @@
+schema_name: "story_scene"
+schema_version: "1.0.0"
+description: "風のカフェテラス - シーン03：新しい始まり（新しい始まりフェーズ）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "scene-03"
+    - "resolution"
+    - "friendship-formation"
+    - "cherry-blossoms"
+    - "hope"
+  category: "scene"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "scene_design"
+  project: "風のカフェテラス"
+
+# 必須フィールド定義（シーン設計の骨格）
+
+# シーン識別情報
+scene_identification:
+  scene_number: 3
+  scene_title: "新しい始まり"
+  related_plot_phase: 5
+  plot_phase_purpose: "【新しい始まりフェーズ】それぞれが成長し、新しい人間関係を築く自信を得る。カフェが真の「サードプレイス」となり、温かいコミュニティが形成される。"
+
+# シーン構成要素
+scene_content:
+  setting_location: "風のカフェテラス・テラス席（桜が見える場所）"
+  time_setting: "春の午後、桜が満開の穏やかな日、温かい陽光が差し込む"
+  active_characters:
+    - "美咲"
+    - "田中さん"
+    - "ユウタ"
+  key_objects:
+    - "コーヒーカップ"
+    - "手書きのメニュー"
+  main_events:
+    - "三人が自然にテラス席で過ごす"
+    - "美咲が職場での変化を報告"
+    - "田中さんが地域活動への参加を決意"
+    - "ユウタが将来への不安を二人に相談"
+    - "三人で桜を見ながら未来への希望を語る"
+  dialogue_highlights:
+    - speaker: "美咲"
+      line: "「最近、職場でも自然に話せるようになったんです。あの時、田中さんに話を聞いてもらえて本当によかった」"
+      purpose: "ISFJ特性の成長実感。他者への感謝と自己肯定感の向上"
+    - speaker: "田中さん"
+      line: "「私も地域のボランティアに参加することにしました。まだまだ、人の役に立てることがあるかもしれませんね」"
+      purpose: "ENFJ特性の復活。他者貢献への意欲と自己価値の再認識"
+    - speaker: "ユウタ"
+      line: "「実は僕も、将来のこと不安で...でも、お二人を見てると、なんとかなるって思えるんです」"
+      purpose: "ESFP特性の素直な表現。年上への信頼と自分の弱さの受容"
+
+# 物語機能
+narrative_function:
+  plot_advancement: "物語の温かな結末。全キャラクターの成長が確認され、新しいコミュニティの形成が描かれる。希望に満ちた未来への橋渡しとして機能。"
+  character_development: "美咲のISFJ特性（他者との調和）の完全開花、田中さんのENFJ特性（世代を超えた指導力）の復活、ユウタのESFP特性（素直な感情表現）の成熟が示される。"
+  theme_expression: "現代社会で失われがちな人間関係の温かさと、世代を超えた理解の可能性を実現。カフェという「第三の場所」の価値と、真のコミュニケーションがもたらす希望を表現。"
+
+# オプションフィールド定義（詳細技法・演出）
+
+# 技術的詳細
+technical_details:
+  pov_character: "三人称・三者の視点を均等に"
+  mood_atmosphere: "春の暖かさと希望に満ちた明るい雰囲気。桜の美しさと人間関係の美しさが重なり合う感動的なトーン。"
+  pacing_notes: "ゆったりとした穏やかなペースで始まり、各人の成長報告を丁寧に描写し、最後は桜とともに余韻深く終わる。"
+  sensory_details:
+    - "春の暖かい陽光と桜の花びらの舞い散り"
+    - "コーヒーの香りと春の花の香りの調和"
+    - "テラス席の木のテーブルの温もり"
+    - "三人の笑い声と穏やかな会話"
+    - "桜並木を歩く人々の足音"
+  foreshadowing:
+    - "継続される友情への暗示"
+    - "それぞれの明るい未来への希望"
+    - "カフェがコミュニティの核になる可能性"
+
+# 演出・表現技法
+dramatic_techniques:
+  conflict_visualization: "初回の緊張した座席配置から、自然に寄り添う親密な配置への変化。物理的距離の変化で心理的成長を表現。"
+  emotional_beats:
+    - timing: "シーン開始"
+      emotion: "安らぎ・満足"
+      trigger: "自然に集まる三人の関係"
+    - timing: "成長報告"
+      emotion: "誇らしさ・喜び"
+      trigger: "それぞれの前向きな変化"
+    - timing: "ユウタの相談"
+      emotion: "信頼・温かさ"
+      trigger: "年上二人への心を開いた相談"
+    - timing: "桜を見上げる"
+      emotion: "希望・感動"
+      trigger: "自然の美しさと人間関係の美しさの重なり"
+    - timing: "シーン終盤"
+      emotion: "充実感・未来への期待"
+      trigger: "三人の絆の確認"
+  symbolic_elements:
+    - "桜（新しい始まり、美しい瞬間）"
+    - "テラス席（オープンな心、外に向かう姿勢）"
+    - "陽光（希望と温かさ）"
+
+# 実用的情報
+production_notes:
+  estimated_wordcount: 1200
+  writing_challenges:
+    - "美咲のISFJ特性（成長した自己表現）の自然な描写"
+    - "田中さんのENFJ特性（復活した指導力）の温かい表現"
+    - "ユウタのESFP特性（成熟した感情表現）の成長描写"
+    - "三人の関係性の変化を具体的行動で示す"
+    - "希望的でありながら現実的な未来展望"
+  key_research_needs:
+    - "桜の季節のカフェテラスの雰囲気"
+    - "世代間友情の自然な表現方法"
+    - "希望的なエンディングの感動的な描写技法"
+
+# 依存関係チェックポイント実践
+character_integration_check:
+  misaki_elements:
+    speech_patterns_used:
+      - "感謝を表現する自然な敬語"
+      - "関西弁の温かみが自然に出る"
+      - "相手を気遣いながらも自分の気持ちを表現"
+    behavioral_patterns_used:
+      - "相手の表情をよく観察（成長の確認）"
+      - "リラックスした姿勢"
+      - "コーヒーカップを大切に扱う"
+    internal_conflict_reflected: "人との関係への恐れが克服され、自然で温かい関係を築けるようになった成長"
+  
+  tanaka_elements:
+    speech_patterns_used:
+      - "相手の成長を認める温かい言葉"
+      - "人生経験に基づく前向きなアドバイス"
+      - "謙虚さと自信のバランス"
+    behavioral_patterns_used:
+      - "若い人の話に注意深く耳を傾ける"
+      - "眼鏡を外して相手を見つめる"
+      - "桜を見上げる穏やかな表情"
+    internal_conflict_reflected: "退職後の存在意義の迷いが解消され、新しい役割と価値を見出した安定感"
+  
+  yuta_elements:
+    speech_patterns_used:
+      - "素直な感謝と尊敬の表現"
+      - "将来への不安を正直に語る"
+      - "年上への信頼を示す言葉遣い"
+    behavioral_patterns_used:
+      - "二人の表情を交互に見る"
+      - "桜に向かって手を伸ばす若々しい仕草"
+      - "笑顔で頭をかく照れた様子"
+    internal_conflict_reflected: "将来への不安を一人で抱え込まず、信頼できる人に相談できるようになった成長"
+
+# 全体的な成長の確認
+overall_character_development:
+  relationship_evolution: "初回の「美咲 ⚔️ 田中さん」から「美咲 🤝 田中さん 🤝 ユウタ」への完全な調和達成"
+  theme_realization: "現代社会の人間関係の課題を乗り越え、世代を超えた真のコミュニケーションの実現"
+  future_possibilities: "三人それぞれが自分らしく生きていける基盤と、継続的な支え合いの関係の確立"

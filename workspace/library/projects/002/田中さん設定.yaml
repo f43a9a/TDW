@@ -1,0 +1,151 @@
+schema_name: "character"
+schema_version: "3.0.0"
+description: "田中健一 - 退職後の生活に戸惑う60代男性、カフェ常連客"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "supporting-character"
+    - "elderly"
+    - "retired"
+    - "wisdom-figure"
+    - "generation-gap"
+  category: "character"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "character_definition"
+  project: "風のカフェテラス"
+
+# 必須フィールド定義（キャラクター設定の本質）
+basic_info:
+  name: "田中 健一"
+  age: 63
+  gender: "男性"
+  occupation: "元商社勤務（退職済み）"
+
+# 外見情報（基本描写は必須）
+physical:
+  physical_description: "中肉中背で落ち着いた体格。髪は半分白髪だが手入れされている。読書用の眼鏡をかけており、知的な印象。服装はきちんとしているが硬すぎず、品のある年配男性という雰囲気。話すときは相手の目をしっかり見る。"
+
+personality:
+  mbti_type: "ENFJ"
+  
+  cognitive_functions: ["Fe", "Ni", "Se", "Ti"]
+  
+  behavioral_patterns:
+    - "新聞を読むとき眼鏡を人差し指で押し上げる"
+    - "話を聞くとき体を相手の方に向ける"
+    - "考えるときコーヒーを一口飲んでから話し始める"
+    - "若い人の話には特に注意深く耳を傾ける"
+    - "笑うときは目尻のしわが深くなる"
+  
+  speech_patterns:
+    - "「そうですね」「なるほど」など相槌を大切にする"
+    - "丁寧語だが親しみやすい話し方"
+    - "「私の時代とは違うかもしれませんが」とよく前置きする"
+    - "関西弁は使わないが、温かみのある標準語"
+  
+  core_values:
+    - "人生経験の共有"
+    - "世代を超えた理解"
+    - "誠実な対話"
+    - "他者への敬意"
+  
+  internal_conflict: "長年働いてきた会社を退職し、自分の存在意義や価値を見失いかけている。家族との関係も含め、これまでの人生で築いてきたものが本当に意味があったのか疑問に思う時がある。若い世代との接し方がわからず、時代の変化についていけない焦りもある。"
+
+competencies:
+  talents_abilities:
+    - "人生経験に基づく洞察力"
+    - "聞き上手"
+    - "読書・知識の蓄積"
+    - "人の心を理解する能力"
+  
+  character_flaws:
+    - "自分の意見を押し付けがち"
+    - "新しい技術への理解不足"
+    - "たまに頑固になる"
+    - "自分の価値を過小評価する"
+
+background:
+  formative_experiences: "大阪出身だが、就職と共に東京に出てきて40年近く商社で働いた。海外出張も多く、様々な文化や人々と接してきた経験がある。妻を5年前に亡くし、一人暮らしをしている。子供たちは独立して遠方に住んでおり、時々連絡を取る程度。退職後の時間の使い方に戸惑い、偶然見つけたカフェが心の支えとなっている。"
+  
+  social_network:
+    - name: "渡辺 美咲"
+      relationship: "カフェで出会う若い女性"
+      description: "最初は世代の違いを感じるが、徐々に心を通わせる"
+    
+    - name: "佐藤 ユウタ"
+      relationship: "カフェのアルバイト"
+      description: "息子のような親しみを感じる存在"
+    
+    - name: "田中 マスター"
+      relationship: "カフェ店主"
+      description: "同世代の理解者、静かな友情を育む"
+    
+    - name: "息子（田中 大輔）"
+      relationship: "家族"
+      description: "横浜在住の息子、たまに連絡を取る"
+
+# オプションフィールド定義（詳細設定・物語機能）
+physical:
+  height: 168
+  weight: 65
+  build: "標準"
+  age_appearance: "年相応だが若々しい印象"
+  hair_color: "白髪混じりの黒"
+  hair_style: "短めで整った髪型"
+  eye_color: "黒"
+  eye_shape: "優しく聡明な印象の目"
+  facial_features:
+    - "温和な表情"
+    - "笑うと目尻にしわ"
+    - "威厳のある眉"
+  
+  distinguishing_marks:
+    - "左頬に小さなほくろ"
+    - "手の甲に年齢相応のしみ"
+  
+  accessories:
+    - "読書用眼鏡"
+    - "シンプルな腕時計"
+  
+  clothing_style: "きちんとしたカジュアル。襟付きシャツにカーディガンやベストを合わせることが多い。色は紺、グレー、茶系など落ち着いた色調"
+  
+  posture: "背筋が伸びて品格がある"
+  gait: "ゆったりとした歩調、急がない"
+  
+  gestures:
+    - "眼鏡を押し上げる仕草"
+    - "話すとき手を軽く動かす"
+    - "相手の話を聞くとき軽くうなずく"
+  
+  voice_quality: "落ち着いた低めの声、聞き取りやすく温かみがある"
+  scent: "ほのかなコロンの香り"
+  overall_impression: "知的で温厚、年を重ねた品格と優しさを感じさせる"
+
+# 物語機能
+narrative_function:
+  typical_roles:
+    - "智恵者・メンター"
+    - "世代の橋渡し役"
+  
+  conflict_sources:
+    - "世代間の価値観の違い"
+    - "退職後の自己アイデンティティの混乱"
+    - "孤独感と社会との繋がりの希薄化"
+  
+  relationship_dynamics: "最初は美咲から距離を置かれるが、お互いの本音を知ることで深い理解が生まれる。年の差を超えて、人として対等な関係を築く。ユウタとは父と息子のような親しみやすい関係を形成。"
+
+# 成長・発展可能性
+development_potential:
+  character_arc: "退職後の人生に迷いを感じていた田中さんが、若い世代との交流を通じて自分の経験や知識の価値を再認識する。同時に、若い世代から学ぶことの大切さも知り、柔軟性を取り戻していく。"
+  
+  growth_challenges:
+    - "世代間ギャップの克服"
+    - "新しい価値観への理解"
+    - "自己価値の再認識"
+  
+  transformation_triggers:
+    - "美咲の素直な悩み相談"
+    - "ユウタの純粋な尊敬の眼差し"
+    - "カフェでの温かい人間関係の体験"

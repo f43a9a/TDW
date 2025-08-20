@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Voyage and Return × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return × Emotional"
+  pattern_id: "voyage_return_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "VoyageAndReturn"  # 旅と帰還
+    message_type: "感情的"  # Emotional
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "emotional"
+    - "family_love"
+    - "separation"
+    - "reunion"
+    - "heart_over_obstacles"
+
+# パターン概要
+concept: "離ればなれになった大切な人がいる故郷へ帰るためだけに、困難な旅をする感動的な物語。愛する人への想いが全ての原動力となる"
+
+central_theme: "家族愛、絆の力、愛が乗り越える障害、再会の喜び"
+
+target_message: "真の愛は時間や距離、どんな困難をも乗り越える。愛する人への想いこそが人を最も強くする力である"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 故郷から引き離す異世界の障害"
+    secondary: "愛する人への想い vs 記憶を薄れさせる時間"
+  
+  internal_conflict:
+    primary: "帰りたいという強い想い vs 帰れないかもしれないという絶望"
+    secondary: "希望への信念 vs 現実的な困難への恐怖"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "愛する者との強制的な別れ"
+    pattern_role: ["【Voyage and Return】異世界への移行", "【Emotional】愛の絆の確立"]
+    key_events:
+      - "不本意に異世界に飛ばされ大切な人と引き離される"
+      - "故郷への強い恋慕と帰還への決意"
+      - "愛する人との思い出が心の支えとなる"
+    character_dynamics: "主人公 ⚔️ 異世界（強制的な隔離）、主人公 → 故郷（渇望する調和）"
+    conflict_state: "分離 ⚔️ 愛の絆、帰還への意志 🤝 愛の記憶"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "愛の記憶を力にした困難の克服"
+    pattern_role: ["【Voyage and Return】異世界での奮闘", "【Emotional】愛による力の発揮"]
+    key_events:
+      - "大切な人との再会だけを希望に異世界の困難と戦う"
+      - "愛の思い出が予想外の力を与える"
+      - "帰還への道筋に希望の光を見出す"
+    character_dynamics: "大切な人への想い → 主人公（力の源泉）、主人公 ⚔️ 異世界の困難（愛による優勢）"
+    conflict_state: "愛の力 🤝 困難の克服、希望 🤝 現実的可能性"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "時間の壁と記憶の薄れによる危機"
+    pattern_role: ["【Voyage and Return】帰還の困難", "【Emotional】愛の試練"]
+    key_events:
+      - "帰還の道が閉ざされ時間だけが過ぎていく"
+      - "大切な人の記憶や愛情が薄れ始める恐怖"
+      - "もう会えないかもしれないという絶望"
+    character_dynamics: "時間の壁 ⚔️ 愛の記憶（記憶の侵食）、絶望 ⚔️ 希望（内面的危機）"
+    conflict_state: "時間 ⚔️ 記憶、現実の困難 ⚔️ 愛への信念"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な絶望と愛の記憶への最後の賭け"
+    pattern_role: ["【Voyage and Return】絶望的状況", "【Emotional】愛の最終試練"]
+    key_events:
+      - "二度と帰れないという決定的な絶望的情報"
+      - "それでも諦めきれない愛する人への想い"
+      - "最後の力を振り絞る決意と覚悟"
+    character_dynamics: "絶望 ⚔️ 愛の記憶（最終的な内的戦い）、愛の力 🤝 最後の希望"
+    conflict_state: "諦め ⚔️ 愛への執着、孤独 ⚔️ 絆への信念"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "愛の奇跡による帰還と感動の再会"
+    pattern_role: ["【Voyage and Return】故郷への帰還", "【Emotional】愛の勝利と感動的再会"]
+    key_events:
+      - "愛の力による最後の障害の突破"
+      - "故郷での待ちに待った感動的な再会"
+      - "愛の絆が全てに勝利することの証明"
+    character_dynamics: "愛の力 ⚔️ 全ての障害（愛の完全勝利）、主人公 🤝 故郷 🤝 大切な人（究極の調和）"
+    conflict_state: "愛 🤝 奇跡、再会 🤝 永遠の幸福"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "愛する者を想う献身的な人物"
+  beloved: "故郷で主人公を待ち続ける大切な人"
+  separation_force: "主人公を故郷から引き離す力"
+  memory_keeper: "愛の記憶を呼び起こすもの・人"
+  reunion_witness: "感動的な再会を見守る人々"
+
+object_types:
+  love_memento: "愛する人との思い出の品"
+  connection_symbol: "絆を象徴するアイテム"
+  return_key: "帰還を可能にする重要なもの"
+
+location_functions:
+  beloved_homeland: "愛する人がいる故郷"
+  separation_boundary: "別れが起こった境界"
+  trial_wilderness: "愛が試される困難な場所"
+  reunion_sanctuary: "感動的な再会の聖なる場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "愛する人への想いを具体的で感動的に描写"
+    - "分離の痛みと再会の喜びを対比的に表現"
+    - "愛の力が困難を乗り越える過程を説得力を持って"
+    - "再会シーンで読者が感動できる演出"
+  
+  common_pitfalls:
+    - "愛の表現が陳腐で感動が薄い"
+    - "困難が愛に比べて軽すぎる"
+    - "再会があまりに都合よく実現"
+    - "感情の起伏が単調"
+  
+  success_keys:
+    - "読者が共感できる普遍的な愛の形"
+    - "愛の力の説得力のある描写"
+    - "感情の細やかな変化の表現"
+    - "心の底から感動できる再会シーン"
+
+# 参考事例
+reference_examples:
+  literary: "オデュッセイア（ペネロペへの帰還）"
+  modern: "ファインディング・ニモ（父と子の絆）"
+  case_study: "愛する者への帰還を描く感動的な旅物語パターン"

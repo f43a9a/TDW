@@ -1,0 +1,271 @@
+task_name: "小説制作ワークフロー"
+description: "小説の企画から完成まで、TDWシステムの全スキーマを活用した包括的な制作フロー。概要設計から本制作まで段階的に進める体系的なアプローチ"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "novel-creation"
+    - "comprehensive-workflow"
+    - "storytelling"
+    - "creative-writing"
+    - "systematic-approach"
+  category: "novel-production"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "instructions"
+
+# 分類情報（タスク固有の実用情報）
+classification:
+  applicable_genres:
+    - "literary-fiction"
+    - "fantasy"
+    - "mystery"
+    - "romance"
+    - "science-fiction"
+    - "historical-fiction"
+    - "young-adult"
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "長編小説制作"
+    - "短編集制作"
+    - "web小説制作"
+    - "文学作品創作"
+  required_knowledge:
+    - "TDWスキーマシステムの理解"
+    - "基本的な物語構造の知識"
+    - "文章作成技術"
+    - "キャラクター造形の基礎"
+  task_complexity: "high"
+  estimated_completion_time: "数週間〜数ヶ月"
+
+# アーティファクト定義（段階的制作フロー）
+artifacts:
+  # フェーズ1: 基本設計
+  - name: "作品概要設計"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/overview_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/planning/"
+    dependencies: []
+    description: "作品の基本コンセプト、ジャンル、テーマ、想定読者層などの全体設計"
+    options:
+      generation_mode: "interactive"
+      quality_check: true
+
+  # フェーズ2: 世界観・設定構築
+  - name: "主人公キャラクター設定"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/character_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/characters/"
+    dependencies: ["作品概要設計"]
+    description: "物語の中心となる主人公の詳細な人物設定"
+    options:
+      character_type: "protagonist"
+      depth_level: "detailed"
+
+  - name: "重要キャラクター設定群"
+    type: "yaml_collection"
+    schema: "workspace/library/schemas/novels/character_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/characters/"
+    dependencies: ["主人公キャラクター設定"]
+    description: "主要な登場人物（敵役、助手、恋人等）の人物設定集"
+    options:
+      character_count: "3-5"
+      relationship_mapping: true
+
+  - name: "主要舞台設定"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/location_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/locations/"
+    dependencies: ["作品概要設計"]
+    description: "物語の主な舞台となる場所の詳細設定"
+    options:
+      location_type: "primary"
+      atmosphere_focus: true
+
+  - name: "重要オブジェクト設定"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/object_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/objects/"
+    dependencies: ["作品概要設計"]
+    description: "物語の鍵となる重要なアイテムや象徴的オブジェクトの設定"
+    options:
+      significance_level: "plot_critical"
+
+  - name: "作家プロフィール設定"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/author_profile_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/style/"
+    dependencies: ["作品概要設計"]
+    description: "一貫した文体で書くための架空作家プロフィール"
+    options:
+      mbti_based: true
+      genre_alignment: true
+
+  # フェーズ3: 物語構造設計
+  - name: "プロット構造設計"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/plot_schema.yaml"
+    reference_doc: "workspace/library/knowledge/storypatterns/"
+    output_path: "artifacts/plot/"
+    dependencies: ["作品概要設計", "主人公キャラクター設定", "重要キャラクター設定群"]
+    description: "ストーリーパターンナレッジを参考にした詳細なプロット設計"
+    options:
+      pattern_consultation: true
+      conflict_structure: "detailed"
+      pacing_plan: true
+
+  # フェーズ4: 詳細シーン設計
+  - name: "オープニングシーン設計"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/scene_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/scenes/"
+    dependencies: ["プロット構造設計", "主要舞台設定", "作家プロフィール設定"]
+    description: "物語の冒頭を飾る重要なオープニングシーンの詳細設計"
+    options:
+      scene_type: "opening"
+      hook_emphasis: true
+
+  - name: "クライマックスシーン設計"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/scene_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/scenes/"
+    dependencies: ["プロット構造設計", "主要舞台設定", "作家プロフィール設定"]
+    description: "物語の最高潮となるクライマックスシーンの詳細設計"
+    options:
+      scene_type: "climax"
+      tension_peak: true
+
+  - name: "重要シーン設計集"
+    type: "yaml_collection"
+    schema: "workspace/library/schemas/novels/scene_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/scenes/"
+    dependencies: ["プロット構造設計", "主要舞台設定", "作家プロフィール設定"]
+    description: "物語の要所となる重要シーンの詳細設計集"
+    options:
+      scene_count: "5-8"
+      progression_mapping: true
+
+  # フェーズ5: 本制作
+  - name: "オープニング原稿"
+    type: "markdown"
+    schema: null
+    reference_doc: "artifacts/scenes/オープニングシーン設計.yaml"
+    output_path: "artifacts/manuscript/"
+    dependencies: ["オープニングシーン設計", "作家プロフィール設定"]
+    description: "設計に基づいたオープニングシーンの実際の小説原稿"
+    options:
+      word_count_target: "2000-3000"
+      style_consistency: true
+
+  - name: "第一章原稿"
+    type: "markdown"
+    schema: null
+    reference_doc: "artifacts/scenes/"
+    output_path: "artifacts/manuscript/"
+    dependencies: ["オープニング原稿", "重要シーン設計集"]
+    description: "第一章の完全な小説原稿"
+    options:
+      chapter_structure: true
+      scene_integration: true
+      word_count_target: "5000-8000"
+
+  - name: "完全原稿"
+    type: "markdown"
+    schema: null
+    reference_doc: "artifacts/"
+    output_path: "artifacts/final/"
+    dependencies: ["第一章原稿", "クライマックスシーン設計", "重要シーン設計集"]
+    description: "全ての設計と前段階を統合した完全な小説原稿"
+    options:
+      full_integration: true
+      style_consistency: true
+      quality_polish: true
+
+# グローバル設定
+global_settings:
+  default_output_path: "artifacts/"
+  quality_assurance:
+    schema_validation: true
+    textlint_check: true
+    consistency_check: true
+  workflow_mode: "guided"
+  interactive_refinement: true
+  global_options:
+    backup_artifacts: true
+    version_control: true
+    progress_tracking: true
+
+# ワークフロー実行ガイダンス
+execution_guidance: |
+  ## TDW小説制作ワークフローの実行手順
+
+  ### 基本方針
+  このワークフローは段階的に進行し、各アーティファクトが次の段階の基盤となります。
+  急いで進めず、各段階で十分な検討と調整を行ってください。
+
+  ### 実行の流れ
+
+  **フェーズ1: 基本設計**
+  1. 作品概要設計から開始
+  2. ジャンル、テーマ、読者層を明確化
+  3. 全体的な方向性を固める
+
+  **フェーズ2: 世界観・設定構築**
+  4. 主人公から設定開始（物語の中心）
+  5. 主人公に関連する重要キャラクターを順次設計
+  6. 物語の舞台と重要オブジェクトを設定
+  7. 一貫した文体のための作家プロフィールを作成
+
+  **フェーズ3: 物語構造設計**
+  8. ストーリーパターンナレッジを参考にプロット設計
+  9. キャラクターの成長軌道と conflict を明確化
+
+  **フェーズ4: 詳細シーン設計**
+  10. 重要シーンから優先的に設計
+  11. オープニングとクライマックスは特に丁寧に
+  12. シーン間の繋がりと流れを確認
+
+  **フェーズ5: 本制作**
+  13. 設計に基づいて実際の原稿を執筆
+  14. 作家プロフィールに沿った一貫した文体を維持
+  15. 品質チェックを各段階で実施
+
+  ### 重要な注意点
+  - 各アーティファクトは dependencies に依存するため、順序を守って進行
+  - null の reference_doc は空欄補完対象（ユーザーとの対話で決定）
+  - 品質チェック（pytest + textlint）を各段階で実施
+  - 設定の矛盾や不整合が発見された場合は前段階に戻って調整
+
+  ### カスタマイズのポイント
+  - ジャンルに応じてスキーマの活用方法を調整
+  - 作品の長さに応じてシーン数や章数を調整
+  - 読者層に応じて文体プロフィールを調整
+
+# 品質保証設定
+quality_control:
+  validation_points:
+    - "各スキーマのpytest検証通過"
+    - "textlintによる文章品質チェック"
+    - "アーティファクト間の整合性確認"
+    - "ストーリーパターンとの適合性確認"
+  
+  checkpoint_reviews:
+    phase_2_complete: "世界観設定の完全性と一貫性"
+    phase_3_complete: "プロット構造の論理性と魅力"
+    phase_4_complete: "シーン設計の具体性と実行可能性"
+    phase_5_complete: "原稿の完成度と品質"
+
+  success_criteria:
+    - "全てのスキーマ検証をパス"
+    - "文章品質基準を満たす"
+    - "読者にとって魅力的な物語"
+    - "作品コンセプトとの一致"

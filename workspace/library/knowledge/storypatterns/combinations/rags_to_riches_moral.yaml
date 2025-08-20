@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Moral"
+  pattern_id: "rags_to_riches_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 成り上がり
+    message_type: "道徳的"  # Moral
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "moral"
+    - "virtue_rewarded"
+    - "kindness"
+    - "diligence"
+    - "cinderella"
+
+# パターン概要
+concept: "善意と努力が必ず報われることを示す、王道のシンデレラストーリー。純粋さと勤勉さが最終的に幸福をもたらす"
+
+central_theme: "善行への報い、忍耐の価値、真の美しさ"
+
+target_message: "どんなに困難な状況でも、善良さと努力を続けていれば必ず報われる。真の価値は内面の美しさにある"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公の善良さ・才能 vs 不遇な環境や意地悪な妨害者"
+    secondary: "真の価値 vs 表面的な価値観"
+  
+  internal_conflict:
+    primary: "自分なんてという自己肯定感の低さ vs 希望を失わない心（軽微）"
+    secondary: "現状への不満 vs 感謝する心"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "不遇な環境での善良な生活"
+    pattern_role: ["【Rags to Riches】不遇な出発点", "【Moral】善良さの証明"]
+    key_events:
+      - "貧しく困難な環境での生活"
+      - "妨害者による虐待や理不尽な扱い"
+      - "それでも善良さと希望を失わない姿勢"
+    character_dynamics: "妨害者 ⚔️ 主人公（一方的な虐げ）、主人公 → 不遇な環境（従属的状況）"
+    conflict_state: "逆境 ⚔️ 希望、善良さ 🤝 内面的強さ"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "支援者との出会いと才能の発見"
+    pattern_role: ["【Rags to Riches】転機の到来", "【Moral】善行への最初の報い"]
+    key_events:
+      - "主人公の善良さや才能を見出す支援者の登場"
+      - "隠れた能力や美しさが発見される"
+      - "新しい世界への扉が開かれる"
+    character_dynamics: "支援者 🤝 主人公（価値の発見）、主人公 → 不遇な環境（一歩踏み出す）"
+    conflict_state: "才能 🤝 機会、希望 🤝 現実的可能性"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "妨害と最大のピンチ"
+    pattern_role: ["【Rags to Riches】成功への妨害", "【Moral】善の試練"]
+    key_events:
+      - "妨害者による策略や悪質な妨害工作"
+      - "せっかくのチャンスを失いかける危機"
+      - "絶望的な状況への逆戻り"
+    character_dynamics: "妨害者 ⚔️ 主人公（対立の激化）、絶望 ⚔️ 希望（心の内での戦い）"
+    conflict_state: "悪意 ⚔️ 善良さ、妨害 ⚔️ 成功への道"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "善良さによる奇跡の発生"
+    pattern_role: ["【Rags to Riches】最後の希望", "【Moral】善の力の発現"]
+    key_events:
+      - "全てを失ったように見える絶望的状況"
+      - "それまでの善行が思わぬ形で報われる"
+      - "周囲の人々や運命的な力による支援"
+    character_dynamics: "善行の記録 → 奇跡（過去の善が報われる）、運命 🤝 主人公（後押し）"
+    conflict_state: "絶望 ⚔️ 奇跡、過去の善行 → 現在の救い"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の価値の認識と永続的幸福"
+    pattern_role: ["【Rags to Riches】成功の達成", "【Moral】道徳的勝利"]
+    key_events:
+      - "妨害者の改心または自滅"
+      - "主人公の内面的美しさが完全に認められる"
+      - "物質的・精神的両面での永続的幸福の獲得"
+    character_dynamics: "主人公 🤝 成功（真の価値による調和）、善良さ → 周囲の人々（感化と尊敬）"
+    conflict_state: "真の価値 ⚔️ 偽の価値（真の価値の勝利）、幸福 🤝 持続可能性"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "純粋で心優しく勤勉な人物"
+  supporter: "主人公の才能や善良さを見出す人物"
+  antagonist: "主人公の成功を妬み妨害する人物"
+  community: "最終的に主人公の価値を認める人々"
+  destiny: "主人公を導く運命的な力"
+
+object_types:
+  virtue_symbol: "善良さを象徴するアイテム"
+  hidden_treasure: "隠れた才能や美しさの象徴"
+  success_marker: "成功を示す地位や富"
+
+location_functions:
+  humble_origin: "質素だが心温まる出発点"
+  trial_ground: "善良さが試される場所"
+  recognition_stage: "才能が認められる舞台"
+  happiness_palace: "最終的な幸福の象徴的場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "主人公の善良さを具体的な行動で示す"
+    - "逆境に負けない内面の強さを描く"
+    - "真の美しさや価値とは何かを表現"
+    - "読者が納得できる因果応報の構造"
+  
+  common_pitfalls:
+    - "主人公が完璧すぎて非現実的"
+    - "妨害者が一面的で薄っぺらい"
+    - "成功があまりに都合よく訪れる"
+    - "道徳的メッセージが説教臭い"
+  
+  success_keys:
+    - "親しみやすく魅力的な主人公"
+    - "読者が応援したくなる善良さ"
+    - "段階的で納得できる成功過程"
+    - "心温まる感動的な結末"
+
+# 参考事例
+reference_examples:
+  literary: "シンデレラ（善良さが報われる古典）"
+  modern: "マイ・フェア・レディ（内面の美の発見）"
+  case_study: "古典的な善人成功物語の王道パターン"

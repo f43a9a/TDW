@@ -1,0 +1,101 @@
+# 文体・表現技法スキーマ
+# 作品の文章的個性・表現方法定義用（7段階ワークフローのStage 6）
+# v1.0.0: 初版作成・textlint連携・文体パターン対応
+
+schema_name: "writing_style"
+schema_version: "1.0.0"
+description: "作品の文体・表現技法・文章的個性の設計"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "style"
+    - "fiction"
+    - "creative-writing"
+    - "expression"
+    - "textlint"
+  category: "narrative"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "all"  # 全ジャンル対応
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "short-story"
+    - "literary-fiction"
+    - "style-definition"
+    - "expression-design"
+  required_knowledge:
+    - "基本的な文章技法の理解"
+    - "textlintルールの基礎知識"
+    - "文体論の基本概念"
+  workflow_stage: "style_development"
+  related_schemas:
+    - "overview"
+    - "scene"
+    - "character"
+
+# テスト設定
+test_file: ["test_schema.py", "test_textlint.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/style_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ overview_schema.yaml - 作品の基本設計
+     → central_theme（中心テーマ）と文体の整合性を確保
+     → target_length（目標文字数）に応じた文体密度調整
+  
+  ✅ author_profile_schema.yaml - 架空作家の文体設定
+     → prose_technique（文章技法）を技術的に実現
+     → linguistic_register（言語レジスター）をtextlintルールに反映
+  
+  【後続スキーマでの活用注意事項】
+  ⚠️  scene_schema.yaml作成時は必ず以下を反映
+     → textlint_ruleset（品質ルール）を全シーンで一貫適用
+     → 設定した文体の技術的制約をシーン表現に考慮
+
+# 作成ガイダンス
+guidance: |
+  作品の技術的な文体設定を行い、一貫した表現品質を確保してください。
+  
+  author_profile_schema.yamlで定義した架空作家の文体的特徴を、
+  実際の執筆で実現するための技術的設定を行います。
+  overview_schema.yamlのテーマ・メッセージと整合し、
+  scene_schema.yamlでの具体的表現を支える基盤となります。
+  
+  textlintとの連携により、設定した文体の品質を自動的に保証し、
+  執筆中の一貫性チェックを行います。
+
+# 必須フィールド定義（技術的文体制御）
+required_fields:
+  # author_profile連携設定
+  author_style_reference:
+    author_profile_file:
+      type: "string"
+      min_length: 5
+      max_length: 100
+      description: "参照する作家プロフィールファイル名（author_profile_schema.yamlベース）"
+      examples:
+        - "作家プロフィール設定.yaml"
+        - "author_profile_001.yaml"
+
+  # textlint連携設定
+  quality_control:
+    textlint_ruleset:
+      type: "string"
+      allowed_values: ["basic", "literary", "strict", "custom"]
+      description: "適用するtextlintルールセット"
+      examples:
+        - "literary"  # 文学的表現を考慮したルール
+        - "basic"     # 基本的な文法・表記チェック
+        - "custom"    # 作品固有のカスタムルール
+
+# ※ 高度な表現技法、修辞技法、読者体験設計等は scene_schema.yaml で扱います

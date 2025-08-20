@@ -1,0 +1,27 @@
+schema_name: "writing_style"
+schema_version: "1.0.0"
+description: "失われた記憶の図書館 - 文体・表現技法設定（技術的な品質管理）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "writing-style"
+    - "technical-control"
+    - "quality-management"
+    - "textlint-settings"
+    - "author-profile-integration"
+  category: "style"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "style_configuration"
+  project: "失われた記憶の図書館"
+
+# 必須フィールド定義（技術的文体制御）
+
+# author_profile連携設定
+author_style_reference:
+  author_profile_file: "作家プロフィール設定.yaml"
+
+# textlint連携設定
+quality_control:
+  textlint_ruleset: "literary"

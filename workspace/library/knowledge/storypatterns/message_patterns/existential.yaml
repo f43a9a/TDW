@@ -1,0 +1,200 @@
+# 基本メッセージパターン: Existential (存在的)
+# TDWストーリーパターン体系
+
+# メタデータ
+metadata:
+  pattern_name: "Existential"
+  pattern_id: "existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "message_pattern"
+  category: "basic_message"
+  
+  # 分類情報
+  classification:
+    message_family: "Authenticity-focused"
+    complexity: "high"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "existential"
+    - "authenticity"
+    - "freedom"
+    - "responsibility"
+    - "identity"
+    - "meaning"
+
+# メッセージ概要
+concept: "個人の存在、自由、責任、本来性を扱う物語メッセージ。自分らしく生きることの意味、選択の自由と責任、人生の意味の創造などを通じて、読者に真の自己実現と存在的覚醒を促す"
+
+central_theme: "存在的自由、本来性の追求、自己定義、責任の受容、意味の創造"
+
+# 基本要素
+core_elements:
+  existential_awakening:
+    description: "自分の存在や人生について深く問い直す体験"
+    purpose: "存在の根本的問題への気づきを促す"
+    examples:
+      - "人生の意味への疑問"
+      - "社会的役割への違和感"
+      - "死への直面と生の意味"
+  
+  authentic_choice:
+    description: "社会的期待ではなく自分の価値観に基づく選択"
+    purpose: "本来的な生き方の重要性を示す"
+    examples:
+      - "キャリアの根本的見直し"
+      - "関係性の再定義"
+      - "価値観の転換"
+  
+  responsibility_acceptance:
+    description: "自分の選択と人生への責任の引き受け"
+    purpose: "存在的自由の重さと価値を表現"
+    examples:
+      - "過去の決定の受容"
+      - "未来への責任の自覚"
+      - "他者への影響の認識"
+
+# メッセージ伝達の仕組み
+delivery_mechanisms:
+  identity_crisis:
+    description: "アイデンティティの揺らぎと再構築"
+    function: "自己定義の主体性を促す"
+    
+  freedom_realization:
+    description: "選択の自由とその重さの実感"
+    function: "自由の価値と責任を認識させる"
+    
+  authenticity_pursuit:
+    description: "本来の自己への回帰と実現"
+    function: "社会的仮面からの解放を促す"
+    
+  meaning_creation:
+    description: "人生の意味を自ら創造する過程"
+    function: "受動的人生から能動的人生への転換"
+
+# 存在的テーマの領域
+existential_themes:
+  self_definition:
+    - "「私は何者か」という問い"
+    - "社会的役割 vs 本来的自己"
+    - "アイデンティティの流動性"
+    - "自己受容と自己創造"
+  
+  freedom_and_choice:
+    - "選択の自由の重さ"
+    - "決定への責任"
+    - "可能性の無限性と不安"
+    - "制約の中での自由"
+  
+  meaning_and_purpose:
+    - "人生の意味の探求"
+    - "目的の自己決定"
+    - "無意味感との対峙"
+    - "価値の創造"
+  
+  mortality_and_finitude:
+    - "死の意識と生の価値"
+    - "時間の有限性"
+    - "存在の一回性"
+    - "永続と変化"
+
+# プロットパターンとの相性
+plot_compatibility:
+  high_compatibility:
+    - "rebirth": "存在的再生と本来性の回復"
+    - "voyage_and_return": "本来性を求める旅"
+    - "tragedy": "不本来的生き方の代償"
+  
+  medium_compatibility:
+    - "quest": "真の自己を求める探求"
+    - "comedy": "本来性を通じた調和"
+  
+  creative_challenge:
+    - "rags_to_riches": "精神的な豊かさの獲得"
+    - "overcoming_the_monster": "不本来性との戦い"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "現代人の根本的な関心事"
+    - "深い人生の問題への取り組み"
+    - "個人の主体性の重視"
+    - "普遍的でありながら個人的"
+  
+  challenges:
+    - "抽象性による理解困難"
+    - "重厚さによる読みにくさ"
+    - "虚無主義への傾斜危険"
+    - "現実逃避との区別"
+  
+  effective_techniques:
+    - "具体的な日常状況での存在的問題の表現"
+    - "選択の瞬間の詳細な描写"
+    - "内面的変化の段階的描写"
+    - "希望と可能性への道筋の提示"
+
+# 避けるべき落とし穴
+common_pitfalls:
+  nihilistic_despair: "虚無主義的絶望への陥没"
+  selfish_individualism: "利己的個人主義の美化"
+  abstract_philosophizing: "抽象的議論による現実逃避"
+  cultural_insensitivity: "西欧的個人主義の絶対視"
+  hopeless_fatalism: "希望のない運命論"
+
+# 成功要因
+success_factors:
+  relatable_struggles: "読者が共感できる存在的葛藤"
+  concrete_manifestation: "抽象的概念の具体的表現"
+  balanced_perspective: "自由と責任のバランス"
+  hopeful_direction: "絶望を超えた希望の提示"
+  cultural_sensitivity: "多様な価値観への配慮"
+
+# 存在的発展の段階
+existential_stages:
+  conformity: "社会的期待への適合段階"
+  questioning: "既存の価値観への疑問段階"
+  crisis: "存在的危機と混乱段階"
+  exploration: "本来性の探求段階"
+  commitment: "自己選択への責任的取り組み段階"
+  authenticity: "本来的自己での生活段階"
+
+# 存在的選択の類型
+choice_types:
+  career_calling: "天職への転換"
+  relationship_authenticity: "真の関係性の構築"
+  value_prioritization: "価値観の主体的選択"
+  lifestyle_revolution: "生き方の根本的変更"
+  creative_expression: "創造的自己表現"
+
+# 応用例と参考事例
+example_applications:
+  modern_classics: "『異邦人』『変身』『ライ麦畑でつかまえて』"
+  contemporary_fiction: "『イート・プレイ・ラブ』『ファイトクラブ』"
+  coming_of_age: "『少年時代』『青春小説群』"
+  midlife_crisis: "『アメリカン・ビューティー』『40歳の再出発』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "どんな存在的問題を扱うか？"
+    - "主人公の不本来性はどう表現するか？"
+    - "本来的選択をどう描くか？"
+    - "存在的自由をどう具体化するか？"
+  
+  development_process:
+    1. "存在的テーマの核心部分の特定"
+    2. "主人公の存在的状況の設定"
+    3. "覚醒のきっかけとなる出来事の計画"
+    4. "選択と責任の場面の設計"
+    5. "本来性実現への道筋の構築"
+  
+  evaluation_criteria:
+    - "存在的問題の深さと真実性"
+    - "読者の人生への関連性"
+    - "希望と可能性の提示"
+    - "押し付けがましさの回避"
+    - "文化的多様性への配慮"

@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Quest × Philosophical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Philosophical"
+  pattern_id: "quest_philosophical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "哲学的"  # Philosophical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "quest"
+    - "philosophical"
+    - "truth_seeking"
+    - "wisdom_quest"
+    - "meaning_exploration"
+    - "ultimate_knowledge"
+
+# パターン概要
+concept: "人生の意味や存在の真理を求めて旅する哲学的探求の物語。物質的な宝物ではなく、知恵や真理こそが最終目標"
+
+central_theme: "真理の探求、人生の意味、存在の本質、智恵の価値"
+
+target_message: "真の知恵は外の世界ではなく内面の旅で発見される。疑問を持ち、考え続けること自体が人生の意味であり、真の宝物である"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "真理を求める探求者 vs 真理を隠す謎や試練"
+    secondary: "学問への情熱 vs 日常の便利さや安全"
+  
+  internal_conflict:
+    primary: "簡単な答えへの渇望 vs 复雑な真実への受容（物語の核）"
+    secondary: "知識への自信 vs 無知の知への謙虚"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "深い疑問の芽生えと真理への渇望"
+    pattern_role: ["【Quest】知的探求への召命", "【Philosophical】根本的疑問の発生"]
+    key_events:
+      - "日常の中で感じる漠然とした疑問や違和感"
+      - "人生や存在の意味を求める強い衝動"
+      - "既存の価値観や知識への疑算"
+    character_dynamics: "主人公 ⚔️ 既存の価値観（根本的疑問）、疑問 → 探求への意志（内的衝動）"
+    conflict_state: "現状維持 ⚔️ 真理への渇望、知らない幸せ ⚔️ 知ることの責任"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "知的仲間との出会いと最初の洞察"
+    pattern_role: ["【Quest】知的会話の始まり", "【Philosophical】思考の深化"]
+    key_events:
+      - "同じく真理を求める賢者や学者たちとの出会い"
+      - "哲学的対話や議論を通じての最初の洞察"
+      - "知識や思考の面白さと深みへの開眼"
+    character_dynamics: "主人公 🤝 賢者たち（知的交流）、思考 → 洞察（知的成長）"
+    conflict_state: "学習 🤝 成長、知的好奇心 → さらなる疑問"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "知識の限界と知的謙虚の発見"
+    pattern_role: ["【Quest】知識の壁に突き当たる", "【Philosophical】無知の知への道"]
+    key_events:
+      - "どんなに学んでも答えの得られない究極的な疑問"
+      - "有名な哲学者や思想家たちでさえ異なる答え"
+      - "簡単な真理を期待していた自分への失望"
+    character_dynamics: "究極的疑問 ⚔️ 人間の知性（知識の限界）、主人公 ⚔️ 無力感（自己懐疑）"
+    conflict_state: "知識欲 ⚔️ 知識の限界、答えへの渇望 ⚔️ 現実の复雑さ"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "虚無感と存在意義への最終的な懐疑"
+    pattern_role: ["【Quest】絶望的な無意味", "【Philosophical】存在の最終的問い"]
+    key_events:
+      - "真理どころか、人生そのものの意味への懐疑"
+      - "哲学的探求自体が無意味に思える最悪の状態"
+      - "存在すること自体への最終的な疑問"
+    character_dynamics: "主人公 ⚔️ 存在の意味（最終的怖惑）、虚無感 ⚔️ 探求し続ける意志（精神的危機）"
+    conflict_state: "虚無 ⚔️ 存在、絶望 ⚔️ 思考し続ける意志"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "探求すること自体の意味と智慧の発見"
+    pattern_role: ["【Quest】真の智慧の獲得", "【Philosophical】存在的受容"]
+    key_events:
+      - "答えよりも問いを持ち続けることの価値を悟る"
+      - "探求の過程自体が人生の意味であることを発見"
+      - "疑問を持ち、考え続ける人間の美しさを称える"
+    character_dynamics: "主人公 🤝 探求の過程（人生の意味としての受容）、疑問 → 智慧（哲学的成熟）"
+    conflict_state: "探求 🤝 存在意義（絶対的調和）、疑問 → 知恵"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "真理を求めて止まない哲学的探求者"
+  wise_teachers: "異なる立場から指導する賢者たち"
+  questioners: "議論を通じて思考を深める対話相手"
+  skeptic: "哲学的探求の意味を疑う懐疑論者"
+  seeker_community: "同じく真理を求める思考者の共同体"
+
+object_types:
+  ancient_texts: "古代からの知恵が記された書物"
+  philosophical_tool: "思考を深めるための道具（議論、瑁想等）"
+  question_itself: "答えではなく問いこそが宝物"
+
+location_functions:
+  ordinary_world: "疑問が芽生える日常の世界"
+  academy_of_thought: "知的交流が行われる学問の場"
+  wilderness_of_doubt: "疑問と懐疑の荒野"
+  temple_of_wisdom: "最終的な哲学的悟りの聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "読者が共感できる根本的な疑問を提示"
+    - "哲学的対話を面白くかつ理解しやすく"
+    - "簡単な答えではなく、思考の過程を大切に"
+    - "哲学の難しさと美しさを同時に表現"
+  
+  common_pitfalls:
+    - "抽象的すぎて読者が置いていかれる"
+    - "説教的な哲学講義になる"
+    - "主人公の人間性が薄い"
+    - "結末が悲観的すぎる"
+  
+  success_keys:
+    - "日常から始まる親しみやすい疑問"
+    - "魅力的で個性的な思考者たち"
+    - "段階的で理解しやすい深化過程"
+    - "希望を含んだ哲学的結論"
+
+# 参考事例
+reference_examples:
+  literary: "ソフィーの世界（ヨスタイン・ゴルデル）"
+  modern: "マトリックス（現実とは何かの問い）"
+  case_study: "哲学的探求を通じた人生の意味発見の物語パターン"

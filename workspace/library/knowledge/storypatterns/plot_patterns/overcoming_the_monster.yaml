@@ -1,0 +1,173 @@
+# 基本プロットパターン: Overcoming the Monster (怪物の克服)
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster"
+  pattern_id: "overcoming_the_monster"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "plot_pattern"
+  category: "basic_plot"
+  
+  # 分類情報
+  classification:
+    plot_family: "Conflict"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "heroic_battle"
+    - "good_vs_evil"
+    - "monster_defeat"
+    - "community_salvation"
+    - "heroic_victory"
+
+# プロット概要
+concept: "恐ろしい怪物や邪悪な力が共同体を脅かす中、英雄的な主人公がその脅威に立ち向かい、困難な戦いを経て最終的に怪物を倒し、平和を取り戻す物語の基本パターン。善と悪の明確な対立構造が特徴"
+
+central_theme: "善悪の対立、英雄的行動、共同体の救済、勇気と正義、平和の回復"
+
+# 基本構造（5段階）
+basic_structure:
+  phase_1:
+    name: "召命"
+    purpose: "脅威の出現と英雄の召命"
+    description: "恐ろしい怪物や邪悪な力が現れ、共同体を脅かし、英雄がその脅威に立ち向かう使命を自覚"
+    key_elements:
+      - "怪物や邪悪な力の出現"
+      - "共同体への脅威"
+      - "英雄の使命感と決意"
+    typical_length: "15-20%"
+    
+  phase_2:
+    name: "準備"
+    purpose: "戦いへの準備と出発"
+    description: "英雄が戦いに必要な武器、知識、仲間を集め、怪物との対決に向けて準備"
+    key_elements:
+      - "武器や道具の獲得"
+      - "仲間との協力関係"
+      - "怪物の弱点の調査"
+    typical_length: "20-25%"
+    
+  phase_3:
+    name: "初期遭遇"
+    purpose: "怪物との最初の戦いと困難"
+    description: "怪物との最初の戦いで、その強大さを実感し、簡単には勝てないことを認識"
+    key_elements:
+      - "怪物の真の力の発見"
+      - "初期戦略の失敗"
+      - "仲間の犠牲や困難"
+    typical_length: "25-30%"
+    
+  phase_4:
+    name: "最終戦"
+    purpose: "決定的な戦いと絶体絶命の危機"
+    description: "怪物との最終決戦で絶体絶命の危機に陥るが、最後の力を振り絞って戦う"
+    key_elements:
+      - "最も困難な戦い"
+      - "絶体絶命の危機"
+      - "内なる力の発揮"
+    typical_length: "15-20%"
+    
+  phase_5:
+    name: "勝利"
+    purpose: "怪物の撃破と平和の回復"
+    description: "ついに怪物を倒し、共同体に平和が戻り、英雄として称えられる"
+    key_elements:
+      - "怪物の完全な撃破"
+      - "共同体の救済"
+      - "英雄の称賛と平和の回復"
+    typical_length: "10-15%"
+
+# 登場要素の典型
+character_archetypes:
+  hero: "勇敢で正義感の強い主人公"
+  monster: "恐ろしく強大な敵対存在"
+  mentor: "英雄に知恵や武器を授ける賢者"
+  companions: "英雄と共に戦う勇敢な仲間"
+  victims: "怪物に脅かされる無辜の人々"
+  grateful_community: "救済を受けた感謝する共同体"
+
+object_types:
+  legendary_weapon: "怪物を倒すための特別な武器"
+  protective_armor: "戦いで身を守る防具"
+  monster_weakness: "怪物の弱点や攻略法"
+  victory_trophy: "勝利を象徴する戦利品"
+
+location_functions:
+  peaceful_community: "脅威にさらされる平和な共同体"
+  monster_lair: "怪物の本拠地や棲家"
+  battlefield: "決定的な戦いが行われる場"
+  victory_celebration: "勝利を祝う平和な場"
+
+# 変種とバリエーション
+variations:
+  literal_monster: "ドラゴンや巨大生物との戦い"
+  human_villain: "邪悪な人間の支配者との対決"
+  supernatural_evil: "悪霊や超自然的邪悪との戦い"
+  systemic_corruption: "腐敗したシステムとの戦い"
+  internal_monster: "内なる悪や恐怖との戦い"
+
+# メッセージパターンとの相性
+message_compatibility:
+  high_compatibility:
+    - "moral"
+    - "social"
+    - "educational"
+  medium_compatibility:
+    - "philosophical"
+    - "emotional"
+  creative_challenge:
+    - "paradoxical"
+    - "existential"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "明確な善悪の対立構造"
+    - "読者の感情移入を促しやすい"
+    - "勇気と正義のメッセージ"
+    - "カタルシス効果が高い"
+  
+  challenges:
+    - "単純な勧善懲悪に陥りやすい"
+    - "怪物の魅力や複雑さの確保"
+    - "戦闘シーンの緊張感維持"
+    - "予定調和を避ける工夫"
+  
+  tips:
+    - "怪物に明確な脅威性を持たせる"
+    - "英雄の成長過程を重視"
+    - "戦略的な戦いの描写"
+    - "勝利の代償も描く"
+
+# 参考事例
+classic_examples:
+  literature: "『ベオウルフ』、『聖ゲオルギウスと竜』、『ペルセウスとメデューサ』"
+  modern: "『エイリアン』、『ジョーズ』、『ロード・オブ・ザ・リング』"
+  superhero: "『スーパーマン』、『バットマン』、『アベンジャーズ』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "怪物はどんな脅威をもたらすか？"
+    - "なぜ主人公が戦わなければならないか？"
+    - "どんな準備や犠牲が必要か？"
+    - "勝利は何をもたらすか？"
+  
+  common_pitfalls:
+    - "怪物が単純で一面的"
+    - "戦いが力任せで戦略性がない"
+    - "英雄が完璧すぎて成長がない"
+    - "勝利が簡単すぎる"
+  
+  success_factors:
+    - "恐ろしく魅力的な怪物設定"
+    - "英雄の明確な動機と成長"
+    - "戦略的で緊張感のある戦い"
+    - "意味のある勝利と犠牲"

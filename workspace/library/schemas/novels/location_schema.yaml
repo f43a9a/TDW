@@ -1,0 +1,388 @@
+# 場所・舞台設定スキーマ
+# 小説、物語の舞台となる場所の詳細設定用
+# v2.0.0: 必須/オプション再分類・物理的詳細拡張・物語機能分離
+
+schema_name: "location"
+schema_version: "2.0.0"
+description: "小説・物語の舞台となる場所・環境の設定定義（設定重視・物語機能分離版）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "location"
+    - "setting"
+    - "world-building"
+    - "atmosphere"
+    - "environment"
+  category: "narrative"
+  last_updated: "2025-01-15"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "fantasy"
+    - "science-fiction"
+    - "mystery"
+    - "historical-fiction"
+    - "slice-of-life"
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "novel"
+    - "short-story"
+    - "screenplay"
+    - "game-scenario"
+  required_knowledge:
+    - "基本的な描写技法"
+    - "世界観構築理論"
+    - "五感を使った表現"
+  complexity: "medium"
+  related_schemas:
+    - "character"
+    - "worldview"
+    - "plot"
+
+# テスト設定
+test_file: ["test_schema.py", "test_textlint.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/location_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ overview_schema.yaml - 作品の基本設計
+     → 作品のテーマ・世界観と場所の雰囲気・象徴性を連動させる
+  
+  【後続スキーマでの活用注意事項】
+  ⚠️  scene_schema.yaml作成時は以下を必ず反映
+     → sensory_details（五感要素）を具体的描写に活用
+     → emotional_atmosphere（感情的雰囲気）をシーンのムード設定に反映
+     → rules_customs（ルール・慣習）をキャラクターの行動制約に考慮
+     → time_of_day_changes（時間変化）を演出効果に活用
+
+# 作成ガイダンス
+guidance: |
+  場所は単なる背景ではなく、物語の重要な要素です。
+  キャラクターの心情を反映し、プロットを動かし、
+  テーマを表現する「見えないキャラクター」として設計してください。
+  五感に訴える具体的な描写と、その場所が持つ
+  文化的・歴史的・感情的な意味を明確にすることが重要です。
+  
+  v2.0.0では、場所自体の設定と物語での機能を明確に分離しました。
+  必須項目で場所の本質を定義し、オプション項目で物語展開要素を補完してください。
+
+# 必須フィールド定義（場所設定の本質）
+required_fields:
+  basic_information:
+    name:
+      type: "string"
+      min_length: 1
+      max_length: 100
+      description: "場所の名称（正式名称・通称・愛称）"
+      examples:
+        - "霧雨高等学校"
+        - "カフェ・ノスタルジア"
+        - "月見坂商店街"
+    
+    location_type:
+      type: "string"
+      allowed_values: ["indoor", "outdoor", "hybrid", "virtual", "imaginary"]
+      description: "場所の基本分類"
+      examples:
+        - "indoor"     # 屋内（学校、家、店舗）
+        - "outdoor"    # 屋外（公園、街、自然）
+        - "hybrid"     # 屋内外複合（駅、空港）
+    
+    scale:
+      type: "string"
+      allowed_values: ["intimate", "local", "regional", "national", "global", "cosmic"]
+      description: "場所の規模・スケール"
+      examples:
+        - "intimate"   # 一部屋、小さな店
+        - "local"      # 一建物、近所
+        - "regional"   # 町、都市の一部
+    
+    time_period:
+      type: "string"
+      min_length: 10
+      max_length: 100
+      description: "時代設定・時期"
+      examples:
+        - "現代日本（2020年代）"
+        - "昭和30年代の地方都市"
+        - "近未来（2050年頃）の東京"
+        - "中世ヨーロッパ風ファンタジー世界"
+
+  physical_characteristics:
+    visual_elements:
+      type: "string"
+      min_length: 100
+      max_length: 500
+      description: "視覚的特徴（建物、景色、色彩、光など）"
+      examples:
+        - "赤レンガ造りの3階建て校舎。蔦が絡まる古い外壁、大きなアーチ窓。中庭には樹齢100年の桜の木が立ち、春には薄紅色の花びらが石畳に舞い散る。"
+        - "薄暗い地下にある小さなカフェ。温かなオレンジ色の照明、木製の丸テーブル、壁一面の古い洋書。天井は低く、どこか秘密基地のような親密さ。"
+        - "昭和の面影を残す商店街。アーケードの隙間から差し込む午後の光、手書きの看板、年季の入ったタイル張りの床。人通りは少ないが、温かな生活感。"
+    
+    sensory_details:
+      type: "array"
+      min_items: 3
+      max_items: 5
+      description: "五感に訴える具体的な要素"
+      examples:
+        - - sense: "聴覚"
+            detail: "チャイムの音、廊下を歩く足音、窓の外の鳥のさえずり"
+          - sense: "嗅覚"
+            detail: "古い木材の匂い、チョークの粉っぽさ、春の花の香り"
+          - sense: "触覚"
+            detail: "手すりの冷たい金属、床の軋む感触、窓から入る爽やかな風"
+        - - sense: "聴覚"
+            detail: "エスプレッソマシンの音、ジャズの低い音楽、ページをめくる音"
+          - sense: "嗅覚"
+            detail: "コーヒーの香り、古い本の匂い、かすかな革の匂い"
+          - sense: "触覚"
+            detail: "温かいマグカップ、柔らかなソファ、ざらざらした石壁"
+    
+    layout_structure:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "配置・構造・動線"
+      examples:
+        - "正面玄関から入ると中央階段があり、左右に教室が並ぶ。2階は特別教室、3階は図書室と音楽室。中庭を囲むコの字型構造。"
+        - "階段を下りた地下1階。入口は狭いが、奥に向かって広がる。左側にカウンター、右側にソファ席、奥に個室ブース。"
+        - "全長200mほどのL字型アーケード。入口から50m地点で直角に曲がる。両側に20店舗ほどが軒を連ねる。"
+
+  atmosphere_mood:
+    emotional_atmosphere:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "場所が醸し出す感情的雰囲気"
+      examples:
+        - "懐かしさと青春の甘酸っぱさ。時が止まったような静寂の中に、かすかな生命力と希望が漂う。"
+        - "隠れ家的な安心感と知的な刺激。日常から少し離れた、特別な時間が流れる神聖な空間。"
+        - "郷愁と温かみ。失われゆくものへの愛おしさと、人々の営みが紡ぐ小さな幸せの積み重ね。"
+    
+    seasonal_variations:
+      type: "array"
+      min_items: 2
+      max_items: 4
+      description: "季節による変化・表情の違い"
+      examples:
+        - - season: "春"
+            change: "桜が満開になり、新入生の初々しい声が響く。希望に満ちた明るい雰囲気。"
+          - season: "夏"
+            change: "蝉の声と青い空。部活動の熱気と汗の匂い。活気に満ちた生命力。"
+          - season: "秋"
+            change: "紅葉した蔦と落ち葉。文化祭の準備で賑やか。少し切ない成熟した美しさ。"
+          - season: "冬"
+            change: "雪化粧した校舎と静寂。暖房の温かさが際立つ。内省的で静謐な雰囲気。"
+    
+    time_of_day_changes:
+      type: "array"
+      min_items: 2
+      max_items: 4
+      description: "時間帯による雰囲気の変化"
+      examples:
+        - - time: "朝"
+            mood: "清々しい光が差し込み、新しい一日への期待感"
+          - time: "夕方"
+            mood: "オレンジ色の夕日で温かく染まり、一日の終わりの安らぎ"
+          - time: "夜"
+            mood: "静寂に包まれ、神秘的で幻想的な美しさ"
+
+  cultural_social_context:
+    cultural_significance:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "文化的・歴史的意義、地域での位置づけ"
+      examples:
+        - "創立80年の伝統校。地域の誇りであり、多くの著名人を輩出。地元の文化・教育の中心的存在。"
+        - "戦後復興期から続く老舗カフェ。文学者や芸術家が集ったサロンとしての歴史。知的文化の象徴。"
+        - "高度経済成長期に栄えた商店街。今は過疎化が進むが、地域コミュニティの最後の砦として機能。"
+    
+    social_dynamics:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "人々の交流・関係性、社会的な役割"
+      examples:
+        - "生徒同士の青春ドラマが日々展開。先生と生徒、先輩後輩の縦の関係と、同級生の横の関係が複雑に絡み合う。"
+        - "常連客同士の静かな連帯感。本やコーヒーを通じた知的な交流。マスターを中心とした疑似家族的な関係性。"
+        - "店主と常連客の家族的な関係。世代を超えた交流と助け合い。失われつつある地域共同体の縮図。"
+    
+    rules_customs:
+      type: "array"
+      min_items: 2
+      max_items: 5
+      item_type: "string"
+      description: "その場所特有のルール・慣習・暗黙の了解"
+      examples:
+        - ["図書室では絶対に私語禁止", "中庭の桜の木の下は告白スポット", "屋上への立ち入り禁止だが黙認されている"]
+        - ["注文せずに長居するのは暗黙のルール違反", "本の貸し借りは常連の特権", "政治の話は避ける不文律"]
+        - ["朝の挨拶は必須", "お店の手伝いは当然の心遣い", "年配者を敬う伝統的な上下関係"]
+
+# オプションフィールド定義（詳細設定・物語機能）
+optional_fields:
+  # 物理的詳細（新規拡張）
+  physical_details:
+    architectural_details:
+      type: "string"
+      max_length: 300
+      description: "建築様式・構造的詳細"
+      examples:
+        - "モダニズム建築、鉄筋コンクリート造、幾何学的なデザイン"
+        - "和洋折衷の木造建築、瓦屋根、格子窓"
+        - "戦後復興期の商業建築、看板建築様式"
+    
+    materials_textures:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "素材・質感の詳細"
+      examples:
+        - ["古い木材の温かみ", "冷たいコンクリート", "錆びた鉄"]
+        - ["滑らかな大理石", "ざらざらした石壁", "柔らかなカーペット"]
+        - ["経年変化したレンガ", "艶やかなタイル", "風化した木材"]
+    
+    lighting_conditions:
+      type: "string"
+      max_length: 200
+      description: "照明・光の条件"
+      examples:
+        - "自然光中心、大きな窓から明るい光が差し込む"
+        - "間接照明でムーディー、暖色系の電球"
+        - "蛍光灯の白い光、やや薄暗い雰囲気"
+    
+    acoustic_properties:
+      type: "string"
+      max_length: 150
+      description: "音響特性・響き方"
+      examples:
+        - "高い天井で音が響く、足音が大きく聞こえる"
+        - "小さな空間で音がこもる、親密な会話に適している"
+        - "騒音が多い立地、外の音が常に聞こえる"
+    
+    safety_accessibility:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "安全性・アクセシビリティ"
+      examples:
+        - ["階段のみ、車椅子不可", "防犯カメラ設置", "非常口完備"]
+        - ["段差なし、バリアフリー", "夜間は無人", "オートロック"]
+        - ["手すり完備", "照明不足", "見通しが悪い"]
+
+  # 物語機能（必須から移動）
+  narrative_function:
+    plot_significance:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "物語において果たす役割・機能"
+      examples:
+        - "青春の成長と別れの舞台。重要な出会いと決断が行われる場所。過去と未来を繋ぐ時の結節点。"
+        - "内省と対話の場。キャラクターが本音を語り、重要な気づきを得る聖域。現実逃避と自己発見の空間。"
+        - "人情と絆の体現。失われつつある価値観と新しい時代の価値観が出会い、対話する場所。"
+    
+    symbolic_meaning:
+      type: "string"
+      min_length: 30
+      max_length: 200
+      description: "象徴的な意味・メタファー"
+      examples:
+        - "青春そのもの、成長の器、記憶の宝庫"
+        - "知識の神殿、心の避難所、創造性の源泉"
+        - "人間の温かさ、共同体の絆、時代の証人"
+    
+    character_interaction:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "キャラクターとの相互作用、場所がキャラクターに与える影響"
+      examples:
+        - "この場所がキャラクターの成長を促し、友情を深め、恋愛感情を芽生えさせる。場所自体がキャラクターの一部になる。"
+        - "静寂と書物に囲まれることで、キャラクターの思索が深まり、新たなアイデアや洞察が生まれる触媒の役割。"
+        - "人との温かい交流を通じて、孤独なキャラクターが人間への信頼を取り戻し、心を開いていく場所。"
+
+  # 歴史的背景
+  historical_background:
+    establishment_history:
+      type: "string"
+      min_length: 50
+      max_length: 300
+      description: "設立・建設の経緯、歴史的背景"
+      examples:
+        - "大正時代に地元の篤志家が私財を投じて設立。戦時中は軍事施設として使用されたが、戦後教育の場として復活。"
+        - "1960年代、文学愛好家の夫婦が開業。学生運動の時代を経て、多くの文化人に愛され続ける。"
+        - "昭和30年代の商店街整備で形成。最盛期には50店舗が軒を連ねたが、郊外型店舗の影響で縮小。"
+    
+    notable_events:
+      type: "array"
+      min_items: 0
+      max_items: 5
+      item_type: "string"
+      description: "その場所で起こった重要な出来事・エピソード"
+      examples:
+        - ["50年前の火災と再建", "有名作家の母校として話題に", "映画のロケ地として使用"]
+        - ["著名な詩人の常連だった", "恋愛小説の舞台となった", "文学賞受賞者の執筆場所"]
+        - ["地域活性化の成功例として注目", "テレビ番組で紹介", "地元祭りの中心会場"]
+
+  # 実用詳細（ケースバイケース）
+  practical_details:
+    access_transportation:
+      type: "string"
+      min_length: 30
+      max_length: 200
+      description: "アクセス方法・交通手段"
+      examples:
+        - "JR○○駅から徒歩15分、市バス△△線「学校前」下車すぐ"
+        - "地下鉄◇◇駅A2出口から階段で直結、わかりにくい場所にある"
+        - "県道沿い、最寄り駅から自転車で10分、駐車場はなし"
+    
+    operating_hours:
+      type: "string"
+      min_length: 10
+      max_length: 100
+      description: "営業時間・利用可能時間"
+      examples:
+        - "平日7:00-18:00、土曜7:00-15:00、日祝日休み"
+        - "火-日 11:00-23:00、月曜定休、祝日営業"
+        - "商店により異なるが、概ね9:00-19:00、日曜は休みが多い"
+    
+    capacity_size:
+      type: "string"
+      min_length: 20
+      max_length: 150
+      description: "収容人数・規模"
+      examples:
+        - "全校生徒約800名、教職員80名、3学年各4クラス"
+        - "席数25席（カウンター8席、テーブル席17席）"
+        - "約30店舗、通りの幅4m、全長200m"
+
+  # 気候・天候
+  weather_climate:
+    typical_weather:
+      type: "string"
+      min_length: 30
+      max_length: 200
+      description: "典型的な気候・天候"
+      examples:
+        - "海沿いのため風が強く、霧が多い。夏は涼しく冬は温暖"
+        - "都市部のため夏は蒸し暑く、ビル風が強い"
+        - "盆地のため寒暖差が激しく、朝霧がよく発生"
+    
+    weather_impact:
+      type: "string"
+      min_length: 30
+      max_length: 200
+      description: "天候が場所に与える影響・変化"
+      examples:
+        - "雨の日は廊下が濡れて危険、霧の日は幻想的な美しさ"
+        - "雨の日の客足は減るが、常連には特別な居心地の良さ"
+        - "雨の日はアーケードが活気づき、地域住民の憩いの場"

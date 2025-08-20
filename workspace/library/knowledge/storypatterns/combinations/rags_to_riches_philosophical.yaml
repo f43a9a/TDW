@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Philosophical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Philosophical"
+  pattern_id: "rags_to_riches_philosophical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 立身出世
+    message_type: "哲学的"  # Philosophical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "philosophical"
+    - "wisdom_over_wealth"
+    - "inner_richness"
+    - "meaningful_success"
+    - "philosophical_awakening"
+
+# パターン概要
+concept: "物質的な貧困から始まり、思考と省察を通じて真の豊かさを発見する哲学的成長物語。物質的成功よりも、人生の意味や知恵こそが真の富であることを示す"
+
+central_theme: "内面的豊かさ、真の価値の発見、哲学的覚醒、精神的成長"
+
+target_message: "真の豊かさは物質の蓄積ではなく、精神の充実にある。思考し、疑問し、学び続けることで、どんな境遇にあっても内面的な富を築くことができる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "精神的追求 vs 物質主義的な社会の価値観"
+    secondary: "哲学的思考 vs 実用主義的な現実的要求"
+  
+  internal_conflict:
+    primary: "物質的成功への誘惑 vs 精神的満足への渇望（物語の核）"
+    secondary: "社会的地位への欲望 vs 内面的充実への追求"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "物質的貧困と哲学的思考の芽生え"
+    pattern_role: ["【Rags to Riches】貧しい境遇の確立", "【Philosophical】哲学的疑問の発生"]
+    key_events:
+      - "物質的に恵まれない環境での生活"
+      - "貧困の中でも精神的なものへの関心と疑問"
+      - "「本当の豊かさとは何か」という根本的な問い"
+    character_dynamics: "主人公 ⚔️ 物質的貧困（外的制約）、哲学的疑問 → 主人公（内的覚醒）"
+    conflict_state: "物質の不足 ⚔️ 精神的満足、現実 ⚔️ 理想の追求"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "知的探求と精神的成長の始まり"
+    pattern_role: ["【Rags to Riches】成長への道筋", "【Philosophical】知恵の獲得"]
+    key_events:
+      - "読書、省察、対話を通じた哲学的思考の深化"
+      - "物質的なものでは得られない精神的充実感"
+      - "哲学的な理解が日常生活にもたらす変化"
+    character_dynamics: "主人公 🤝 哲学的思考（精神的成長）、知恵 → 内面的平和（真の富の体験）"
+    conflict_state: "思考 🤝 成長、内面の富 → 幸福感"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "現実と理想のギャップと哲学の限界"
+    pattern_role: ["【Rags to Riches】成長の困難", "【Philosophical】哲学的思考の試練"]
+    key_events:
+      - "哲学的理想と現実の遅かなギャップに悩む"
+      - "知恵だけでは解決できない現実的問題に直面"
+      - "哲学的思考の限界や無力感を感じる"
+    character_dynamics: "理想 ⚔️ 現実（哲学の実践的限界）、主人公 ⚔️ 無力感（知恵の限界）"
+    conflict_state: "哲学 ⚔️ 現実の複雑さ、理想 ⚔️ 実現の困難"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "哲学の意味への最大の疑問と精神的危機"
+    pattern_role: ["【Rags to Riches】最大の困難", "【Philosophical】哲学的懐疑の極限"]
+    key_events:
+      - "哲学的思考や精神的追求の意味を疑い始める"
+      - "社会からの孤立や現実との乱闘で深い迷い"
+      - "人生の意味や価値そのものへの最大の疑問"
+    character_dynamics: "現実の重圧 ⚔️ 哲学的理想（精神的危機）、主人公 ⚔️ 存在の意味（根本的疑問）"
+    conflict_state: "哲学 ⚔️ 虚無感、精神的追求 ⚔️ 現実の無情"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "実践的哲学の発見と真の内面的豊かさ"
+    pattern_role: ["【Rags to Riches】真の豊かさの達成", "【Philosophical】生きた哲学の実現"]
+    key_events:
+      - "哲学を日常生活で実践する方法を発見"
+      - "知恵と慈悲を組み合わせた生き方の実現"
+      - "物質的豊かさを超えた真の内面的富の達成"
+    character_dynamics: "主人公 🤝 実践的哲学（生きた知恵）、内面の富 → 他者への影響（哲学の社会化）"
+    conflict_state: "哲学 🤝 日常実践（生きた思考）、内面の富 → 真の成功"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "物質よりも精神を求める哲学的思考者"
+  wisdom_teacher: "真の豊かさを教える哲学的指導者"
+  materialist: "物質的成功こそが全てだと信じる人物"
+  seeker_community: "同じく精神的豊かさを求める人々"
+  practical_philosopher: "哲学を日常で実践する叡智の人"
+
+object_types:
+  philosophical_texts: "知恵をもたらす哲学書や思想書"
+  simple_possessions: "簡素だが意味深い日常の物品"
+  wisdom_legacy: "後世に残す哲学的遺産（思考、作品等）"
+
+location_functions:
+  humble_dwelling: "簡素だが心安らぐ住まい"
+  thinking_space: "思考し省察するための静謐な場所"
+  wisdom_exchange: "哲学的対話が行われる場"
+  living_philosophy: "哲学が日常に活かされる実践の場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "哲学的思考を親しみやすく具体的に描く"
+    - "物質と精神の価値の違いを深く表現"
+    - "哲学の日常的実践を自然に示す"
+    - "内面的成長の美しさを表現"
+  
+  common_pitfalls:
+    - "哲学が抽象的すぎて理解しづらい"
+    - "物質主義を一面的に悪者扱いする"
+    - "主人公が独善的すぎる"
+    - "哲学の実践的価値が見えない"
+  
+  success_keys:
+    - "日常生活に根ざした哲学的思考"
+    - "読者が共感できる精神的追求"
+    - "段階的で納得できる内面的成長"
+    - "希望と知恵に満ちた結末"
+
+# 参考事例
+reference_examples:
+  literary: "シッダールタ（精神的覚醒と成長）"
+  modern: "アルケミスト（物質的探求から精神的覚醒へ）"
+  case_study: "哲学的思考を通じた内面的成長と真の豊かさの発見物語パターン"

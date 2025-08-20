@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Educational"
+  pattern_id: "overcoming_monster_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "教訓的"  # Educational
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "educational"
+    - "growth"
+    - "humility"
+    - "learning"
+    - "maturation"
+
+# パターン概要
+concept: "失敗と反省を通じて人間的に成長する物語。怪物を倒すという結果よりも、その過程で何を学ぶかが重視される"
+
+central_theme: "謙遜の価値、失敗からの学習、人間的成長"
+
+target_message: "慢心は敗北を招く。真の勇気とは謙虚さと学習意欲から生まれ、失敗こそが最良の教師である"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 怪物（力の試練）"
+    secondary: "主人公 vs 自分の慢心や未熟さが引き起こす問題"
+  
+  internal_conflict:
+    primary: "未熟さ・慢心 vs 理想の姿・教訓（内的対立の克服が外的勝利に直結）"
+    secondary: "プライド vs 素直に学ぶ心"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "慢心した主人公の軽率な挑戦"
+    pattern_role: ["【Overcoming Monster】脅威への挑戦", "【Educational】未熟さの露呈"]
+    key_events:
+      - "怪物の脅威に対する慢心した反応"
+      - "経験者の忠告や警告を無視"
+      - "自分の力を過信した無謀な挑戦"
+    character_dynamics: "慢心 → 主人公（行動原理の支配）、忠告 ⚔️ 主人公（助言の拒絶）"
+    conflict_state: "慢心 🤝 過信、謙虚さ ⚔️ プライド"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "初期能力での一時的成功と慢心の増大"
+    pattern_role: ["【Overcoming Monster】最初の勝利", "【Educational】誤った成功体験"]
+    key_events:
+      - "持って生まれた才能だけで怪物を圧倒"
+      - "称賛と注目による慢心の更なる増大"
+      - "努力や準備の軽視の深刻化"
+    character_dynamics: "主人公 ⚔️ 怪物（表面的優位）、称賛 → 慢心（増長の加速）"
+    conflict_state: "成功 🤝 慢心、真の実力 ⚔️ 見かけの強さ"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "慢心による致命的失敗と惨敗"
+    pattern_role: ["【Overcoming Monster】決定的敗北", "【Educational】現実との直面"]
+    key_events:
+      - "準備不足と慢心が原因の致命的ミス"
+      - "怪物による完全な敗北と屈辱"
+      - "周囲の失望と自己の無力さの痛感"
+    character_dynamics: "失敗 → 主人公（敗北の原因）、怪物 ⚔️ 主人公（圧倒的優位）"
+    conflict_state: "現実 ⚔️ 思い上がり、屈辱 ⚔️ プライド"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "失敗との向き合いと教訓の獲得"
+    pattern_role: ["【Overcoming Monster】再起への準備", "【Educational】真の学習"]
+    key_events:
+      - "失敗の原因を深く反省し分析"
+      - "謙虚な心で他者から学ぶ姿勢"
+      - "真の実力と準備の重要性を理解"
+    character_dynamics: "主人公 🤝 教訓（素直な受容）、失敗の記憶 → 成長（学習の原動力）"
+    conflict_state: "学習意欲 ⚔️ 過去の慢心、謙虚さ 🤝 成長への意志"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "学んだ教訓による真の勝利と成長"
+    pattern_role: ["【Overcoming Monster】真の勝利", "【Educational】成長の証明"]
+    key_events:
+      - "教訓を活かした新たな戦略で怪物に挑戦"
+      - "謙虚さと準備による見事な勝利"
+      - "人として大きく成長した姿の証明"
+    character_dynamics: "主人公+教訓 ⚔️ 怪物（真の実力による勝利）、成長した主人公 → 周囲（尊敬の獲得）"
+    conflict_state: "真の実力 ⚔️ 慢心（実力の勝利）、成長 🤝 新たな謙虚さ"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "才能はあるが未熟で慢心しがちな人物"
+  mentor: "経験豊富で主人公に教訓を授ける存在"
+  monster: "主人公の未熟さを映す鏡、乗り越えるべき試練"
+  critics: "主人公の慢心を指摘する人々"
+  supporters: "成長を見守る理解者たち"
+
+object_types:
+  pride_symbol: "慢心を象徴するアイテム"
+  lesson_tool: "教訓を学ぶための道具・体験"
+  growth_marker: "成長を示すシンボル"
+
+location_functions:
+  overconfidence_stage: "慢心を露呈する場所"
+  failure_ground: "決定的な失敗を経験する場所"
+  learning_space: "謙虚に学ぶ場所"
+  redemption_arena: "成長を証明する最終戦場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "主人公の慢心を読者も理解できるよう描く"
+    - "失敗の痛みと学習過程を丁寧に表現"
+    - "成長の証拠を具体的な行動変化で示す"
+    - "教訓を押し付けがましくなく伝える"
+  
+  common_pitfalls:
+    - "主人公が最初から嫌な奴すぎる"
+    - "失敗が主人公の責任でなく運の問題"
+    - "成長が急激すぎて不自然"
+    - "教訓が説教臭い"
+  
+  success_keys:
+    - "共感できる主人公の設定"
+    - "段階的で説得力のある成長過程"
+    - "自然で心に響く教訓の提示"
+    - "読者も学べる普遍的なテーマ"
+
+# 参考事例
+reference_examples:
+  literary: "イカロスの神話（慢心による墜落と教訓）"
+  modern: "カラテキッド（師弟関係による成長）"
+  case_study: "慢心から学習への成長パターンの物語"

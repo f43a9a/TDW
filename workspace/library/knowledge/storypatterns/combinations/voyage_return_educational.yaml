@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Voyage and Return × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return × Educational"
+  pattern_id: "voyage_return_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "VoyageAndReturn"  # 旅と帰還
+    message_type: "教育的"  # Educational
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "educational"
+    - "knowledge_journey"
+    - "learning_adventure"
+    - "wisdom_acquisition"
+    - "intellectual_growth"
+
+# パターン概要
+concept: "異世界での学習体験や知識の獲得を通じて、新しい学問や技能、知恵を身につけ、故郷に帰ってその知識を活用したり伝えたりする教育的成長の物語。旅自体が学習の過程"
+
+central_theme: "学習の旅、知識の獲得、知的成長、教育の伝承"
+
+target_message: "真の学習は教室や書物の中だけではなく、世界との直接的な出会いと体験を通じて得られる。学んだ知識や知恵は他者と共有してこそ意味を持つ"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "学習への渇望 vs 異世界の学習環境の困難や障壁"
+    secondary: "新しい知識 vs 既存の信念や故郷の反対"
+  
+  internal_conflict:
+    primary: "学習への情熱 vs 困難や挫折への恐怖（軽微）"
+    secondary: "知識を独占したい欲望 vs 他者と共有する意義"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "知識への渇望と学習機会を求めて異世界へ"
+    pattern_role: ["【Voyage and Return】学習への旅立ち", "【Educational】知識欲求の芽生え"]
+    key_events:
+      - "故郷では得られない知識や学習機会への強い渇望"
+      - "特定の学問、技能、知恵を求めて異世界への旅立ち"
+      - "学習への純粋な情熱と知識への尊敬の気持ち"
+    character_dynamics: "主人公 ⚔️ 故郷の学習環境（物足りなさ）、知識欲 → 異世界（学習への希望）"
+    conflict_state: "現状の知識 ⚔️ 求める知識、故郷 ⚔️ 学習機会の不足"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "異世界での新しい学習と知識の獲得"
+    pattern_role: ["【Voyage and Return】異世界での学習体験", "【Educational】知識の蓄積と応用"]
+    key_events:
+      - "異世界の優れた先生や学者たちからの指導"
+      - "新しい学問、技能、思考法の習得と実践"
+      - "学習の喜びと知識が広がることの充実感"
+    character_dynamics: "主人公 🤝 異世界の学者（知識の伝授）、学習 → 知的成長（学問の深まり）"
+    conflict_state: "学習 🤝 知識の充実、新しい知識 → 世界観の拡大"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "学習の困難さと知識の限界の実感"
+    pattern_role: ["【Voyage and Return】学習の障壁", "【Educational】真の学習の試練"]
+    key_events:
+      - "高度な学問や複雑な知識の習得での困難や挫折"
+      - "文化的違いや言語の壁によるコミュニケーションの障害"
+      - "知識を完全に理解することの困難さや限界を実感"
+    character_dynamics: "高度な学問 ⚔️ 主人公の能力（学習の壁）、主人公 ⚔️ 文化的障壁（理解の困難）"
+    conflict_state: "学習意欲 ⚔️ 現実の障壁、知識欲 ⚔️ 理解の限界"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "学習の意味への疑問と最大の教育的危機"
+    pattern_role: ["【Voyage and Return】帰還の危機", "【Educational】学習の意義への問い"]
+    key_events:
+      - "学んだ知識が故郷では全く役に立たないことへの絶望"
+      - "学習の意味や知識の価値そのものへの最大の疑問"
+      - "故郷への帰還を諦めたくなるほどの学習への失望"
+    character_dynamics: "知識の実用性 ⚔️ 理想的期待（学習の危機）、主人公 ⚔️ 学習の意味（根本的疑問）"
+    conflict_state: "知識 ⚔️ 実用性の不一致、学習 ⚔️ 意味への疑問"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "学習の真の意味を理解し知識を伝承する使命で帰還"
+    pattern_role: ["【Voyage and Return】故郷への帰還", "【Educational】教育の伝承と実践"]
+    key_events:
+      - "学習の真の価値は他者と共有し教えることにあると理解"
+      - "知識を伝え、教える使命を持って故郷に帰還"
+      - "故郷での教育活動や知識の普及、学習環境の改善"
+    character_dynamics: "主人公 🤝 教育の使命（学習の完成）、知識 → 他者への伝授（教育の循環）"
+    conflict_state: "学習 🤝 教育の使命（教育的完成）、知識 → 社会貢献"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "知識への純粋な情熱を持つ学習者"
+  wise_teacher: "異世界で深い知識と知恵を授ける先生"
+  fellow_students: "同じく学習に励む仲間たち"
+  knowledge_guardian: "知識や学問を守り伝える責任を持つ人物"
+  hometown_students: "主人公が故郷で教えることになる生徒たち"
+
+object_types:
+  learning_tools: "学習や研究のための道具や教材"
+  knowledge_artifacts: "異世界で得た貴重な書物や資料"
+  teaching_materials: "故郷で知識を伝えるための教材や手段"
+
+location_functions:
+  limited_hometown: "学習機会が限られた故郷の環境"
+  academy_of_learning: "高度な学習が行われる異世界の学院"
+  knowledge_treasury: "貴重な知識や学問が集積された場所"
+  teaching_ground: "故郷で知識を伝える新しい教育の場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "学習への純粋な情熱と知識欲を魅力的に描く"
+    - "異世界での学習体験を具体的かつ興味深く表現"
+    - "学習の困難さと喜びの両面をバランスよく描写"
+    - "知識の伝承と教育の意義を自然に示す"
+  
+  common_pitfalls:
+    - "学習過程が順調すぎて現実味がない"
+    - "知識偏重で人間的成長が描かれない"
+    - "教育の価値が説教臭くなる"
+    - "異世界の学習環境が理想化されすぎる"
+  
+  success_keys:
+    - "読者が共感できる学習への情熱"
+    - "リアルで魅力的な学習体験の描写"
+    - "段階的で納得できる知的成長"
+    - "教育の社会的意義の自然な表現"
+
+# 参考事例
+reference_examples:
+  literary: "不思議の国のアリス（新しい知識と理解の旅）"
+  modern: "ハリー・ポッター（魔法の学習と成長）"
+  case_study: "異世界での学習体験と故郷での教育実践の物語パターン"

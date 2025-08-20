@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Tragedy × Philosophical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Philosophical"
+  pattern_id: "tragedy_philosophical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "哲学的"  # Philosophical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "philosophical"
+    - "intellectual_hubris"
+    - "wisdom_tragedy"
+    - "philosophical_fall"
+    - "truth_obsession"
+
+# パターン概要
+concept: "真理や絶対的知識への傲慢な追求が原因で、主人公が哲学的な確信に執着するあまり人間性や現実との繋がりを失い、最終的には思考することの限界と謙虚さの重要性を悲劇的に学ぶ物語"
+
+central_theme: "哲学的傲慢、真理の絶対化、思考の限界、人間的謙虚"
+
+target_message: "真の哲学的知恵は絶対的確信ではなく謙虚な疑問にある。真理への傲慢な執着は人間性を破壊し、思考と生活を分離させる。最も深い知恵は、知らないことを知ることと、思考の限界を受け入れることから生まれる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "絶対的真理への追求 vs 現実的な人間生活"
+    secondary: "哲学的確信 vs 他者の異なる価値観や視点"
+  
+  internal_conflict:
+    primary: "知的傲慢の暴走 vs 謙虚な知恵への回帰（物語の核）"
+    secondary: "抽象的思考への執着 vs 具体的現実への愛情"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "哲学的野心と真理への強い渇望"
+    pattern_role: ["【Tragedy】哲学的野心を持つ主人公", "【Philosophical】真理探求の開始"]
+    key_events:
+      - "深い哲学的疑問に魅せられ、絶対的真理を求める強い欲望"
+      - "哲学的思考において並外れた才能や洞察力を示す"
+      - "真理を発見すれば全てが解決できるという確信と野心"
+    character_dynamics: "主人公 → 哲学的野心（真理への渇望）、才能 → 知的自信（傲慢の萌芽）"
+    conflict_state: "真理欲 🤝 哲学的動機、野心 → 知的目標"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "哲学的洞察の頂点と知的優越感"
+    pattern_role: ["【Tragedy】哲学的成功の絶頂", "【Philosophical】深い洞察の獲得"]
+    key_events:
+      - "期待以上の哲学的洞察や思想的突破を達成"
+      - "自分が真理に近づいた、または発見したという確信"
+      - "他の人々が理解できない高度な哲学的境地に到達した優越感"
+    character_dynamics: "主人公 🤝 哲学的成功（知的絶頂）、洞察 → 確信（傲慢の確立）"
+    conflict_state: "洞察 🤝 自信、確信 → 知的傲慢"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "哲学的傲慢による現実との乖離"
+    pattern_role: ["【Tragedy】現実からの遊離", "【Philosophical】思考の歪みの露呈"]
+    key_events:
+      - "哲学的確信に執着し、異なる視点や現実を軽視し始める"
+      - "抽象的思考に没頭するあまり、具体的な人間関係や生活を疎かに"
+      - "自分の哲学に合わない現実や他者を間違いとして排除する傾向"
+    character_dynamics: "確信 ⚔️ 現実（乖離の始まり）、傲慢 ⚔️ 他者の視点（独善の形成）"
+    conflict_state: "抽象思考 ⚔️ 具体的現実、独善 ⚔️ 他者への配慮"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "哲学的確信による決定的な破綻"
+    pattern_role: ["【Tragedy】悲劇的破滅", "【Philosophical】思考の限界への直面"]
+    key_events:
+      - "哲学的傲慢が原因で重要な人間関係や現実的価値を完全に失う"
+      - "自分の哲学的確信が間違いや限界を持つことを痛烈に実感"
+      - "抽象的思考に逃避した結果、人間的現実から完全に孤立"
+    character_dynamics: "傲慢 ⚔️ 現実の痛撃（悲劇的覚醒）、確信 ⚔️ 限界の露呈（哲学的危機）"
+    conflict_state: "傲慢 ⚔️ 現実の反撃、孤立 ⚔️ 人間性への渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "思考の限界の受容と謙虚な知恵"
+    pattern_role: ["【Tragedy】悲劇的カタルシス", "【Philosophical】哲学的謙虚の獲得"]
+    key_events:
+      - "自分の哲学的限界と傲慢を深く認識し、謙虚さの重要性を理解"
+      - "絶対的真理ではなく、疑問と対話こそが哲学の本質だと悟る"
+      - "人間的現実と思考の調和を求めて再生するか、悲劇的教訓を残す"
+    character_dynamics: "主人公 🤝 哲学的謙虚（悲劇的知恵）、限界の受容 → 真の哲学（哲学的カタルシス）"
+    conflict_state: "謙虚 🤝 真の知恵（悲劇的調和）、限界 → 哲学の深化"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "哲学的才能を持つが傲慢になりやすい思想家"
+  humble_philosopher: "謙虚で現実的な知恵を持つ対比的な哲学者"
+  reality_anchors: "主人公を現実に繋ぎ止めようとする家族や友人"
+  intellectual_enablers: "主人公の傲慢を助長する取り巻きや崇拝者"
+  practical_wisdom: "実生活での知恵を体現し、主人公に警告を与える人物"
+
+object_types:
+  philosophical_texts: "主人公の確信を支える哲学的著作や理論"
+  reality_fragments: "疎かにされた現実的価値や人間関係の証"
+  wisdom_mirror: "真の哲学的知恵を映し出す謙虚さの象徴"
+
+location_functions:
+  ivory_tower: "現実から隔離された純粋思考の場"
+  abandoned_relationships: "哲学的傲慢により放棄された人間的空間"
+  collision_point: "確信と現実が激突する衝突の場"
+  humility_sanctuary: "限界を受け入れ謙虚な知恵を得る聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "哲学的傲慢を知的魅力と共に描き、共感できる形で表現"
+    - "抽象思考と現実生活の対立を具体的に描写"
+    - "思考の限界を受け入れることの美しさを表現"
+    - "悲劇的教訓を読者の知的成長に繋げる"
+  
+  common_pitfalls:
+    - "哲学や思考を一方的に否定する"
+    - "主人公の傲慢が極端すぎて非現実的"
+    - "抽象的すぎて読者が理解できない"
+    - "結末が絶望的で建設的教訓がない"
+  
+  success_keys:
+    - "読者が共感できる知的好奇心と野心"
+    - "哲学的思考の魅力と危険性の両面描写"
+    - "人間性と思考の調和の重要性を感動的に表現"
+    - "謙虚な知恵への深い洞察"
+
+# 参考事例
+reference_examples:
+  literary: "『博士の愛した数式』の逆パターン（知性の傲慢による破綻）"
+  modern: "『ビューティフル・マインド』（天才の孤立と現実回帰）"
+  case_study: "哲学的傲慢により現実を失い、思考の限界と謙虚さを悲劇的に学ぶ知恵獲得物語パターン"

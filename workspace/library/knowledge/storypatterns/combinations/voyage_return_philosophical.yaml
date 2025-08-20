@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Voyage and Return × Philosophical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return × Philosophical"
+  pattern_id: "voyage_return_philosophical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "VoyageAndReturn"  # 旅と帰還
+    message_type: "哲学的"  # Philosophical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "philosophical"
+    - "wisdom_journey"
+    - "truth_seeking"
+    - "philosophical_awakening"
+    - "existential_discovery"
+
+# パターン概要
+concept: "哲学的な疑問や真理への探求を動機として異世界へ旅立ち、異なる思考や哲学との出会いを通じて深い知恵や存在的理解を得て故郷に帰る思索の物語。旅が哲学的覚醒の過程"
+
+central_theme: "哲学的探求、真理の追求、存在的理解、知恵の獲得"
+
+target_message: "真の哲学的知恵は抽象的な思辨だけではなく、世界との直接的な出会いと体験を通じて得られる。異なる世界観や思考との対話が自分の哲学を深め、生きた知恵として習得させる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "哲学的探求 vs 異世界の異なる哲学や思考システム"
+    secondary: "新しい真理 vs 既存の信念や価値観の破綻"
+  
+  internal_conflict:
+    primary: "簡単な答えへの渇望 vs 複雑な真実への受容（物語の核）"
+    secondary: "哲学的確信 vs 疑問や懐疑への謙虚"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "哲学的疑問の芽生えと真理を求めて異世界へ"
+    pattern_role: ["【Voyage and Return】哲学的動機での旅立ち", "【Philosophical】根本的疑問の発生"]
+    key_events:
+      - "日常生活で感じる漠然とした疑問や存在への疑問"
+      - "人生や世界の意味、真理の本質を求める強い衝動"
+      - "故郷では得られない哲学的答えを求めて異世界へ"
+    character_dynamics: "主人公 ⚔️ 既存の世界観（哲学的不満）、根本的疑問 → 異世界（真理への渇望）"
+    conflict_state: "既知の世界 ⚔️ 未知の真理、日常 ⚔️ 哲学的渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "異世界での哲学的対話と最初の洞察"
+    pattern_role: ["【Voyage and Return】異世界での哲学的体験", "【Philosophical】思考の深化"]
+    key_events:
+      - "異なる哲学的伝統や思考法を持つ賢者たちとの出会い"
+      - "新しい哲学的観点や思考法の学習と実践"
+      - "哲学的対話や省察を通じた最初の深い洞察"
+    character_dynamics: "主人公 🤝 異世界の哲学者（知的交流）、新しい思考 → 哲学的成長（洞察の深まり）"
+    conflict_state: "学習 🤝 哲学的成長、新しい観点 → 理解の拡大"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "哲学的知識の限界と真理の複雑さの実感"
+    pattern_role: ["【Voyage and Return】哲学的困難", "【Philosophical】真理の複雑さへの直面"]
+    key_events:
+      - "どんなに学んでも答えの得られない究極的な問いに直面"
+      - "異なる哲学的立場や思考法の間での矛盾や対立"
+      - "真理の絶対性への疑問や哲学的思考の限界を実感"
+    character_dynamics: "究極的問い ⚔️ 人間の知性（知識の限界）、主人公 ⚔️ 哲学的確信（疑問への開放）"
+    conflict_state: "真理への渇望 ⚔️ 現実の複雑さ、確信 ⚔️ 懐疑と謙虚"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "哲学的思考の意味への最大の疑問と虚無感"
+    pattern_role: ["【Voyage and Return】帰還の危機", "【Philosophical】哲学的懐疑の極限"]
+    key_events:
+      - "哲学的探求そのものの意味や価値への最大の疑問"
+      - "真理どころか、知識や思考自体の可能性への深い懐疑"
+      - "哲学的思考の結果としての虚無感や絶望を体験"
+    character_dynamics: "哲学的懐疑 ⚔️ 主人公（最深の精神的危機）、主人公 ⚔️ 思考の意味（根本的疑問）"
+    conflict_state: "哲学 ⚔️ 虚無感、思考 ⚔️ 意味への疑問"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "思考すること自体の意味を理解し生きた哲学で帰還"
+    pattern_role: ["【Voyage and Return】故郷への帰還", "【Philosophical】生きた哲学の実現"]
+    key_events:
+      - "答えよりも問いを持ち続けることの価値を理解"
+      - "哲学的思考を日常生活で実践する生き方を発見"
+      - "深い哲学的知恵と謙虚を持って故郷に帰還"
+    character_dynamics: "主人公 🤝 生きた哲学（哲学的調和）、哲学的知恵 → 日常への応用（知恵の実践）"
+    conflict_state: "哲学 🤝 日常実践（生きた思考）、疑問 → 知恵の源泉"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "真理や意味を求めて止まない哲学的探求者"
+  philosophical_sage: "異世界で深い哲学的知恵を授ける賢者"
+  thought_challenger: "主人公の思考を挑戦し深める対話相手"
+  skeptical_voice: "哲学的思考の意味を疑う懐疑論者"
+  wisdom_community: "哲学的思考を共有する思考者の共同体"
+
+object_types:
+  philosophical_texts: "異世界の深い哲学思想が記された書物"
+  thought_catalyst: "思考を深めるための道具や状況"
+  wisdom_essence: "異世界で得た哲学的洞察や知恵"
+
+location_functions:
+  questioning_ground: "疑問が芽生える日常の世界"
+  academy_of_thought: "異世界の哲学的思考が交流する学院"
+  paradox_chamber: "矛盾や懐疑と対峙する思考の場"
+  wisdom_sanctuary: "生きた哲学を実践する知恵の聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "哲学的疑問を読者が共感できる形で提示"
+    - "異世界の哲学的思考を魅力的かつ理解しやすく"
+    - "哲学的成長の過程を段階的に表現"
+    - "生きた哲学の実践を具体的に示す"
+  
+  common_pitfalls:
+    - "哲学が抽象的で理解しづらい"
+    - "哲学的議論が説教臭くなる"
+    - "主人公が独善的な思考家になる"
+    - "結末が悲観的で希望がない"
+  
+  success_keys:
+    - "日常から始まる親しみやすい哲学的疑問"
+    - "魅力的で個性的な哲学者たち"
+    - "段階的で納得できる哲学的深化"
+    - "希望と知恵に満ちた哲学的結論"
+
+# 参考事例
+reference_examples:
+  literary: "ソフィーの世界（ヨスタイン・ゴルデル）"
+  modern: "マトリックス（現実とは何かの哲学的問い）"
+  case_study: "異世界での哲学的体験を通じた知恵の獲得と生きた思考の実践物語パターン"

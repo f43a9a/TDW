@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Social"
+  pattern_id: "comedy_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "社会的"  # Social
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "social"
+    - "social_harmony"
+    - "community_healing"
+    - "collective_joy"
+    - "social_commentary"
+
+# パターン概要
+concept: "社会的な偏見、階級格差、権力の濫用などの社会問題を笑いを通じて描きながら、最終的には理解と和解によって調和のとれた共同体を実現する喜劇。コメディの力で社会的障壁を乗り越え、皆が幸せになる結末"
+
+central_theme: "社会的調和、階級の壁の克服、偏見の解消、共同体の結束"
+
+target_message: "笑いは人々を結びつける最も強力な力の一つ。社会的な壁や偏見も、お互いの人間性を理解し、共に笑い合うことで乗り越えることができる。真の社会的調和は支配や強制ではなく、相互理解と共感から生まれる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "異なる社会階層や立場の人々の間の誤解や偏見"
+    secondary: "既存の社会システムや権力構造による障壁"
+  
+  internal_conflict:
+    primary: "偏見や固定観念への執着 vs 他者への開放性と理解（軽微）"
+    secondary: "自分の立場への執着 vs より大きな共同体への貢献"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "社会的分断と偏見に満ちた初期状況の設定"
+    pattern_role: ["【Comedy】社会的な設定と登場人物", "【Social】社会的問題の提示"]
+    key_events:
+      - "異なる社会階層、職業、立場の人々の間に存在する偏見や誤解"
+      - "社会的なルールや慣習によって分離された人々の紹介"
+      - "表面的には平和だが、根深い社会的分断が存在する状況"
+    character_dynamics: "上流階級 ⚔️ 下層階級（社会的格差）、既得権益者 ⚔️ 改革者（立場の対立）"
+    conflict_state: "社会的分断 ⚔️ 共同体の理想、偏見 ⚔️ 相互理解の可能性"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "偶然の出会いや状況で異なる立場の人々が接触"
+    pattern_role: ["【Comedy】コメディ的な出会い", "【Social】社会的境界の一時的越境"]
+    key_events:
+      - "予期しない状況や誤解で異なる社会層の人々が一緒に行動することに"
+      - "最初は戸惑いながらも、お互いの人間性の片鱗を発見"
+      - "社会的な立場を超えた小さな協力や理解の瞬間"
+    character_dynamics: "異なる階層の人々 🤝 偶然の協力（社会的学習）、偏見 → 人間性の発見（相互理解の芽生え）"
+    conflict_state: "初期の警戒 🤝 好奇心、社会的役割 ⚔️ 個人的な魅力"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "社会的な圧力と既存システムからの反発"
+    pattern_role: ["【Comedy】コメディ的な障害", "【Social】社会的圧力の介入"]
+    key_events:
+      - "社会的な立場や周囲からの圧力で関係が複雑化"
+      - "既得権益者や保守的な人々からの反対や妨害"
+      - "誤解や社会的なルールによって一時的に分離される"
+    character_dynamics: "社会的圧力 ⚔️ 個人的な絆（外的な障害）、伝統的価値観 ⚔️ 新しい関係（変化への抵抗）"
+    conflict_state: "社会的義務 ⚔️ 個人的感情、既存秩序 ⚔️ 新しい調和の可能性"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "社会的分断の最大化と関係の危機"
+    pattern_role: ["【Comedy】最大のコメディ的混乱", "【Social】社会的対立の頂点"]
+    key_events:
+      - "誤解や社会的圧力で対立が最大化し、分断が深刻化"
+      - "お互いを理解しかけていた人々が再び敵対的になる"
+      - "社会的な慣習や偏見が最も強く表面化する危機的状況"
+    character_dynamics: "深刻な誤解 ⚔️ 登場人物（関係の危機）、社会的圧力 ⚔️ 個人的な絆（最大の試練）"
+    conflict_state: "分断 ⚔️ 統合への希望、偏見 ⚔️ 理解への渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "笑いと理解による社会的調和の実現"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Social】社会的統合の達成"]
+    key_events:
+      - "コメディ的な展開で誤解が解け、真実が明らかになる"
+      - "異なる立場の人々がお互いの価値と人間性を認め合う"
+      - "社会的な壁を越えた新しい調和のとれた共同体の実現"
+    character_dynamics: "登場人物 🤝 社会的調和（理解による統合）、笑い → 共同体の結束（喜劇的解決）"
+    conflict_state: "相互理解 🤝 社会的調和（最終的統合）、多様性 → 共同体の豊かさ"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "社会的境界を越えて人とつながろうとする心優しい人物"
+  class_representatives: "異なる社会階層を代表する多様な人々"
+  social_gatekeepers: "既存の社会秩序を守ろうとする保守的な人物"
+  bridge_builders: "社会的な壁を越えて調和を作り出す仲介者"
+  community_celebrants: "最終的に新しい調和を共に祝う共同体の人々"
+
+object_types:
+  social_barriers: "階級や立場の違いを象徴する物やシステム"
+  unity_symbols: "人々を結びつける共通の価値や体験"
+  celebration_items: "社会的調和を祝うための道具や装飾"
+
+location_functions:
+  divided_community: "社会的分断が明確な初期の共同体"
+  neutral_meeting_ground: "異なる立場の人々が偶然出会う中立的な場所"
+  conflict_arena: "社会的対立が表面化する公的な場"
+  harmony_celebration: "新しい社会的調和を祝う統合された共同体"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会問題を重すぎず、コメディの軽やかさを保ちながら描く"
+    - "異なる社会層の人々の魅力的で立体的な描写"
+    - "笑いを通じた相互理解の過程を自然に表現"
+    - "社会的調和の実現を感動的かつ説得力を持って描く"
+  
+  common_pitfalls:
+    - "社会批判が説教臭くなる"
+    - "階級や立場の描写がステレオタイプに偏る"
+    - "解決が都合良すぎて現実味がない"
+    - "コメディ要素が社会問題を軽視している印象を与える"
+  
+  success_keys:
+    - "読者が共感できるリアルな社会問題の設定"
+    - "魅力的で人間味あふれる多様な登場人物"
+    - "自然で説得力のある相互理解の発展"
+    - "心温まる社会的調和の実現"
+
+# 参考事例
+reference_examples:
+  literary: "プライドと偏見（階級を越えた理解と愛）"
+  modern: "ズートピア（偏見と差別を乗り越える動物社会）"
+  case_study: "笑いと理解を通じた社会的分断の解消と調和の実現物語パターン"

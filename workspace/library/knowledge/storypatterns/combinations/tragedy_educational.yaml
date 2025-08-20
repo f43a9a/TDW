@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Tragedy × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Educational"
+  pattern_id: "tragedy_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "教育的"  # Educational
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "educational"
+    - "learning_failure"
+    - "wisdom_through_loss"
+    - "educational_hubris"
+    - "knowledge_tragedy"
+
+# パターン概要
+concept: "知識への傲慢さや学習への歪んだ欲望が原因で、主人公が教育的な成功を追求するあまり大切なものを失い、最終的には学ぶことの真の意味を理解させる悲劇的な教訓を得る物語"
+
+central_theme: "知識の傲慢、学習の歪み、教育的代償、真の学びの意味"
+
+target_message: "真の教育は謙虚と愛情を伴うもの。知識や成功への傲慢な追求は大切な人間関係や価値を破壊し、最終的には学ぶことの本来の意味を見失わせる。知識は人を高めるためではなく、他者を理解し愛するためにある"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "知識への野心 vs 人間関係や道徳的価値"
+    secondary: "教育的成功の追求 vs 周囲の人々への配慮"
+  
+  internal_conflict:
+    primary: "知識欲の暴走 vs 謙虚な学習への回帰（物語の核）"
+    secondary: "優越感への執着 vs 他者への共感と理解"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "教育的野心と知識への強い欲望"
+    pattern_role: ["【Tragedy】教育的野心を持つ主人公", "【Educational】学習への強い動機"]
+    key_events:
+      - "学習や教育において並外れた才能や野心を示す主人公"
+      - "知識の獲得や教育的成功への強い渇望と自信"
+      - "学ぶことで他者より優位に立ちたいという潜在的欲望"
+    character_dynamics: "主人公 → 知識への野心（教育的渇望）、才能 → 自信の高まり（傲慢の萌芽）"
+    conflict_state: "知識欲 🤝 向上心、野心 → 教育的目標"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "教育的成功と知識獲得の頂点"
+    pattern_role: ["【Tragedy】教育的成功の絶頂", "【Educational】学習成果の達成"]
+    key_events:
+      - "期待以上の教育的成功や知識の獲得を達成"
+      - "他者からの賞賛や認知で自信と傲慢さが最高潮に"
+      - "学習や知識が自分の優越性を証明するものと錯覚"
+    character_dynamics: "主人公 🤝 教育的成功（絶頂期）、知識 → 優越感（傲慢の形成）"
+    conflict_state: "成功 🤝 自信、知識 → 傲慢さの形成"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "知識の傲慢による人間関係の悪化"
+    pattern_role: ["【Tragedy】傲慢による関係の悪化", "【Educational】学習の歪みの露呈"]
+    key_events:
+      - "知識や教育的成功で他者を見下し、人間関係が悪化"
+      - "学ぶことの真の意味を見失い、単なる競争や優越の手段に"
+      - "家族、友人、同僚など大切な人々との絆が弱まり始める"
+    character_dynamics: "傲慢さ ⚔️ 他者との関係（人間関係の悪化）、知識 ⚔️ 愛情（価値観の歪み）"
+    conflict_state: "傲慢 ⚔️ 人間関係、知識 ⚔️ 共感の欠如"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "教育的傲慢による決定的な喪失"
+    pattern_role: ["【Tragedy】悲劇的破滅", "【Educational】学習の真意への気づき"]
+    key_events:
+      - "知識への傲慢が原因で最も大切な人や機会を失う"
+      - "教育的成功が空虚で無意味なものだったことを痛感"
+      - "孤立し、学ぶことの本来の意味を見失った絶望的状況"
+    character_dynamics: "傲慢 ⚔️ 最大の喪失（悲劇的結末）、主人公 ⚔️ 真の価値（悲劇的気づき）"
+    conflict_state: "傲慢 ⚔️ 決定的喪失、空虚 ⚔️ 真の学びへの渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の学習の意味の理解と悲劇的教訓"
+    pattern_role: ["【Tragedy】悲劇的カタルシス", "【Educational】教育的知恵の獲得"]
+    key_events:
+      - "失ったものの真の価値を理解し、知識の傲慢を深く後悔"
+      - "学ぶことは他者を理解し愛するためであることを悲劇的に学習"
+      - "謙虚な学習者として再生するか、悲劇的教訓を残して終わる"
+    character_dynamics: "主人公 🤝 悲劇的理解（真の学びの発見）、後悔 → 謙虚な知恵（教育的カタルシス）"
+    conflict_state: "後悔 🤝 真の理解（悲劇的調和）、喪失 → 真の学びの価値"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "知識や教育に優れた才能を持つが、傲慢になりやすい人物"
+  humble_teacher: "謙虚で愛情深い真の教育者（対比的存在）"
+  neglected_loved_ones: "主人公の傲慢により軽視される家族や友人"
+  competitive_rivals: "教育的競争を煽る同僚やライバル"
+  wise_observer: "教育の真の意味を理解し、主人公に警告を与える人物"
+
+object_types:
+  knowledge_symbols: "学位、賞、認定など教育的成功の象徴"
+  broken_relationships: "傲慢により破綻した人間関係の証"
+  learning_essence: "真の学習の意味を表す本質的価値"
+
+location_functions:
+  academic_arena: "教育的競争と成功が重視される学問の場"
+  neglected_home: "知識追求により軽視された家庭や私生活"
+  isolation_chamber: "傲慢により孤立した知的な牢獄"
+  wisdom_ruins: "喪失の中で真の学びの意味を発見する廃墟"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "知識への傲慢を現実的で共感できる形で描く"
+    - "教育的成功の空虚さを効果的に表現"
+    - "人間関係の価値と学習の真の意味を対比的に示す"
+    - "悲劇的教訓を読者の心に残る形で提示"
+  
+  common_pitfalls:
+    - "知識や教育を一方的に悪者扱いする"
+    - "主人公の傲慢が極端すぎて共感できない"
+    - "悲劇的結末が絶望的すぎて教訓が伝わらない"
+    - "教育的メッセージが説教臭くなる"
+  
+  success_keys:
+    - "読者が共感できる知識への憧れと野心"
+    - "段階的で自然な傲慢さの発展"
+    - "失われる人間関係の価値を感動的に描写"
+    - "深い教訓と希望を含む悲劇的結末"
+
+# 参考事例
+reference_examples:
+  literary: "『ファウスト』（ゲーテ）- 知識への無制限な欲望"
+  modern: "『ソーシャル・ネットワーク』（成功により失われる友情）"
+  case_study: "知識への傲慢により大切なものを失い、真の学習の意味を悲劇的に理解する教訓物語パターン"

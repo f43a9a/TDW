@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Voyage and Return × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return × Social"
+  pattern_id: "voyage_return_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "VoyageAndReturn"  # 旅と帰還
+    message_type: "社会的"  # Social
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "social"
+    - "social_awareness"
+    - "cultural_understanding"
+    - "community_reform"
+    - "social_responsibility"
+
+# パターン概要
+concept: "異世界での経験を通じて社会問題や文化の違いを深く理解し、社会改善や共同体の利益のために行動する意識を持って故郷に帰る社会改革の物語。個人の成長が社会全体の利益につながる"
+
+central_theme: "社会意識の覚醒、文化的理解、共同体責任、社会改革"
+
+target_message: "異なる社会や文化との出会いは、自分の社会の問題や可能性を新しい視点で見つめさせる。真の個人的成長は社会全体の利益と幸福に貢献できたときに完成する"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "社会意識に目覚めた主人公 vs 既存の社会構造や既得権益"
+    secondary: "異文化で学んだ理想 vs 故郷の現実的制約"
+  
+  internal_conflict:
+    primary: "個人的安全 vs 社会改革への責任感（軽微）"
+    secondary: "故郷への愛着 vs 社会批判的な視点"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "故郷の社会問題への無関心と異世界への移行"
+    pattern_role: ["【Voyage and Return】異世界への出発", "【Social】社会意識の欠如"]
+    key_events:
+      - "故郷の社会問題や不平等に気づかない、または無関心な状態"
+      - "個人的な目的や情緒的理由で異世界へと旅立つ"
+      - "社会的視点や共同体意識の欠如した初期状態"
+    character_dynamics: "主人公 ⚔️ 社会問題（無関心や無知）、個人的動機 → 異世界（社会意識の欠如）"
+    conflict_state: "個人主義 ⚔️ 社会的責任、無関心 ⚔️ 社会問題の存在"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "異文化での社会的気づきと初期の学習"
+    pattern_role: ["【Voyage and Return】異世界での新しい経験", "【Social】社会意識の芽生え"]
+    key_events:
+      - "異なる社会構造、文化、価値観との出会い"
+      - "異文化での協力、連帯、相互支援の美しさを体験"
+      - "故郷では見えなかった社会的問題や共同体の可能性への気づき"
+    character_dynamics: "主人公 🤝 異文化の人々（社会的学習）、新しい価値観 → 社会意識（共同体的覚醒）"
+    conflict_state: "学習 🤝 社会的成長、新しい視点 → 共同体意識"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "社会問題の複雑さと改革の困難さの実感"
+    pattern_role: ["【Voyage and Return】異世界での困難", "【Social】社会改革の障壁"]
+    key_events:
+      - "社会改革や問題解決の複雑さ、制度的な障壁に直面"
+      - "異文化でも存在する社会問題や不平等の発見"
+      - "理想と現実のギャップ、個人の力の限界を実感"
+    character_dynamics: "社会問題の複雑さ ⚔️ 主人公の理想（改革の困難）、主人公 ⚔️ 制度的障壁（個人の限界）"
+    conflict_state: "社会正義 ⚔️ 現実の制約、理想 ⚔️ 実現の隞壁"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "社会改革への絶望と最終的な社会的受容"
+    pattern_role: ["【Voyage and Return】帰還の危機", "【Social】社会的使命の最終確認"]
+    key_events:
+      - "社会改革の絶望的な困難さや個人の無力感を痛感"
+      - "それでも社会のために行動し続けるかの最終的な選択"
+      - "共同体への責任と個人的幸福の間での最大の葛藤"
+    character_dynamics: "社会的絶望 ⚔️ 主人公（社会的使命への最終的問い）、主人公 ⚔️ 個人的幸福（最終的な選択）"
+    conflict_state: "社会的使命 ⚔️ 個人的安全、共同体の利益 ⚔️ 自己保存"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "社会的使命を持って故郷に帰還し共同体改善に着手"
+    pattern_role: ["【Voyage and Return】故郷への帰還", "【Social】社会改革の実践"]
+    key_events:
+      - "社会的使命感と共同体意識を持って故郷に帰還"
+      - "異文化で学んだ知恵を活用した地域社会改善の開始"
+      - "個人の成長が社会全体の利益に貢献するサイクルの実現"
+    character_dynamics: "主人公 🤝 社会改革の使命（社会的調和）、異文化の知恵 → 故郷改善（社会的実践）"
+    conflict_state: "社会意識 🤝 実践的行動（社会改革）、個人の成長 → 社会貢献"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "異文化体験を通じて社会意識に目覚める人物"
+  cultural_teacher: "異文化の社会システムや価値観を教える指導者"
+  community_organizer: "地域社会の問題解決に取り組むリーダー"
+  resistance_voice: "社会改革に反対する既得権益代表"
+  hometown_community: "主人公の社会改革に対応する故郷の人々"
+
+object_types:
+  cultural_wisdom: "異文化で学んだ社会システムや価値観"
+  social_tool: "社会改革や問題解決のための手段や方法"
+  community_symbol: "共同体の団結や連帯を象徴するアイテム"
+
+location_functions:
+  insular_hometown: "社会問題に無関心な闉鎖的な故郷"
+  progressive_society: "社会問題に意識的に取り組む異文化社会"
+  reform_battlefield: "社会改革と既得権益が対立する現場"
+  transformed_community: "改革が進んだ新しい故郷の共同体"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "異文化の社会システムを魅力的かつ具体的に描写"
+    - "主人公の社会意識の覚醒を段階的に表現"
+    - "社会改革の困難さと重要性をバランスよく描く"
+    - "個人の成長と社会貢献の関係を自然に示す"
+  
+  common_pitfalls:
+    - "社会批判が説教臭くなる"
+    - "異文化が理想化されすぎる"
+    - "社会改革が単純すぎる解決で終わる"
+    - "主人公が独善的な社会改革家になる"
+  
+  success_keys:
+    - "読者が共感できる社会問題の設定"
+    - "リアルで魅力的な異文化描写"
+    - "段階的で納得できる社会意識の成長"
+    - "希望と実践的可能性に満ちた結末"
+
+# 参考事例
+reference_examples:
+  literary: "ガリバー旅行記（社会批判と改革意識）"
+  modern: "ブラックパンサー（アフリカ文化と社会改革）"
+  case_study: "異文化体験を通じた社会意識の覚醒と地域改革の物語パターン"

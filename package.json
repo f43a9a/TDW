@@ -1,0 +1,22 @@
+{
+  "name": "tdw-system",
+  "version": "1.0.0",
+  "description": "Test-Driven Writing System with textlint integration",
+  "dependencies": {
+    "@gyugyu/textlint-plugin-yaml": "^0.1.2",
+    "express": "^5.1.0",
+    "textlint": "^14.0.0",
+    "textlint-plugin-yaml": "^0.0.1",
+    "textlint-rule-preset-ja-spacing": "^2.4.0",
+    "textlint-rule-preset-ja-technical-writing": "^10.0.1"
+  },
+  "type": "module",
+  "scripts": {
+    "lint": "textlint **/*.md **/*.yaml",
+    "lint:fix": "textlint --fix **/*.md **/*.yaml",
+    "server:engine": "node system/server/textlint_engine_server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

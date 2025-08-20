@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Quest × Paradoxical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Paradoxical"
+  pattern_id: "quest_paradoxical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "逆説的"  # Paradoxical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "quest"
+    - "paradoxical"
+    - "ironic_discovery"
+    - "unexpected_truth"
+    - "journey_contradiction"
+    - "wisdom_through_failure"
+
+# パターン概要
+concept: "目的の達成が皮肉にも求めていたものとは正反対の真実を明らかにする探求。旅の終わりに見つけるのは、出発時に求めていたものの無意味さ"
+
+central_theme: "目的と結果の逆転、真の宝物の発見、成功の皮肉、内面の変化"
+
+target_message: "外的な宝物を求める旅が、実は内面の真実を発見する過程だった。求めていたものは既に持っていたことに気づく皮肉な叡智"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "探求者 vs 目的物を守る試練や敵対者"
+    secondary: "表面的な成功 vs 内面的な疑問"
+  
+  internal_conflict:
+    primary: "外的な栄光への執着 vs 内面の成長への気づき（物語の核）"
+    secondary: "当初の信念 vs 新たな理解"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "偉大な宝物への執着と探求の開始"
+    pattern_role: ["【Quest】探求への召命", "【Paradoxical】誤った価値観の確立"]
+    key_events:
+      - "伝説的な宝物や力への強い欲望"
+      - "外的な成功こそが幸福という信念"
+      - "困難を承知での旅立ち"
+    character_dynamics: "主人公 → 宝物（執着）、既存の幸福 ⚔️ 野心（軽視と拒絶）"
+    conflict_state: "欲望 🤝 行動、現在の幸福 ⚔️ 未来への野望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "仲間との出会いと最初の成功"
+    pattern_role: ["【Quest】順調な進展", "【Paradoxical】成功の錯覚"]
+    key_events:
+      - "同じ目的を持つ仲間との出会い"
+      - "最初の試練の克服と自信の高まり"
+      - "目的への執着のさらなる強化"
+    character_dynamics: "主人公+仲間 ⚔️ 試練（表面的勝利）、執着 → 確信（深まる誤解）"
+    conflict_state: "成功 🤝 自信、真の価値 ⚔️ 表面的価値"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "犠牲の増大と最初の疑問"
+    pattern_role: ["【Quest】重大な犠牲", "【Paradoxical】矛盾の表出"]
+    key_events:
+      - "仲間の負傷や大切なものの喪失"
+      - "目的達成のための道徳的な妥協"
+      - "求めているものへの最初の疑問"
+    character_dynamics: "目的 ⚔️ 犠牲（代償の認識）、主人公 ⚔️ 疑問（内的葛藤）"
+    conflict_state: "執着 ⚔️ 良心、外的成功 ⚔️ 内的平和"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "目的達成と空虚さの発見"
+    pattern_role: ["【Quest】目標への到達", "【Paradoxical】皮肉な真実"]
+    key_events:
+      - "ついに宝物を手に入れる"
+      - "期待していた満足感の不在"
+      - "失ったものの大きさの実感"
+    character_dynamics: "宝物 ⚔️ 満足感（期待の裏切り）、成功 → 空虚（皮肉な結果）"
+    conflict_state: "達成 ⚔️ 充実、外的成功 ⚔️ 内的空虚"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の宝物の発見と皮肉な悟り"
+    pattern_role: ["【Quest】真の発見", "【Paradoxical】逆説的な知恵"]
+    key_events:
+      - "宝物を手放すか、その無価値さを受け入れる"
+      - "旅で得た経験や仲間こそが真の宝物だったと悟る"
+      - "求めていたものは既に持っていたことへの気づき"
+    character_dynamics: "主人公 🤝 真の価値（内的調和）、旅の経験 → 知恵（逆説的な成長）"
+    conflict_state: "放棄 🤝 獲得（逆説的統合）、空虚 → 充実"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "外的成功に執着する野心家"
+  companions: "旅を共にし、真の価値を体現する仲間"
+  guardian: "宝物を守り、試練を課す存在"
+  wise_fool: "愚者として真実を語る人物"
+  lost_seeker: "同じ過ちを犯した先人"
+
+object_types:
+  false_grail: "求めていた偽りの宝物"
+  true_treasure: "旅で得た真の価値（経験、友情等）"
+  mirror_of_truth: "真実を映し出す象徴的アイテム"
+
+location_functions:
+  ambitious_start: "野心に燃える出発地点"
+  trial_grounds: "試練と犠牲の場"
+  hollow_summit: "空虚な達成の頂点"
+  wisdom_return: "真の理解に至る帰還地"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "主人公の執着を読者が理解できるよう描く"
+    - "犠牲と代償を段階的に積み重ねる"
+    - "空虚さの発見を説得力を持って表現"
+    - "皮肉な悟りに深い意味を込める"
+  
+  common_pitfalls:
+    - "最初から結末が見え透いている"
+    - "逆説が単なる失敗談になる"
+    - "教訓が説教臭くなる"
+    - "主人公の成長が浅い"
+  
+  success_keys:
+    - "読者も騙される巧妙な構成"
+    - "段階的な価値観の転換"
+    - "深い哲学的洞察"
+    - "希望を含んだ皮肉な結末"
+
+# 参考事例
+reference_examples:
+  literary: "錬金術師（パウロ・コエーリョ）"
+  modern: "インディ・ジョーンズ（聖杯の選択）"
+  case_study: "外的探求が内的発見に至る逆説的パターン"

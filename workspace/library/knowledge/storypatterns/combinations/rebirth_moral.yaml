@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rebirth × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rebirth × Moral"
+  pattern_id: "rebirth_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Rebirth"  # 再生
+    message_type: "道徳的"  # Moral
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rebirth"
+    - "moral"
+    - "redemption"
+    - "love_conquers"
+    - "transformation"
+    - "beauty_and_beast"
+
+# パターン概要
+concept: "愛や思いやりが、どんなに冷たく頑なな心をも溶かすことができる、という教訓的な物語。『美女と野獣』が典型的な例"
+
+central_theme: "愛の変容力、無償の愛、内面的美しさ、人間性の回復"
+
+target_message: "真の愛には人を変える力がある。どんなに冷たく閉ざされた心も、無償の愛と優しさによって生まれ変わることができる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公の冷酷な態度 vs 救済者の無償の愛"
+    secondary: "闇の状態 vs 愛による光の侵入"
+  
+  internal_conflict:
+    primary: "他者を拒絶する歪んだ心 vs 愛を受け入れたいという、かすかな良心（物語の核）"
+    secondary: "過去のトラウマ vs 新しい関係への希望"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "闇の状態での孤独と他者への拒絶"
+    pattern_role: ["【Rebirth】闇の状態の確立", "【Moral】愛の欠如による歪み"]
+    key_events:
+      - "主人公は孤独、呪い、人間不信などの闇の状態にある"
+      - "周囲の人々に冷たく当たり拒絶的な態度"
+      - "愛や優しさを受け入れることができない状態"
+    character_dynamics: "主人公 🤝 闇の状態（完全な同化）、主人公 ⚔️ 周囲の世界（拒絶と対立）"
+    conflict_state: "孤独 🤝 自己防衛、愛の拒絶 ⚔️ 内なる渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "救済者の出現と愛の最初の接触"
+    pattern_role: ["【Rebirth】救済の可能性", "【Moral】無償の愛の提示"]
+    key_events:
+      - "純粋な心を持つ救済者の登場"
+      - "主人公の拒絶にも関わらず諦めない愛情"
+      - "愛の力が少しずつ闇に光を当て始める"
+    character_dynamics: "救済者 ⚔️ 主人公（表面的対立）、救済者 → 愛（無条件の愛の提供）"
+    conflict_state: "愛 🤝 希望の光、拒絶 ⚔️ 受容への恐怖"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "愛に触れることによる内面の動揺"
+    pattern_role: ["【Rebirth】闇の状態の動揺", "【Moral】愛への抵抗"]
+    key_events:
+      - "救済者の愛に触れ、閉ざした心が揺らぎ始める"
+      - "変化への恐怖から、より一層心を閉ざそうとする"
+      - "愛を受け入れることへの激しい内的抵抗"
+    character_dynamics: "愛の影響 ⚔️ 闇の状態（内的な戦い）、主人公 ⚔️ 変化（変化への恐怖）"
+    conflict_state: "愛の力 ⚔️ 心の壁、変化への恐怖 ⚔️ 変化への憧れ"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "救済者の危機と真の愛の覚醒"
+    pattern_role: ["【Rebirth】最深の危機", "【Moral】愛の真の試練"]
+    key_events:
+      - "救済者が主人公のせいで最大の危機に陥る"
+      - "初めて他者への愛と心配を感じる"
+      - "自らの過ちと救済者の大切さの真の理解"
+    character_dynamics: "主人公の行動 → 救済者（危機を招く）、主人公 → 救済者（真の愛の目覚め）"
+    conflict_state: "愛の目覚め ⚔️ 過去の自分、救済への意志 🤝 変化への受容"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "愛の行動による完全な再生"
+    pattern_role: ["【Rebirth】完全な再生", "【Moral】愛の勝利"]
+    key_events:
+      - "主人公が愛のために自己犠牲的行動を取る"
+      - "救済者を救うことで自らも闇の状態から解放"
+      - "愛によって善い人間として生まれ変わる"
+    character_dynamics: "主人公 🤝 愛（完全な調和）、主人公 ⚔️ 闇の状態（闇の克服）"
+    conflict_state: "愛 🤝 再生、新しい自己 → 幸福な未来"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "利己的で心が歪んでいるが、本質的には善性を持つ人物"
+  redeemer: "純粋な心を持ち、主人公を見捨てない人物"
+  dark_catalyst: "主人公を闇の状態に陥らせた原因"
+  community: "再生した主人公を受け入れる社会"
+  witness: "変化を見守り証人となる存在"
+
+object_types:
+  curse_symbol: "闇の状態を象徴するアイテム（呪い、鎖等）"
+  love_token: "愛を象徴し、変化をもたらすもの"
+  transformation_key: "再生の瞬間を表すシンボル"
+
+location_functions:
+  isolation_castle: "主人公が孤独を保つ場所"
+  encounter_garden: "救済者と出会う場所"
+  crisis_chamber: "最大の危機が起こる場所"
+  renewal_sanctuary: "再生が完成する聖なる場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "主人公の闇の状態の原因を説得力を持って描く"
+    - "救済者の愛を押し付けがましくなく表現"
+    - "内面の変化を段階的かつ自然に描写"
+    - "再生の瞬間を感動的に演出"
+  
+  common_pitfalls:
+    - "主人公が最初から救いようのない悪人"
+    - "救済者が完璧すぎて非現実的"
+    - "変化があまりに急激で不自然"
+    - "愛の力が都合よく働きすぎる"
+  
+  success_keys:
+    - "主人公に同情できる背景設定"
+    - "救済者の愛の自然で説得力のある描写"
+    - "段階的で納得できる心の変化"
+    - "普遍的で感動的な愛のメッセージ"
+
+# 参考事例
+reference_examples:
+  literary: "美女と野獣（愛による変容の古典）"
+  modern: "アナと雪の女王（姉妹愛による心の解放）"
+  case_study: "愛の力による人格変容の古典的パターン"

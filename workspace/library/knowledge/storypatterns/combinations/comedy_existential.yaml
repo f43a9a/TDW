@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Existential"
+  pattern_id: "comedy_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "存在的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "existential"
+    - "absurd_comedy"
+    - "existential_humor"
+    - "meaningless_laughter"
+    - "authentic_freedom"
+
+# パターン概要
+concept: "人生の無意味さや存在の不条理に直面した登場人物が、笑いとユーモアを通じて存在的不安を乗り越え、最終的には自由で本来的な生き方を選択する存在的コメディ。不条理な状況を笑い飛ばすことで人生の軽やかさを発見"
+
+central_theme: "存在的自由、不条理への笑い、本来性の選択、人生の軽やかさ"
+
+target_message: "人生がいかに不条理で無意味に見えても、笑いとユーモアがあれば軽やかに生きていける。完璧な意味や目的を求めるより、自分らしい軽やかさと自由を選ぶことが真の生き方"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "存在的不安と人生の無意味さ vs 笑いによる軽やかな受容"
+    secondary: "社会的期待や「正しい」生き方 vs 自由で軽やかな個人的選択"
+  
+  internal_conflict:
+    primary: "意味を求める重厚さ vs 無意味を受け入れる軽やかさ（物語の核）"
+    secondary: "不安への抵抗 vs 不条理を笑い飛ばす受容"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "人生の無意味さや存在的不安の始まり"
+    pattern_role: ["【Comedy】軽やかな設定の登場人物", "【Existential】存在的問題の発生"]
+    key_events:
+      - "日常生活の中で感じる漠然とした虚無感や人生の無意味さ"
+      - "「なぜ生きているのか」「何のために存在するのか」という根本的疑問"
+      - "他者の「意味のある」生き方や社会的期待との違和感"
+    character_dynamics: "主人公 ⚔️ 人生の無意味さ（存在的不安）、社会的期待 → 個人的な違和感（適合への疑問）"
+    conflict_state: "意味への渇望 ⚔️ 無意味な現実、適合 ⚔️ 本来性への渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "不条理さを笑いに変える発見"
+    pattern_role: ["【Comedy】コメディ的な不条理体験", "【Existential】軽やかな存在の発見"]
+    key_events:
+      - "人生の不条理さやばかばかしさをコメディとして受け入れる瞬間"
+      - "重厚な意味を求める代わりに軽やかに生きる喜びを発見"
+      - "笑いによって存在的不安が和らぎ、自由な感覚を体験"
+    character_dynamics: "主人公 🤝 不条理の受容（軽やかな発見）、笑い → 存在的自由（解放感）"
+    conflict_state: "軽やかさ 🤝 存在的喜び、不条理 → ユーモアの源泉"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "軽薄さへの批判と意味への圧力"
+    pattern_role: ["【Comedy】コメディ的な存在的困難", "【Existential】本来性への挑戦"]
+    key_events:
+      - "周囲から軽薄で無責任だと批判され、「真剣に生きろ」と圧力"
+      - "軽やかに生きることが他者を傷つけたり、問題を引き起こす"
+      - "存在的自由と社会的責任の間での葛藤や困惑"
+    character_dynamics: "社会的圧力 ⚔️ 主人公（適合への要求）、軽やかさ ⚔️ 責任の重さ（自由の制限）"
+    conflict_state: "自由 ⚔️ 社会的責任、軽やかさ ⚔️ 真剣さの要求"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "存在的混乱と自由の意味への最大の疑問"
+    pattern_role: ["【Comedy】最大のコメディ的混乱", "【Existential】存在的危機の極限"]
+    key_events:
+      - "軽やかさも重厚さも失い、存在的に完全に混乱した状態"
+      - "自由に生きることの意味や価値を根本的に疑う最深の危機"
+      - "笑いも重厚さも失った無意味で空虚な存在状態"
+    character_dynamics: "存在的混乱 ⚔️ 主人公（最深の危機）、虚無 ⚔️ 生きる意志（存在の危機）"
+    conflict_state: "混乱 ⚔️ 明確な存在、虚無 ⚔️ 存在への意志"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "自由で軽やかな本来的生き方の選択"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Existential】存在的自由の完全な受容"]
+    key_events:
+      - "完璧な意味がなくても、自分らしく軽やかに生きることを選択"
+      - "不条理な人生を笑い飛ばしながら、自由で本来的な存在を実現"
+      - "他者にも存在的自由と軽やかさの可能性を示す生き方"
+    character_dynamics: "主人公 🤝 存在的自由（本来的調和）、軽やかな生き方 → 他者への示唆（自由の伝播）"
+    conflict_state: "自由 🤝 本来的存在（存在的平和）、軽やかさ → 存在の充実"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "人生の意味を求めながらも、軽やかさを求める存在的探求者"
+  absurd_guide: "不条理を笑い飛ばして自由に生きる手本的存在"
+  meaning_seeker: "重厚な意味や目的を絶対視する真面目な人物"
+  freedom_companion: "共に存在的自由を追求し、軽やかに生きる仲間"
+  authentic_community: "各々が自分らしく軽やかに生きる自由な共同体"
+
+object_types:
+  meaning_burden: "重厚な意味や目的への強迫的な執着"
+  laughter_key: "不条理を受け入れ、自由をもたらす笑い"
+  freedom_symbol: "存在的自由と軽やかさを表すシンボル"
+
+location_functions:
+  serious_world: "意味や目的を重視する重厚な社会"
+  absurd_playground: "不条理で軽やかな出来事が起こる自由空間"
+  confusion_maze: "存在的混乱と迷いの迷宮"
+  freedom_paradise: "存在的自由と軽やかさに満ちた解放の楽園"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "存在的不安を現代的でリアルに描きつつユーモアを保つ"
+    - "不条理な状況をコメディとして巧妙に演出"
+    - "軽やかさと深さのバランスを絶妙に維持"
+    - "存在的自由を希望的で魅力的に表現"
+  
+  common_pitfalls:
+    - "存在主義が重すぎてコメディの軽やかさを失う"
+    - "軽薄すぎて存在的深みがない"
+    - "不条理が単なる混乱で哲学的意味がない"
+    - "結末が虚無的で希望がない"
+  
+  success_keys:
+    - "読者が共感できる現代的な存在的悩み"
+    - "心から笑える不条理な状況設定"
+    - "軽やかさの中にある深い洞察"
+    - "自由と希望に満ちた軽やかな結末"
+
+# 参考事例
+reference_examples:
+  literary: "カミュ『異邦人』（不条理の受容）をコメディで"
+  modern: "『グランドブダペストホテル』（軽やかな不条理コメディ）"
+  case_study: "不条理な人生を笑い飛ばして存在的自由を獲得する軽やかな生き方発見物語パターン"

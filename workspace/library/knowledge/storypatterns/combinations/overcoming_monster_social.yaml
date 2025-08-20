@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Social"
+  pattern_id: "overcoming_monster_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "社会的"  # Social
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "social"
+    - "system_corruption"
+    - "social_justice"
+    - "whistleblower"
+    - "institutional_evil"
+
+# パターン概要
+concept: "「本当の怪物とは何か」を問いかける社会派ストーリー。目に見える脅威の背後に隠された社会システムの腐敗を暴く"
+
+central_theme: "社会システムの腐敗、真の敵の正体、個人 vs 制度"
+
+target_message: "真の怪物は個々の悪人ではなく、腐敗したシステムそのものにある。一人の勇気が社会変革の出発点となる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 腐敗した社会システム（真の怪物）"
+    secondary: "主人公 vs 物理的な怪物（システムが生み出した症状）"
+  
+  internal_conflict:
+    primary: "社会の巨大な不正義に対する個人としての無力感 vs 正義への信念"
+    secondary: "安全な沈黙 vs 危険な告発への勇気"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "表面的な脅威と被害者の発見"
+    pattern_role: ["【Overcoming Monster】脅威の認識", "【Social】社会問題の発見"]
+    key_events:
+      - "特定の共同体だけが物理的怪物に襲われる"
+      - "主人公が被害者の代弁者として立ち上がる"
+      - "権威者の無関心や隠蔽の兆候"
+    character_dynamics: "物理的怪物 ⚔️ 共同体（直接的被害）、社会システム → 被害の無視（間接的加害）"
+    conflict_state: "被害 ⚔️ 無関心、正義感 🤝 被害者への共感"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "一時的勝利と英雄視"
+    pattern_role: ["【Overcoming Monster】初期の成功", "【Social】社会的注目の獲得"]
+    key_events:
+      - "物理的怪物の一度目の撃退に成功"
+      - "共同体からの称賛とヒーロー扱い"
+      - "問題が解決したかのような安堵感"
+    character_dynamics: "主人公 ⚔️ 物理的怪物（表面的勝利）、主人公 🤝 共同体（強い調和）"
+    conflict_state: "正義 🤝 成功体験、潜在的システム問題 ⚔️ 表面的解決"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "真の構造発覚と組織的妨害"
+    pattern_role: ["【Overcoming Monster】真の敵の正体判明", "【Social】システムとの対立激化"]
+    key_events:
+      - "怪物の背後に社会システムの腐敗を発見"
+      - "告発しようとするが証拠隠滅や圧力"
+      - "味方だった人々の離反や沈黙"
+    character_dynamics: "主人公 ⚔️ 社会システム（新たな対立軸）、社会システム → 物理的怪物（従属関係の露見）"
+    conflict_state: "真実 ⚔️ 隠蔽、主人公 ⚔️ 組織的妨害"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な孤立と生命の危険"
+    pattern_role: ["【Overcoming Monster】絶体絶命の危機", "【Social】システムによる個人の抹殺試行"]
+    key_events:
+      - "社会システムによる組織的な排除工作"
+      - "物理的・社会的生命の両方が危険に"
+      - "共同体も恐怖により主人公から離れる"
+    character_dynamics: "社会システム ⚔️ 主人公（圧倒的力の差）、共同体 ⚔️ 主人公（恐怖による離反）"
+    conflict_state: "孤立 ⚔️ 信念、絶望 ⚔️ 最後の希望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真実の告発と社会変革の始まり"
+    pattern_role: ["【Overcoming Monster】真の怪物への勝利", "【Social】社会変革への転換点"]
+    key_events:
+      - "命がけの真実告発と証拠の公開"
+      - "社会システムの不正の白日の下への暴露"
+      - "共同体の覚醒と変革運動の始まり"
+    character_dynamics: "主人公 → 真実の暴露（一矢報いる）、共同体 🤝 主人公（再調和と連帯）"
+    conflict_state: "真実 ⚔️ 隠蔽（真実の勝利）、変革の意志 🤝 集団行動"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "弱者の代弁者、正義感の強い活動家"
+  oppressed_community: "システムに抑圧された人々"
+  system_agents: "腐敗システムの代理人・執行者"
+  turncoat_ally: "システムの圧力に屈する元味方"
+  awakened_masses: "真実を知り立ち上がる人々"
+
+object_types:
+  evidence: "システムの腐敗を証明する重要な証拠"
+  cover_up_tools: "隠蔽に使われる道具・手段"
+  truth_beacon: "真実を広く伝えるメディア・手段"
+
+location_functions:
+  victim_area: "被害を受ける共同体の場所"
+  power_center: "腐敗システムの中枢"
+  underground_space: "真実を隠れて追求する場所"
+  revelation_ground: "真実が暴露される公の場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会システムの具体的な腐敗構造を描く"
+    - "個人の勇気と社会の変革可能性を示す"
+    - "権力と民衆の関係を丁寧に描写"
+    - "希望を失わない建設的な結末"
+  
+  common_pitfalls:
+    - "社会批判が一面的で単純"
+    - "主人公が完璧すぎる聖人"
+    - "システムが悪役すぎて非現実的"
+    - "結末が絶望的すぎる"
+  
+  success_keys:
+    - "複雑で現実的な社会構造の描写"
+    - "読者の社会意識を高める内容"
+    - "個人の行動が社会を変える可能性の提示"
+    - "希望と現実のバランス"
+
+# 参考事例
+reference_examples:
+  literary: "ジョーズ（町の利益vs住民の安全）"
+  modern: "エリン・ブロコビッチ（企業の環境汚染告発）"
+  case_study: "社会システムの腐敗を暴く告発者の物語パターン"

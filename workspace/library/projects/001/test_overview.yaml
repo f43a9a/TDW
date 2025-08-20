@@ -1,0 +1,50 @@
+schema_name: "story_overview"
+schema_version: "1.0.0"
+description: "テスト小説：図書館の謎を追う冒険"
+
+# 作品の基本コンセプト
+core_concept:
+  title: "失われた記憶の図書館"
+  genre: "ファンタジー"
+  target_length: "1万字"
+  central_theme: "知識と権力の関係、真実へのアクセス権"
+  key_message: "真の知識を独占すべきではなく、それぞれの人が自分なりの真実を見つける権利がある"
+
+# ストーリー構造設計
+story_structure:
+  selected_plot_patterns:
+    - "Quest"
+  selected_message_patterns:
+    - "教訓的"
+  combination_rationale: "【探求×教訓的】知識を求める旅を通じて、主人公が仲間との絆こそが真の宝であることを学ぶ成長物語を描きたい。読者にも人間関係の大切さを実感してもらえる。"
+
+# 主要構成要素
+core_elements:
+  main_characters:
+    - name: "リア"
+      role: "主人公・司書"
+      brief_description: "記憶を失った20代女性、古代知識に直感的に惹かれる"
+    - name: "ガイオン" 
+      role: "支援者・古老"
+      brief_description: "図書館の歴史を知る老賢者、リアの導き手"
+  
+  key_locations:
+    - name: "賢者の書庫"
+      function: "知識の保管庫・研究拠点"
+      brief_description: "古代魔法の知識が眠る神秘的な図書館"
+    - name: "記憶の回廊"
+      function: "過去との接続・真実の発見場所"
+      brief_description: "失われた記憶が蘇る神秘的な空間"
+  
+  significant_objects:
+    - name: "記憶水晶"
+      significance: "過去との繋がり・真実の鍵"
+      brief_description: "失われた知識と記憶を保存する水晶"
+  
+  defining_scenes:
+    - scene: "書庫での出会い"
+      description: "リアが古い書物から手がかりを発見し、冒険の始まりとなる場面"
+    - scene: "記憶水晶の覚醒"  
+      description: "リアが自分の過去と図書館の真実を知る転換点"
+    - scene: "図書館継承の受け入れ"
+      description: "リアが新たな使命を受け入れ、成長を遂げるクライマックス"

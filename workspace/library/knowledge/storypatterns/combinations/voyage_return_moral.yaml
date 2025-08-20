@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Voyage and Return × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return × Moral"
+  pattern_id: "voyage_return_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "VoyageAndReturn"  # 旅と帰還
+    message_type: "道徳的"  # Moral
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "moral"
+    - "moral_awakening"
+    - "virtue_discovery"
+    - "ethical_growth"
+    - "wisdom_journey"
+
+# パターン概要
+concept: "異世界への旅を通じて道徳的な気づきや成長を経験し、より高い倫理観や価値観を身につけて故郷に帰る教訓的な物語。旅の経験が道徳的な存在へと人を変える"
+
+central_theme: "道徳的覚醒、倫理的成長、正義の発見、価値観の成熟"
+
+target_message: "真の知恵や人格は日常の外での経験を通じて磨かれる。異なる世界での試練が道徳的な判断力と正しい心を育て、より良い人間として成長させる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "旅先での道徳的ジレンマ vs 主人公の初期の価値観"
+    secondary: "異世界の誘惑や危険 vs 正しい道への堅持"
+  
+  internal_conflict:
+    primary: "楽で安全な選択 vs 困難だが正しい道（軽微）"
+    secondary: "個人的利益 vs 他者や社会のための行動"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "日常の道徳的安定と異世界への突入"
+    pattern_role: ["【Voyage and Return】異世界への移行", "【Moral】初期の道徳状態"]
+    key_events:
+      - "日常的な道徳観や価値観で生活している状態"
+      - "意図しないまま、または冥王の呼び声で異世界へ"
+      - "異なる価値観や道徳観を持つ世界での最初の困惑"
+    character_dynamics: "主人公 ⚔️ 異世界の価値観（道徳的混乱）、日常 → 非日常（価値観の揺らぎ）"
+    conflict_state: "既存の道徳 ⚔️ 異世界の倫理、安定 ⚔️ 道徳的不安"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "異世界での道徳的発見と最初の成長"
+    pattern_role: ["【Voyage and Return】異世界での適応", "【Moral】道徳的気づき"]
+    key_events:
+      - "異世界での新しい道徳的観点や価値観との出会い"
+      - "小さな道徳的ジレンマを通じた正しい選択の体験"
+      - "新しい価値観や道徳感の芝生えと精神的成長"
+    character_dynamics: "主人公 🤝 異世界の知恵（道徳的学習）、新しい価値観 → 心の平和（倫理的成長）"
+    conflict_state: "学習 🤝 成長、新しい道徳観 → 内面の充実"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "重大な道徳的試練と価値観の葡藤"
+    pattern_role: ["【Voyage and Return】異世界での困難", "【Moral】道徳的試練"]
+    key_events:
+      - "複雑で困難な道徳的ジレンマに直面"
+      - "旧い価値観と新しい道徳観の間での内的葛藤"
+      - "道徳的な選択の難しさと、正しい道を歩むことの代償"
+    character_dynamics: "道徳的ジレンマ ⚔️ 主人公（倫理的葛藤）、旧価値観 ⚔️ 新道徳観（内的戦い）"
+    conflict_state: "正義 ⚔️ 現実の複雑さ、理想 ⚔️ 実践の困難"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "最大の道徳的危機と最終的な選択"
+    pattern_role: ["【Voyage and Return】帰還の危機", "【Moral】道徳的最終試練"]
+    key_events:
+      - "帰還を脃えさせるほどの絶望的な道徳的危機"
+      - "自分の利益や安全と正義の間での最終的選択"
+      - "道徳的勇気を発揮するか、諦めるかの最後の決断"
+    character_dynamics: "最大の試練 ⚔️ 主人公（道徳的極限状態）、主人公 ⚔️ 自己保存（最終的な心の戦い）"
+    conflict_state: "正義 ⚔️ 絶望的状況、道徳的勇気 ⚔️ 生存本能"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "道徳的勝利と成熟した人格での帰還"
+    pattern_role: ["【Voyage and Return】故郷への帰還", "【Moral】道徳的完成"]
+    key_events:
+      - "道徳的勇気と正しい選択で危機を乗り越える"
+      - "高い道徳性と深い知恵を身につけて故郷に帰還"
+      - "旅で得た道徳的教訓を日常生活で実践"
+    character_dynamics: "主人公 🤝 成熟した道徳観（倫理的調和）、道徳的知恵 → 日常への適用（教訓の実践）"
+    conflict_state: "道徳的成長 🤝 日常の向上（倫理的完成）、知恵 → 社会貢献"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "道徳的成長を求める善良な旅人"
+  moral_guide: "異世界で道徳的指導をする賢者"
+  ethical_challenger: "主人公の道徳観を試す困難な状況や人物"
+  innocent_victims: "主人公の道徳的選択によって救われる弱者"
+  hometown_community: "成長した主人公を迎える故郷の人々"
+
+object_types:
+  moral_compass: "道徳的判断を導く象徴的な道具"
+  ethical_test: "道徳性を試す試練やジレンマ"
+  wisdom_treasure: "旅で得た道徳的教訓や知恵"
+
+location_functions:
+  moral_homeland: "既存の道徳観が支配する故郷"
+  ethical_otherworld: "異なる価値観や道徳観が支配する異世界"
+  trial_ground: "道徳的ジレンマや試練の場"
+  wisdom_sanctuary: "道徳的真理や教訓を発見する聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "道徳的ジレンマを現実的で設得力のあるものに"
+    - "主人公の道徳的成長を段階的に描写"
+    - "異世界の価値観を魅力的かつ意味深く表現"
+    - "道徳的教訓を説教臭くならないよう自然に示す"
+  
+  common_pitfalls:
+    - "道徳的メッセージが説教臭くなる"
+    - "主人公が最初から完璧すぎる"
+    - "道徳的ジレンマが単純すぎる"
+    - "異世界の独自性が不十分"
+  
+  success_keys:
+    - "読者が共感できるリアルな道徳的問題"
+    - "魅力的で立体的なキャラクター描写"
+    - "段階的で納得できる道徳的成長"
+    - "希望と知恵に満ちた結末"
+
+# 参考事例
+reference_examples:
+  literary: "ガリバー旅行記（異世界での道徳的気づき）"
+  modern: "アバター（パンドラでの環境個護意識の覚醒）"
+  case_study: "異世界での経験を通じた道徳的成長と帰還の物語パターン"

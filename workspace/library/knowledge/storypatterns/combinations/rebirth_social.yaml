@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rebirth × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rebirth × Social"
+  pattern_id: "rebirth_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Rebirth"  # 再生
+    message_type: "社会的"  # Social
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rebirth"
+    - "social"
+    - "community_healing"
+    - "social_transformation"
+    - "collective_redemption"
+    - "social_integration"
+
+# パターン概要
+concept: "社会的な孤立、偏見、または分断によって疎外されていた主人公が、共同体との関係を修復し、社会的繋がりと責任を発見することで新しい人生と社会的アイデンティティを獲得する再生の物語"
+
+central_theme: "社会的統合、共同体の力、相互依存の発見、社会的責任"
+
+target_message: "真の再生は個人的な変化だけでなく、社会的繋がりと共同体への貢献を通じて実現される。人間は本質的に社会的存在であり、他者との健全な関係の中でこそ、真の自己と人生の意味を見つけることができる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "社会的孤立や排除 vs 共同体への統合と受容"
+    secondary: "個人主義的生き方 vs 社会的責任と相互依存"
+  
+  internal_conflict:
+    primary: "社会への不信や恐怖 vs 繋がりへの渇望（物語の核）"
+    secondary: "自己中心的態度 vs 他者への配慮と貢献"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "初期状態"
+    purpose: "社会的孤立と共同体からの疎外"
+    pattern_role: ["【Rebirth】社会的疎外状態", "【Social】分断された共同体"]
+    key_events:
+      - "過去の経験や偏見により社会や共同体から孤立"
+      - "他者への不信や社会的責任の拒絶による自己中心的生活"
+      - "社会的繋がりを避け、個人的な世界に閉じこもった状態"
+    character_dynamics: "主人公 ⚔️ 社会（孤立と不信）、共同体 → 疎外（社会的分断）"
+    conflict_state: "孤立 ⚔️ 社会的繋がり、不信 ⚔️ 共同体への参加"
+
+  - phase_number: 2
+    phase_name: "誘惑"
+    purpose: "社会的繋がりへの小さな誘惑と抵抗"
+    pattern_role: ["【Rebirth】変化への小さな兆し", "【Social】社会的接触の始まり"]
+    key_events:
+      - "偶然の出会いや状況で社会的繋がりの可能性が現れる"
+      - "他者からの親切や理解に触れ、心が少し動かされる"
+      - "しかし過去の経験から社会的関わりを躊躇し、抵抗する"
+    character_dynamics: "主人公 🤝 小さな社会的接触（関係の芽生え）、抵抗 ⚔️ 繋がりへの誘惑（内的葛藤）"
+    conflict_state: "繋がりへの誘惑 🤝 小さな希望、抵抗 ⚔️ 社会的開放性"
+
+  - phase_number: 3
+    phase_name: "危機"
+    purpose: "社会的責任や要求からの逃避と孤立の深化"
+    pattern_role: ["【Rebirth】変化への抵抗", "【Social】社会的圧力の増大"]
+    key_events:
+      - "社会的繋がりが深まると共に責任や期待も大きくなる"
+      - "他者のニーズや共同体の問題に直面し、重荷を感じる"
+      - "責任を避けて再び孤立の世界に逃げ込もうとする"
+    character_dynamics: "社会的責任 ⚔️ 主人公（責任回避）、共同体の期待 ⚔️ 個人的自由（義務への抵抗）"
+    conflict_state: "責任 ⚔️ 個人的自由、社会的期待 ⚔️ 孤立への逃避"
+
+  - phase_number: 4
+    phase_name: "最終的危機"
+    purpose: "完全な社会的孤立と共同体の危機"
+    pattern_role: ["【Rebirth】最深の孤立", "【Social】社会的関係の決定的破綻"]
+    key_events:
+      - "社会的責任から逃避した結果、完全に孤立し信頼を失う"
+      - "共同体や大切な人々が危機に陥り、主人公の助けを必要とする"
+      - "孤立の代償を痛感し、他者との繋がりの重要性を実感する"
+    character_dynamics: "完全孤立 ⚔️ 共同体の危機（責任の実感）、主人公 ⚔️ 他者への義務（社会的覚醒）"
+    conflict_state: "孤立 ⚔️ 他者への責任、自己中心 ⚔️ 社会的使命"
+
+  - phase_number: 5
+    phase_name: "再生"
+    purpose: "社会的責任の受容と共同体への統合"
+    pattern_role: ["【Rebirth】新しい社会的人生", "【Social】共同体の調和回復"]
+    key_events:
+      - "社会的責任を受け入れ、共同体のために行動する決意"
+      - "他者との協力や相互支援を通じて新しい自己を発見"
+      - "社会的繋がりの中で真の充実感と人生の意味を見つける"
+    character_dynamics: "主人公 🤝 社会的責任（統合された人生）、共同体 → 相互支援（社会的調和）"
+    conflict_state: "社会的統合 🤝 個人的充実（調和の実現）、責任 → 共同体の繁栄"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "社会的孤立を抱えるが、本来は他者を思いやる心を持つ人物"
+  community_bridge: "主人公と共同体を繋ぐ橋渡し役の人物"
+  social_mentor: "健全な社会的関係のモデルを示す指導者"
+  vulnerable_others: "主人公の助けや貢献を必要とする人々"
+  transformed_community: "主人公の変化と共に再生された共同体"
+
+object_types:
+  isolation_barriers: "社会的孤立を象徴する壁や境界"
+  connection_tools: "他者との繋がりを促進する手段や機会"
+  community_symbols: "共同体の絆や協力を表すシンボル"
+
+location_functions:
+  isolation_space: "主人公が孤立し、社会から切り離された場"
+  community_center: "共同体の活動や交流が行われる中心的な場"
+  crisis_ground: "共同体が危機に直面し、助けが必要な場"
+  integration_sanctuary: "社会的統合と調和が実現された新しい共同体"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会的孤立の原因を共感できる形で描く"
+    - "共同体の魅力と社会的繋がりの価値を効果的に表現"
+    - "社会的責任の重要性を説教臭くならずに示す"
+    - "個人と社会の調和を感動的に描写"
+  
+  common_pitfalls:
+    - "個人主義を一方的に否定する"
+    - "社会的圧力や同調を美化しすぎる"
+    - "主人公の変化が急激すぎて不自然"
+    - "共同体が理想化されすぎて現実味がない"
+  
+  success_keys:
+    - "読者が共感できる社会的疎外の理由"
+    - "魅力的で温かい共同体の描写"
+    - "段階的で自然な社会的統合の過程"
+    - "個人と社会の両立を示す希望的結末"
+
+# 参考事例
+reference_examples:
+  literary: "ディケンズ『クリスマス・キャロル』（社会的責任への覚醒）"
+  modern: "『グラン・トリノ』（孤立から共同体への貢献へ）"
+  case_study: "社会的孤立から共同体への統合を通じて新しい人生と社会的アイデンティティを獲得する再生物語パターン"

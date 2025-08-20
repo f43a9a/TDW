@@ -1,0 +1,151 @@
+schema_name: "character"
+schema_version: "3.0.0"
+description: "美咲 - 仕事に疲れた20代OL、人間関係に悩む主人公"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "protagonist"
+    - "office-worker"
+    - "communication-struggles"
+    - "growth-character"
+    - "urban-lifestyle"
+  category: "character"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "character_definition"
+  project: "風のカフェテラス"
+
+# 必須フィールド定義（キャラクター設定の本質）
+basic_info:
+  name: "渡辺 美咲"
+  age: 27
+  gender: "女性"
+  occupation: "IT企業のシステム管理担当"
+
+# 外見情報（基本描写は必須）
+physical:
+  physical_description: "中背で細身。肩にかかる茶色の髪をいつもひとつにまとめている。疲れているときは目の下にクマができやすい。清潔感のあるシンプルな服装を好む。真剣に考えているときは眉間にしわを寄せる癖がある。"
+
+personality:
+  mbti_type: "ISFJ"
+  
+  cognitive_functions: ["Si", "Fe", "Ti", "Ne"]
+  
+  behavioral_patterns:
+    - "困ったときは髪を耳にかける仕草をする"
+    - "人と話すとき相手の表情をよく観察する"
+    - "疲れると無意識にため息をつく"
+    - "考え事をするときコーヒーカップを両手で包む"
+    - "緊張すると早口になる傾向がある"
+  
+  speech_patterns:
+    - "「すみません」が口癖で、必要以上に謝る"
+    - "敬語を基本とするが、親しくなると関西弁が少し出る"
+    - "相手の気持ちを気遣う表現を多用する"
+    - "自分の意見を言うとき「でも...」から始めがち"
+  
+  core_values:
+    - "他者への思いやり"
+    - "調和と平和"
+    - "誠実さ"
+    - "責任感"
+  
+  internal_conflict: "人との関係を深めたい気持ちと、傷つくことを恐れて距離を置いてしまう矛盾。本当は温かい人間関係を築きたいのに、過去の失敗経験から一歩引いてしまう。職場での人間関係のストレスと、本来の優しい性格との間で板挟みになっている。"
+
+competencies:
+  talents_abilities:
+    - "コンピューター技術"
+    - "問題解決能力"
+    - "細かい作業への集中力"
+    - "他者の感情を読み取る能力"
+  
+  character_flaws:
+    - "自分を過小評価しがち"
+    - "人に頼むのが苦手"
+    - "完璧主義で自分を追い込む"
+    - "断るのが下手"
+
+background:
+  formative_experiences: "関西出身で、大学進学と共に東京に出てきた。学生時代は友人も多く明るい性格だったが、就職してから職場の人間関係で何度か辛い経験をした。特に前の部署でのパワハラ的な上司との関係がトラウマとなり、人間関係に対して慎重になりすぎる傾向が生まれた。両親は温かく支えてくれるが、遠く離れているため孤独感を感じることが多い。"
+  
+  social_network:
+    - name: "田中 健一"
+      relationship: "カフェで出会う常連客"
+      description: "最初は苦手意識を持つが、後に心を通わせる重要な人物"
+    
+    - name: "佐藤 ユウタ"
+      relationship: "カフェのアルバイト"
+      description: "明るく社交的な大学生、美咲にとって年下の友人的存在"
+    
+    - name: "山田 課長"
+      relationship: "職場の上司"
+      description: "厳しいが理解のある上司、美咲の成長を見守る"
+    
+    - name: "母親（渡辺 良子）"
+      relationship: "家族"
+      description: "関西にいる母親、娘を温かく支える存在"
+
+# オプションフィールド定義（詳細設定・物語機能）
+physical:
+  height: 162
+  weight: 52
+  build: "華奢"
+  age_appearance: "年相応だが疲れているときは老けて見える"
+  hair_color: "茶色"
+  hair_style: "肩にかかるセミロング、いつもひとつにまとめている"
+  eye_color: "濃い茶色"
+  eye_shape: "優しい印象の丸い目"
+  facial_features:
+    - "小顔"
+    - "控えめな笑顔"
+    - "考え込むと眉間にしわ"
+  
+  distinguishing_marks:
+    - "左手首に小さなほくろ"
+    - "疲労時の目の下のクマ"
+  
+  accessories:
+    - "シンプルな腕時計"
+    - "小さなピアス"
+  
+  clothing_style: "シンプルで清楚なオフィススタイル。プライベートではカジュアルだが上品。色は紺、白、ベージュなど落ち着いた色を好む"
+  
+  posture: "やや猫背気味、緊張すると背筋を伸ばす"
+  gait: "小股で静かに歩く"
+  
+  gestures:
+    - "困ったとき髪を耳にかける"
+    - "考えるときペンを回す"
+    - "緊張すると手を組む"
+  
+  voice_quality: "やや高めで柔らかい声、関西弁の温かみが時々出る"
+  scent: "ほのかな石鹸の香り"
+  overall_impression: "清楚で真面目な印象、でも親しくなると温かい人柄が見えてくる"
+
+# 物語機能
+narrative_function:
+  typical_roles:
+    - "主人公"
+    - "成長型キャラクター"
+  
+  conflict_sources:
+    - "コミュニケーションへの恐れ"
+    - "自己評価の低さ"
+    - "過去のトラウマ"
+  
+  relationship_dynamics: "最初は他者との間に壁を作っているが、カフェでの出会いを通じて徐々に心を開いていく。特に田中さんとの関係では、世代の違いを超えた理解を築く。成長と共に自分らしさを取り戻していく。"
+
+# 成長・発展可能性
+development_potential:
+  character_arc: "人間関係に臆病になっていた美咲が、カフェでの温かい出会いを通じて本来の優しさと積極性を取り戻す。他者を理解し、自分も理解されることの喜びを再発見し、職場でも自然体で接することができるようになる。"
+  
+  growth_challenges:
+    - "過去のトラウマの克服"
+    - "自己肯定感の向上"
+    - "積極的なコミュニケーションへの挑戦"
+  
+  transformation_triggers:
+    - "田中さんとの心の通った会話"
+    - "ユウタの純粋な友情"
+    - "カフェという居心地の良い空間での安心感"

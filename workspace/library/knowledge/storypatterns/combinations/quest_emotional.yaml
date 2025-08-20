@@ -1,0 +1,148 @@
+# ストーリーパターン組み合わせ: Quest × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+# Case 05で実証済みパターン
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Emotional"
+  pattern_id: "quest_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "validated_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "感情的"  # Emotional
+    validation_status: "tested"  # Case 05で検証済み
+    
+  # タグ
+  tags:
+    - "quest"
+    - "emotional"
+    - "love"
+    - "family"
+    - "sacrifice"
+    - "reunion"
+    - "tested"
+
+# パターン概要
+concept: "行方不明の家族を探す、失われた愛を取り戻すという強い感情的動機に基づく探求の旅"
+
+central_theme: "愛の力、家族の絆、感情が人を動かす原動力"
+
+target_message: "愛する者のためなら、どんな困難も乗り越えられる。真の愛は時間や距離、試練を超越する力を持つ"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 探求を妨げる物理的な障害や時間"
+    secondary: "主人公 vs 思い出を薄れさせる異世界の力"
+  
+  internal_conflict:
+    primary: "再会への希望 vs 離別の現実と深まる絶望"
+    secondary: "愛する人への想い vs 帰れないかもしれないという不安"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "愛する者との別れと探求への強い決意"
+    pattern_role: ["【Quest】探求への召命", "【Emotional】愛の動機の確立"]
+    key_events:
+      - "大切な人との突然の離別"
+      - "探し出すという強い決意の形成"
+      - "愛の記憶が力の源泉となることの認識"
+    character_dynamics: "主人公 🤝 探求の対象（愛の絆）、主人公 ⚔️ 別れの現実（対立の開始）"
+    conflict_state: "愛 🤝 決意、分離 ⚔️ 再会への渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "思い出を頼りにした希望に満ちた探求の開始"
+    pattern_role: ["【Quest】旅の開始と進展", "【Emotional】愛の記憶が支える力"]
+    key_events:
+      - "愛する人の痕跡を見つける手がかり"
+      - "思い出が力を与える体験"
+      - "再会への希望と確信の高まり"
+    character_dynamics: "思い出 🤝 主人公（力を与える）、主人公 → 探求の対象（強い方向性）"
+    conflict_state: "希望 🤝 記憶、障害 ⚔️ 探求への意志"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "時間の壁と記憶の薄れによる絶望的状況"
+    pattern_role: ["【Quest】重大な障害との遭遇", "【Emotional】愛の試練と記憶の危機"]
+    key_events:
+      - "時間の壁が立ちはだかる認識"
+      - "大切な人の記憶が薄れ始める危機"
+      - "帰還の道が見えない絶望的状況"
+    character_dynamics: "時間の壁 ⚔️ 思い出（記憶の侵食）、主人公 ⚔️ 絶望（内面的危機）"
+    conflict_state: "希望 ⚔️ 不安、記憶 ⚔️ 時間の流れ"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な絶望と愛の記憶への最後の賭け"
+    pattern_role: ["【Quest】絶望的状況", "【Emotional】愛の真の試練"]
+    key_events:
+      - "もう二度と帰れないという絶望的情報"
+      - "愛する人の記憶だけが最後の希望"
+      - "全てを諦めるか最後の力を振り絞るかの選択"
+    character_dynamics: "主人公 ⚔️ 絶望（極限の対立）、愛の記憶 🤝 主人公（最後の支え）"
+    conflict_state: "絶望 ⚔️ 愛、孤独 ⚔️ 絆への信念"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "愛の力による奇跡的な再会と感情的カタルシス"
+    pattern_role: ["【Quest】目標達成", "【Emotional】愛の勝利と感動的な再会"]
+    key_events:
+      - "愛の力による最後の障害突破"
+      - "故郷での感動的な再会"
+      - "愛の絆が全てに勝ることの証明"
+    character_dynamics: "主人公 🤝 故郷 🤝 大切な人（究極の調和）、愛 ⚔️ 全ての障害（愛の勝利）"
+    conflict_state: "愛 🤝 再会、全ての障害 ⚔️ 愛の力（愛の完全勝利）"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "愛する者を想う、感情豊かな探求者"
+  quest_object: "行方不明の家族、恋人、友人"
+  memory_keeper: "愛の記憶を呼び起こす人やアイテム"
+  obstacle_forces: "時間、距離、記憶の薄れ"
+
+object_types:
+  emotional_anchor: "愛する人との思い出の品"
+  memory_trigger: "過去を思い出させるアイテム"
+  reunion_symbol: "再会を象徴する重要なもの"
+
+location_functions:
+  separation_point: "別れが起こった場所"
+  memory_landscapes: "思い出を呼び起こす様々な場所"
+  trial_grounds: "愛が試される困難な場所"
+  reunion_space: "感動的な再会の場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "愛の記憶を具体的で感動的に描写する"
+    - "時間の経過による記憶の変化を丁寧に表現"
+    - "主人公の感情の起伏を読者が追体験できるように"
+    - "再会シーンでの感情的カタルシスを最大化する"
+  
+  common_pitfalls:
+    - "感情表現が一本調子になる"
+    - "記憶の描写が抽象的すぎる"
+    - "障害が愛に比べて軽すぎる"
+    - "再会が安易で感動が薄い"
+  
+  success_keys:
+    - "読者が感情移入できる普遍的な愛の形"
+    - "記憶と現実の巧妙な対比"
+    - "愛の力の説得力のある描写"
+    - "心を揺さぶる感動的な再会シーン"
+
+# 参考事例
+reference_examples:
+  literary: "オデュッセイア（ペネロペへの帰還）"
+  modern: "千と千尋の神隠し（両親を救う愛）"
+  case_study: "Case 05: 愛する者への感情的な探求パターン"

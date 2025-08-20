@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Quest × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Moral"
+  pattern_id: "quest_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "道徳的"  # Moral
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "quest"
+    - "moral"
+    - "holy_grail"
+    - "good_vs_evil"
+    - "heroic_journey"
+    - "sacred_mission"
+
+# パターン概要
+concept: "世界を救う力を持つ聖なる宝物を探し求める、王道の冒険活劇。正義と仲間との協力が勝利をもたらす古典的英雄譚"
+
+central_theme: "正義の使命、善悪の対立、仲間との協力、犠牲と献身"
+
+target_message: "正義のために立ち上がる勇気と、仲間との絆があれば、どんな邪悪な力にも勝利できる。真の英雄は個人の栄光ではなく世界の平和を求める"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "探求者の一行 vs 宝を悪用しようとする敵対者、または宝を守る試練"
+    secondary: "光の勢力 vs 闇の勢力（善悪の明確な対立）"
+  
+  internal_conflict:
+    primary: "旅の困難に対する恐怖心 vs 使命感（軽微）"
+    secondary: "仲間との意見対立 vs 協力への意志"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "世界の危機と神聖な使命の授与"
+    pattern_role: ["【Quest】探求への召命", "【Moral】正義の使命確立"]
+    key_events:
+      - "世界が邪悪な力によって脅かされる"
+      - "導師が聖なる目的物の存在を主人公に告げる"
+      - "世界を救うという崇高な使命の受諾"
+    character_dynamics: "悪の勢力 ⚔️ 世界（平和の破壊）、導師 → 主人公（神聖な使命の授与）"
+    conflict_state: "邪悪 ⚔️ 平和、神聖な使命 → 正義の心"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "仲間との出会いと最初の勝利"
+    pattern_role: ["【Quest】仲間との結束", "【Moral】善の勢力の結集"]
+    key_events:
+      - "志を同じくする忠実な仲間たちとの出会い"
+      - "最初の試練を協力して乗り越える成功"
+      - "探求への確信と使命感の高まり"
+    character_dynamics: "主人公 🤝 仲間（強い結束）、探求者一行 ⚔️ 最初の試練（協力による勝利）"
+    conflict_state: "協力 🤝 正義、善の力 ⚔️ 邪悪の手下"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "強大な敵の出現と仲間の危機"
+    pattern_role: ["【Quest】重大な障害", "【Moral】善の試練"]
+    key_events:
+      - "敵対者の本格的な妨害行動"
+      - "仲間の間での意見対立や一時的な分裂"
+      - "探求の困難さと使命の重さの実感"
+    character_dynamics: "敵対者 ⚔️ 主人公+仲間（圧倒的な脅威）、主人公 ⚔️ 仲間（一時的対立）"
+    conflict_state: "邪悪の力 ⚔️ 善の結束、試練 ⚔️ 信念"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "絶望的状況と真の結束の確認"
+    pattern_role: ["【Quest】絶望的な危機", "【Moral】真の結束への試練"]
+    key_events:
+      - "目的物を目前にして最大の試練が立ちはだかる"
+      - "仲間の一人が重大な危険に陥る"
+      - "個人の利益を超えた真の結束の確認"
+    character_dynamics: "最大の試練 ⚔️ 主人公+仲間（絶望的状況）、真の友情 🤝 困難の克服"
+    conflict_state: "絶望 ⚔️ 友情、自己犠牲 🤝 仲間への愛"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "仲間の絆による勝利と世界の救済"
+    pattern_role: ["【Quest】目標達成", "【Moral】善の最終的勝利"]
+    key_events:
+      - "仲間との完璧な協力で最終試練を突破"
+      - "聖なる目的物の獲得と敵対者の打倒"
+      - "世界の平和回復と英雄たちの称賛"
+    character_dynamics: "主人公+仲間 ⚔️ 敵対者（善の勝利）、目的物 🤝 世界の平和（使命の完遂）"
+    conflict_state: "善 ⚔️ 悪（善の勝利）、平和 🤝 世界の調和"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "純粋で勇敢な正義の担い手"
+  companions: "多様な能力を持つ忠実な友人たち"
+  mentor: "主人公たちを導く賢者や聖職者"
+  dark_lord: "世界征服を企む邪悪な敵対者"
+  sacred_guardian: "目的物を守る神聖な存在"
+
+object_types:
+  holy_grail: "世界に善をもたらす聖なるアーティファクト"
+  blessed_weapon: "善の力を宿した武器"
+  evil_artifact: "敵が使う邪悪な道具"
+
+location_functions:
+  peaceful_kingdom: "守るべき平和な故郷"
+  sacred_temple: "使命を授かる神聖な場所"
+  dark_fortress: "邪悪な力の根城"
+  final_sanctuary: "最終的な目的物がある聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "使命の崇高さと重要性を説得力を持って描く"
+    - "仲間それぞれの個性と役割を明確にする"
+    - "善悪の対立を魅力的かつ深みをもって表現"
+    - "協力と友情の価値を自然に示す"
+  
+  common_pitfalls:
+    - "善悪が単純すぎて深みがない"
+    - "主人公が完璧すぎて成長が見えない"
+    - "仲間の関係性が浅い"
+    - "使命が抽象的で切迫感がない"
+  
+  success_keys:
+    - "読者が応援したくなる魅力的な使命"
+    - "個性豊かで愛着の湧く仲間たち"
+    - "段階的で説得力のある成長過程"
+    - "心に響く崇高なメッセージ"
+
+# 参考事例
+reference_examples:
+  literary: "指輪物語（中つ国を救う使命）"
+  modern: "スター・ウォーズ（善と悪の戦い）"
+  case_study: "聖なる使命を背負った英雄たちの冒険パターン"

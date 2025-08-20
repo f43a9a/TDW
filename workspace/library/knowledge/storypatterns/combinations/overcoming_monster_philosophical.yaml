@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Philosophical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Philosophical"
+  pattern_id: "overcoming_monster_philosophical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "宗教的/哲学的"  # Philosophical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "philosophical"
+    - "cosmic_horror"
+    - "faith"
+    - "transcendence"
+    - "sacrifice"
+
+# パターン概要
+concept: "人知を超えた存在との対峙を通じて、世界の真理や人生の意味、信仰を問う形而上の物語"
+
+central_theme: "有限 vs 無限、信仰の試練、真理の探求、存在の意味"
+
+target_message: "人間は有限だが、信仰や犠牲、愛を通じて無限なるものに触れることができる。真の勝利は物理的勝利を超越する"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "有限な人間 vs 超越的な存在（怪物）（物理的勝利がほぼ不可能）"
+    secondary: "人間界 vs 理解不能な超常現象"
+  
+  internal_conflict:
+    primary: "既存の信仰・価値観 vs 世界の残酷な真理"
+    secondary: "人間的理解 vs 宇宙的規模の真理"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "日常への超越的存在の侵入"
+    pattern_role: ["【Overcoming Monster】異常事態の発生", "【Philosophical】形而上的問いの提示"]
+    key_events:
+      - "理解不能な超常現象（怪物の兆し）が日常を侵食"
+      - "既存の信仰や科学では説明不可能な出来事"
+      - "主人公の世界観が根底から揺らぎ始める"
+    character_dynamics: "怪物 → 日常（超越的侵食）、主人公 → 信仰/哲学（答えを求める）"
+    conflict_state: "日常 ⚔️ 超越、理解 ⚔️ 不可解"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "既存の信念による一時的対処"
+    pattern_role: ["【Overcoming Monster】初期の対抗", "【Philosophical】信念の試行"]
+    key_events:
+      - "従来の信仰や哲学に基づく対処法の試行"
+      - "祈り、儀式、理論による一時的な成功"
+      - "自らの信念体系への確信の深まり"
+    character_dynamics: "主人公+信仰/哲学 ⚔️ 怪物（一時的退散）、主人公 🤝 信仰体系（強化された信頼）"
+    conflict_state: "信念 🤝 効果、人間的理解 ⚔️ 超越的存在"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "信念体系の完全な無力化"
+    pattern_role: ["【Overcoming Monster】圧倒的劣勢", "【Philosophical】価値観の崩壊"]
+    key_events:
+      - "怪物が真の姿を現し既存の対処法が完全に無効"
+      - "信仰や哲学の限界と無力さの痛感"
+      - "世界の真理に対する根本的疑問の発生"
+    character_dynamics: "怪物 ⚔️ 信仰/哲学（価値観の破綻）、怪物 → 世界の真理（恐るべき提示）"
+    conflict_state: "絶望 ⚔️ 信念、新たな真理 ⚔️ 旧来の理解"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "宇宙的真理との直面と精神的試練"
+    pattern_role: ["【Overcoming Monster】精神的追い詰め", "【Philosophical】真理の受容か拒絶か"]
+    key_events:
+      - "宇宙や存在の真理を直接的に知らされる体験"
+      - "人間の無力さと宇宙の無関心さへの直面"
+      - "正気を保つか真理を受け入れるかの究極選択"
+    character_dynamics: "主人公 ⚔️ 宇宙的真理（内的対立の極点）、人間的価値観 ⚔️ 宇宙的無関心"
+    conflict_state: "狂気 ⚔️ 受容、有限性 ⚔️ 無限性"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "超越的解決と新たな次元の勝利"
+    pattern_role: ["【Overcoming Monster】超越的勝利", "【Philosophical】精神的昇華"]
+    key_events:
+      - "物理的勝利ではなく犠牲や愛による「封印」や「昇華」"
+      - "人間の有限性を受け入れつつ無限への架け橋となる"
+      - "新たな信仰や哲学的理解の獲得"
+    character_dynamics: "主人公 🤝 世界の真理（受容と調和）、犠牲/愛 → 超越的解決（新たな次元の勝利）"
+    conflict_state: "受容 🤝 超越、新たな信仰 → 世界の変容"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "信仰深い探求者、哲学者、聖職者"
+  cosmic_entity: "神、悪魔、宇宙的恐怖など超越的存在"
+  faith_guide: "精神的指導者、預言者"
+  doubter: "既存の信念を疑問視する存在"
+  sacrifice: "真理のために犠牲となる者"
+
+object_types:
+  sacred_relic: "信仰の力を宿すアイテム"
+  forbidden_knowledge: "危険だが真理に関わる知識"
+  transcendence_key: "超越への鍵となるもの"
+
+location_functions:
+  sacred_space: "信仰の拠り所となる聖域"
+  revelation_ground: "真理が啓示される場所"
+  sacrifice_altar: "犠牲が捧げられる祭壇"
+  transcendence_gate: "超越への門"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "形而上的テーマを具体的な体験として描く"
+    - "宗教的・哲学的概念を押し付けがましくなく表現"
+    - "人間の有限性と無限への憧れを両立させる"
+    - "超越的解決に説得力と感動を持たせる"
+  
+  common_pitfalls:
+    - "哲学的概念が抽象的すぎる"
+    - "特定の宗教に偏りすぎる"
+    - "超越的存在が都合よく現れる"
+    - "結末が曖昧で投げっぱなし"
+  
+  success_keys:
+    - "普遍的な宗教的・哲学的テーマ"
+    - "読者の精神性に訴える深い内容"
+    - "人間の尊厳を保った超越的解決"
+    - "心の平安をもたらす結末"
+
+# 参考事例
+reference_examples:
+  literary: "ヨブ記（信仰の試練と神の計画）"
+  modern: "2001年宇宙の旅（人類の進化と超越）"
+  case_study: "超越的存在との対峙による精神的成長パターン"

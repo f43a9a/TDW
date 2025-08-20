@@ -1,0 +1,147 @@
+schema_name: "character"
+schema_version: "3.0.0"
+description: "カイル・エヴァンス - 古代文明を研究する若き学者"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "researcher"
+    - "love-interest"
+    - "scholar"
+    - "partner"
+    - "knowledge-seeker"
+  category: "character"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "character_definition"
+  project: "失われた記憶の図書館"
+
+# 必須フィールド定義（キャラクター設定の本質）
+basic_info:
+  name: "カイル・エヴァンス"
+  age: 26
+  gender: "男性"
+  occupation: "古代文献研究者・大学院生"
+
+# 外見情報（基本描写は必須）
+physical:
+  physical_description: "中背で引き締まった体格。明るい茶色の髪と活発な印象の青い瞳。カジュアルながら清潔感のある服装を好む。研究に夢中になると時間を忘れる集中力を持ち、発見した時の子供のような純粋な喜びが印象的。"
+  height: 175
+  weight: 68
+  build: "標準"
+  age_appearance: "年相応の26歳"
+  hair_color: "明るい茶色"
+  hair_style: "短めでやや無造作なスタイル"
+  eye_color: "青"
+  eye_shape: "好奇心に満ちた大きめの目"
+  facial_features:
+    - "親しみやすい笑顔"
+    - "やや丸みのある顔立ち"
+    - "表情豊かな眉"
+  distinguishing_marks:
+    - "右眉に小さな傷跡"
+    - "左耳にピアスの穴（現在は着けていない）"
+  accessories:
+    - "革製の腕時計"
+    - "大学のバッジ"
+  clothing_style: "カジュアルなシャツとジーンズが基本。研究時は白衣を着用。背負い心地の良いリュックサックを愛用"
+  posture: "前のめりで熱心な姿勢"
+  gait: "早足で活発な歩き方"
+  gestures:
+    - "興奮すると身振り手振りが大きくなる"
+    - "考える時は髪をかき上げる"
+    - "発見があると両手を叩く"
+  voice_quality: "明るく張りのある声で、情熱が感じられる"
+  scent: "かすかにコーヒーとインクの香り"
+  overall_impression: "知識への純粋な探求心と若々しいエネルギーに満ちた、親しみやすい研究者"
+
+personality:
+  mbti_type: "ENFP"
+  
+  cognitive_functions: ["Ne", "Fi", "Te", "Si"]
+  
+  behavioral_patterns:
+    - "新しい発見に興奮して周りに共有したがる"
+    - "研究に没頭すると食事を忘れる"
+    - "古い本を見つけると目を輝かせる"
+    - "考え事をしながら歩き回る"
+    - "メモを取りながら独り言を言う"
+  
+  speech_patterns:
+    - "「すごい発見だ！」が口癖"
+    - "熱心に説明する時は早口になる"
+    - "専門用語を使いがちで後から言い直す"
+    - "「これはつまり」と要約する癖がある"
+  
+  core_values:
+    - "知識への純粋な探求心"
+    - "真実の発見"
+    - "仲間との協力"
+    - "学問の自由"
+  
+  internal_conflict: "純粋な学術的探求心と、リアへの恋愛感情の間での葛藤。古代の危険な知識を研究することへの興奮と責任感の狭間。まだ若く経験不足な自分が重要な発見に関わることへの不安と期待。"
+
+competencies:
+  primary_skills:
+    ancient_research:
+      skill_name: "古代文献研究"
+      proficiency_level: "intermediate"
+      description: "古代言語の基礎的な解読と歴史的背景の理解"
+    
+    linguistics:
+      skill_name: "言語学"
+      proficiency_level: "intermediate"
+      description: "複数の古代言語と現代言語の比較研究"
+    
+    field_research:
+      skill_name: "フィールドワーク"
+      proficiency_level: "novice"
+      description: "遺跡調査や資料収集の現場作業"
+  
+  secondary_skills:
+    - "データベース管理"
+    - "資料整理・分類"
+    - "プレゼンテーション"
+    - "基礎的な魔法理論"
+  
+  talents_abilities:
+    - "速読"
+    - "パターン認識"
+    - "記憶力"
+    - "外国語習得の早さ"
+    - "直感的なひらめき"
+  
+  character_flaws:
+    - "集中すると周りが見えなくなる"
+    - "整理整頓が苦手"
+    - "計画性の欠如"
+    - "過度な楽観主義"
+
+background:
+  life_events:
+    - age_period: "0-10歳"
+      event_description: "大学教授の父と図書館司書の母の元で、本に囲まれて育つ"
+    
+    - age_period: "11-18歳"
+      event_description: "中学時代に古代文明の本に出会い、考古学への興味を持つ"
+    
+    - age_period: "19-22歳"
+      event_description: "大学で古代文明学を専攻し、優秀な成績で卒業"
+    
+    - age_period: "23-26歳"
+      event_description: "大学院で研究を続け、賢者の書庫の存在を知る"
+  
+  formative_experiences: "幼少期から本に囲まれた環境で育ち、知識への探求心が養われた。中学時代に読んだ古代文明の本に衝撃を受け、人生の方向性が決まる。大学での恩師との出会いが研究者としての姿勢を形成。初めてのフィールドワークでの発見が、研究への情熱を一層燃え上がらせた。"
+  
+  social_network:
+    - name: "リア"
+      relationship: "研究パートナー・恋人"
+      description: "賢者の書庫で出会った神秘的な少女。共に真実を探求する仲間"
+    
+    - name: "ガイオン"
+      relationship: "図書館司書・協力者"
+      description: "賢者の書庫の司書長。古代知識の導き手"
+    
+    - name: "ドクター・マーティン"
+      relationship: "指導教授"
+      description: "大学院の指導教官。古代文明研究の権威"

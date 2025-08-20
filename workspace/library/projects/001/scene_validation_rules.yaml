@@ -1,0 +1,34 @@
+# シーン01-05実装用マークダウン検証ルール
+
+# 全体の文字数制限（5シーン統合版）
+min_total_chars: 4000
+max_total_chars: 8000
+
+# 段落数の制限（5シーン統合版）
+min_paragraphs: 50
+max_paragraphs: 100
+
+# 必須見出し（シーンタイトルパターン）
+required_headings: []
+
+# 見出しごとの文字数制限（シーンごとに適用）
+heading_char_limits:
+  "シーン01：古い地図の発見":
+    min: 800
+    max: 1500
+  "シーン02：記憶の断片":
+    min: 800
+    max: 1500
+  "シーン03：裏切りの影":
+    min: 800
+    max: 1500
+  "シーン04：失われた真実":
+    min: 800
+    max: 1500
+  "シーン05：新たな出発":
+    min: 800
+    max: 1500
+
+# 見出しレベルの制限
+max_heading_level: 3  # h3まで許可
+min_heading_level: 1  # h1から開始

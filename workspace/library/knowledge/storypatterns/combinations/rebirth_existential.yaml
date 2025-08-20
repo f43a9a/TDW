@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rebirth × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rebirth × Existential"
+  pattern_id: "rebirth_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Rebirth"  # 再生
+    message_type: "存在的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rebirth"
+    - "existential"
+    - "authentic_awakening"
+    - "existential_renewal"
+    - "identity_reconstruction"
+    - "freedom_realization"
+
+# パターン概要
+concept: "社会的役割や他者の期待に合わせた虚偽の生き方により本来の自己を見失っていた主人公が、存在的危機を通じて本来性を取り戻し、自分らしい生き方と存在的自由を発見して新しいアイデンティティで人生を再構築する存在的再生の物語"
+
+central_theme: "本来性の回復、存在的自由、自己定義の権利、真の自分らしさ"
+
+target_message: "真の再生は外的な成功や承認ではなく、本来の自己を受け入れ、自分らしく生きる勇気を取り戻すことにある。他者の期待ではなく、自分自身の価値観と選択に基づいて人生を創造することが存在的自由の本質"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "社会的期待や役割 vs 本来的な自己の欲求"
+    secondary: "既存のアイデンティティ vs 新しい自分らしい生き方"
+  
+  internal_conflict:
+    primary: "安全な虚偽の自己 vs 不安だが本当の自己（物語の核）"
+    secondary: "承認への依存 vs 存在的自立への渇望"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "初期状態"
+    purpose: "虚偽の自己による不本来的な生き方"
+    pattern_role: ["【Rebirth】不本来的生活状態", "【Existential】存在的偽装"]
+    key_events:
+      - "他者の期待や社会的役割に合わせて作り上げた虚偽の自己で生活"
+      - "本来の欲求や価値観を抑圧し、「正しい」とされる生き方を演じている"
+      - "表面的には成功しているが、漠然とした虚無感や不満を抱えている"
+    character_dynamics: "主人公 ⚔️ 本来の自己（存在的偽装）、社会的役割 → 虚偽の満足（不本来的生活）"
+    conflict_state: "虚偽の自己 ⚔️ 本来性への渇望、適合 ⚔️ 存在的違和感"
+
+  - phase_number: 2
+    phase_name: "誘惑"
+    purpose: "本来的な自己への小さな目覚め"
+    pattern_role: ["【Rebirth】変化への小さな兆し", "【Existential】本来性の片鱗"]
+    key_events:
+      - "偶然の体験や出会いで本来の自己の片鱗を垣間見る"
+      - "自分らしくいられる瞬間や、本当にやりたいことへの小さな気づき"
+      - "しかし既存の生活や役割を手放すことへの恐怖と抵抗"
+    character_dynamics: "主人公 🤝 本来性の発見（存在的覚醒の始まり）、抵抗 ⚔️ 変化への恐怖（安全への執着）"
+    conflict_state: "本来性の発見 🤝 存在的喜び、既存生活 ⚔️ 変化への不安"
+
+  - phase_number: 3
+    phase_name: "危機"
+    purpose: "存在的不安と本来性への拒絶"
+    pattern_role: ["【Rebirth】変化への抵抗", "【Existential】存在的不安の増大"]
+    key_events:
+      - "本来の自己で生きることの不安やリスクを恐れ、再び虚偽の自己に戻る"
+      - "社会的安全や他者の承認を失うことへの恐怖で本来性を拒絶"
+      - "存在的自由の重さや責任から逃避し、従来の役割に固執"
+    character_dynamics: "存在的不安 ⚔️ 主人公（本来性への抵抗）、安全への渇望 ⚔️ 自由への恐怖（存在的逃避）"
+    conflict_state: "本来性 ⚔️ 安全への逃避、自由 ⚔️ 責任への恐怖"
+
+  - phase_number: 4
+    phase_name: "最終的危機"
+    purpose: "虚偽の生き方の完全な破綻と存在的危機"
+    pattern_role: ["【Rebirth】最深の存在的危機", "【Existential】アイデンティティの完全崩壊"]
+    key_events:
+      - "虚偽の自己では持続できず、外的な成功や役割が崩壊"
+      - "「自分は一体何者なのか」という根本的なアイデンティティ危機"
+      - "今まで抑圧してきた本来の自己と、失われた時間への深い後悔"
+    character_dynamics: "アイデンティティ崩壊 ⚔️ 主人公（存在的絶望）、虚偽の破綻 ⚔️ 本来性への渇望（最終的覚醒）"
+    conflict_state: "崩壊 ⚔️ 再構築への希望、絶望 ⚔️ 本来性への最後の渇望"
+
+  - phase_number: 5
+    phase_name: "再生"
+    purpose: "本来的自己の受容と存在的自由の実現"
+    pattern_role: ["【Rebirth】存在的覚醒", "【Existential】本来的生活の開始"]
+    key_events:
+      - "本来の自己を受け入れ、他者の期待ではなく自分の価値観で生きる決意"
+      - "存在的自由と責任を引き受け、自分らしい新しい人生を創造"
+      - "真の自分で生きることの充実感と、他者にも本来性の道を示す"
+    character_dynamics: "主人公 🤝 本来的自己（存在的調和）、自分らしい生き方 → 他者への示唆（存在的影響）"
+    conflict_state: "本来性 🤝 存在的平和（真の統合）、自由 → 存在的充実"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "社会的役割に合わせて生きているが、本来は個性的で自由な魂の持ち主"
+  authentic_guide: "本来の自分で生きる手本を示す自由な存在"
+  conformity_enforcer: "社会的期待や既存の役割を強要する圧力的存在"
+  existential_mirror: "主人公の存在的ジレンマを映し出す同じ悩みを持つ人物"
+  liberated_community: "各々が本来の自分で生きる自由な共同体"
+
+object_types:
+  false_masks: "虚偽の自己や社会的役割を表す仮面"
+  authenticity_tools: "本来の自己を発見し表現するための手段"
+  freedom_symbols: "存在的自由と本来性を象徴するアイテム"
+
+location_functions:
+  conformist_world: "社会的期待や役割に支配された既存の世界"
+  authentic_space: "本来の自己でいられる自由な空間"
+  crisis_wilderness: "アイデンティティが崩壊し、存在的混乱に陥る荒野"
+  freedom_sanctuary: "本来的な生き方と存在的自由が実現された新しい人生の聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会的期待と本来性の対立をリアルに描く"
+    - "存在的不安と自由への恐怖を深く表現"
+    - "本来的自己の発見過程を段階的に描写"
+    - "存在的自由の価値を感動的に示す"
+  
+  common_pitfalls:
+    - "社会や他者を一方的に悪者扱いする"
+    - "本来性の追求が独善的で反社会的に見える"
+    - "存在的概念が抽象的で理解困難"
+    - "変化が急激すぎて説得力がない"
+  
+  success_keys:
+    - "読者が共感できる社会的圧力の描写"
+    - "本来的自己の魅力的で具体的な表現"
+    - "段階的で自然な存在的成長"
+    - "自由と責任を両立した希望的結末"
+
+# 参考事例
+reference_examples:
+  literary: "『ライ麦畑でつかまえて』（J.D.サリンジャー）- 社会への適応拒否と本来性追求"
+  modern: "『デッドポエツソサエティ』（本来の自己での生き方の発見）"
+  case_study: "虚偽の生き方から解放されて本来的自己を取り戻し、存在的自由を実現する再生物語パターン"

@@ -1,0 +1,109 @@
+schema_name: "story_scene"
+schema_version: "1.0.0"
+description: "失われた記憶の図書館 - シーン01：古い地図の発見（予兆フェーズ）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "scene-01"
+    - "discovery-scene"
+    - "library-setting"
+    - "mystery-introduction"
+    - "character-introduction"
+  category: "scene"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "scene_design"
+  project: "失われた記憶の図書館"
+
+# 必須フィールド定義（シーン設計の骨格）
+
+# シーン識別情報
+scene_identification:
+  scene_number: 1
+  scene_title: "古い地図の発見"
+  related_plot_phase: 1
+  plot_phase_purpose: "【予兆フェーズ】平穏な日常に現れる謎の兆候。リアが図書館で不思議な現象に遭遇し、失われた記憶への手がかりを発見する。主人公の好奇心を刺激し、冒険への呼び声を響かせる"
+
+# シーン構成要素
+scene_content:
+  setting_location: "賢者の書庫・古代文献の保管室"
+  time_setting: "午後の静寂な時間、秋の穏やかな陽光が窓から差し込む"
+  active_characters:
+    - "リア"
+    - "ガイオン"
+  key_objects:
+    - "記憶水晶"
+  main_events:
+    - "リアが古代文献の整理中に不思議な現象を体験"
+    - "記憶水晶が古い羊皮紙に反応して微光を放つ"
+    - "羊皮紙から古い地図の断片が現れる"
+    - "ガイオンが現れて意味深な言葉を残す"
+    - "リアの中に失われた記憶への疑問が芽生える"
+  dialogue_highlights:
+    - speaker: "リア"
+      line: "「この地図...どこかで見たことがあるような気がするの。でも思い出せない」"
+      purpose: "失われた記憶への最初の手がかりを示唆"
+    - speaker: "ガイオン"
+      line: "「過去は時として、準備ができた者にのみその姿を現すものです。焦る必要はありません」"
+      purpose: "謎めいた助言者としての立場を確立"
+    - speaker: "リア"
+      line: "「でも、なぜ水晶が反応したのでしょう？普通の古文書なのに」"
+      purpose: "主人公の論理的思考と探究心を表現"
+
+# 物語機能
+narrative_function:
+  plot_advancement: "物語の発端となる謎の提示。記憶水晶の特殊性と古代知識の存在を読者に示し、主人公の失われた記憶という重要な要素を導入する。平穏な日常から非日常への転換点を作る。"
+  character_development: "リアの知識欲と探究心、そして失われた記憶への潜在的な渇望を明確に示す。ガイオンとの関係性の基盤を築き、彼の謎めいた性格と深い知識を読者に印象づける。"
+  theme_expression: "知識と記憶の関係、過去と現在の連続性というテーマの導入。真実を求める心と、それに伴う責任についての問いかけを暗示する。"
+
+# オプションフィールド定義（詳細技法・演出）
+
+# 技術的詳細
+technical_details:
+  pov_character: "三人称・リア視点"
+  mood_atmosphere: "静寂で神秘的な雰囲気。古い知識に囲まれた聖域のような空間で、新たな発見への期待と不安が入り混じる。陽光が差し込む穏やかさの中に、隠された秘密の気配を感じさせる。"
+  pacing_notes: "ゆっくりとした導入から始まり、記憶水晶の反応で緊張感を高め、ガイオンの登場で神秘性を深める。最後は余韻を残しつつ、次への期待を抱かせる流れ。"
+  sensory_details:
+    - "古い羊皮紙の独特な匂い"
+    - "記憶水晶の温かく柔らかな光"
+    - "静寂の中に響く足音"
+    - "陽光に舞う埃の粒子"
+    - "古い木材の触感"
+  foreshadowing:
+    - "記憶水晶の特別な能力への示唆"
+    - "ガイオンが隠している深い知識の存在"
+    - "リアの失われた記憶の重要性"
+
+# 演出・表現技法
+dramatic_techniques:
+  conflict_visualization: "静寂な図書館の安らぎと、謎めいた現象の不安感を空間の対比で表現。明るい陽光と古い影の部分を使って、知識の光と未知の闇を視覚的に演出。"
+  emotional_beats:
+    - timing: "シーン開始"
+      emotion: "平静・集中"
+      trigger: "日常的な整理作業"
+    - timing: "水晶の反応"
+      emotion: "驚き・好奇心"
+      trigger: "記憶水晶の突然の発光"
+    - timing: "地図の出現"
+      emotion: "困惑・興味"
+      trigger: "見覚えのある地図への直感"
+    - timing: "ガイオンとの対話"
+      emotion: "複雑さ・期待"
+      trigger: "謎めいた助言"
+  symbolic_elements:
+    - "陽光（真実への光）"
+    - "古い地図（過去への道筋）"
+    - "記憶水晶（失われたものとの繋がり）"
+
+# 実用的情報
+production_notes:
+  estimated_wordcount: 1200
+  writing_challenges:
+    - "神秘的な雰囲気を保ちつつ、分かりやすく状況を説明"
+    - "リアの性格を自然に表現しつつ、記憶喪失の設定を暗示"
+    - "ガイオンの謎めいた性格を魅力的に描写"
+  key_research_needs:
+    - "中世図書館の雰囲気と構造"
+    - "古代地図の描写方法"
+    - "記憶と認識の心理学的表現"

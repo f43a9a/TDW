@@ -1,0 +1,277 @@
+# 作品概要スキーマ
+# 小説・物語制作の全体設計用（7段階ワークフローのStage 1）
+# v1.0.0: 初版作成・instructions.yaml拡張版
+
+schema_name: "story_overview"
+schema_version: "1.0.0"
+description: "小説・物語の全体概要設計（7段階創作ワークフローの起点）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "overview"
+    - "fiction"
+    - "creative-writing"
+    - "story-structure"
+    - "workflow"
+  category: "narrative"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "all"  # 全ジャンル対応
+  skill_level: "beginner"  # 初心者から使用可能
+  typical_use_cases:
+    - "novel"
+    - "short-story"
+    - "novella"
+    - "serialized-fiction"
+  required_knowledge:
+    - "基本的な物語理論への興味"
+    - "ストーリーパターン体系の概要理解"
+  workflow_stage: "initial"
+  related_schemas:
+    - "character"
+    - "location" 
+    - "object"
+    - "plot"
+    - "scene"
+    - "style"
+
+# テスト設定
+test_file: ["schema_validation.py", "textlint_quality.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/overview_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマは7段階ワークフローの起点です。他のスキーマの作成前に必ず完成させてください。
+  
+  【後続スキーマでの活用注意事項】
+  ⚠️  character_schema.yaml作成時
+     → central_theme（中心テーマ）とキャラクターのinternal_conflict（内的葛藤）を連動
+     → selected_message_patterns（メッセージパターン）に基づくキャラクター価値観設定
+  
+  ⚠️  plot_schema.yaml作成時  
+     → selected_plot_patterns（プロットパターン）を必ず基盤として使用
+     → combination_rationale（組み合わせ理由）を各フェーズ設計に反映
+  
+  ⚠️  location/object_schema.yaml作成時
+     → key_locations/significant_objects（主要場所・アイテム）を詳細化
+     → visual_motifs（視覚的モチーフ）を象徴的意味に活用
+  
+  ⚠️  scene_schema.yaml作成時
+     → defining_scenes（核となるシーン）を必ず具体化
+     → key_message（核となるメッセージ）を各シーンのテーマ表現に反映
+
+# 作成ガイダンス
+guidance: |
+  作品の全体像を明確にし、7段階ワークフローの出発点を設定してください。
+  ストーリーパターン×メッセージパターンの組み合わせを選択し、
+  その理由を明確にすることで、一貫した物語設計の基盤を築けます。
+  
+  重要なのは「完璧な設定」よりも「明確な方向性」です。
+  詳細は後続の段階で肉付けしていくため、
+  ここでは核となるコンセプトと主要要素の概要を設定してください。
+
+# 必須フィールド定義（作品設計の骨格）
+required_fields:
+  # 作品の基本コンセプト
+  core_concept:
+    title:
+      type: "string"
+      min_length: 1
+      max_length: 100
+      description: "作品タイトル（仮題可）"
+      examples: 
+        - "失われた記憶の図書館"
+        - "魔法統制局の反逆者"
+        - "境界線上の調停者"
+      
+    genre:
+      type: "string"
+      min_length: 2
+      max_length: 50
+      description: "主要ジャンル"
+      examples:
+        - "ファンタジー"
+        - "現代ドラマ"
+        - "SF"
+        - "ミステリー"
+      
+    target_length:
+      type: "string"
+      allowed_values: ["ショートショート（〜1000字）", "5000文字", "1万字"]
+      description: "目標文字数・作品規模"
+      examples:
+        - "5000文字"
+        - "1万字"
+      
+    central_theme:
+      type: "string"
+      min_length: 10
+      max_length: 200
+      description: "中心となるテーマ・問いかけ"
+      examples:
+        - "知識と権力の関係、真実へのアクセス権"
+        - "正義と秩序のバランス、個人の自由との対立"
+        - "新旧価値観の調和、変化への適応"
+      
+    key_message:
+      type: "string"
+      min_length: 20
+      max_length: 300
+      description: "読者に伝えたい核となるメッセージ"
+      examples:
+        - "真の知識は独占されるべきではなく、それぞれの人が自分なりの真実を見つける権利がある"
+        - "完璧な秩序は人間の自由を奪う。不完全でも、選択の余地がある世界の方が価値がある"
+        - "伝統と革新は対立するものではなく、調和させることで新しい価値を生み出せる"
+
+  # ストーリー構造設計（複数パターン組み合わせ可能）
+  story_structure:
+    selected_plot_patterns:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      item_type: "string"
+      allowed_values: 
+        - "OvercomingTheMonster"   # 怪物退治
+        - "RagsToRiches"          # 立身出世
+        - "Quest"                 # 探求
+        - "VoyageAndReturn"       # 冒険と帰還
+        - "Comedy"                # 喜劇
+        - "Tragedy"               # 悲劇
+        - "Rebirth"               # 再生
+      description: "選択した基本プロット（クリストファー・ブッカー『The Seven Basic Plots』に準拠、複数選択可）"
+      examples:
+        - ["Quest"]
+        - ["Quest", "Tragedy"]
+        - ["RagsToRiches", "Tragedy"]
+    
+    selected_message_patterns:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      item_type: "string"
+      allowed_values:
+        - "道徳的"        # 明確な善悪、勧善懲悪
+        - "逆説的"        # 善意が悪い結果、相対主義
+        - "社会的"        # 社会問題、制度批判
+        - "教訓的"        # 成長、学び、反省
+        - "宗教的/哲学的" # 形而上学、世界の真理
+        - "感情的"        # 人間関係、愛、喪失
+        - "存在論的"      # 実存主義、意味の探求
+      description: "選択したメッセージパターン（7つのメッセージパターンから、複数選択可）"
+      examples:
+        - ["教訓的"]
+        - ["道徳的", "逆説的"]
+        - ["感情的", "社会的"]
+    
+    combination_rationale:
+      type: "string"
+      min_length: 50
+      max_length: 500
+      description: "プロット×メッセージの組み合わせを選んだ理由・期待する効果"
+      examples:
+        - "【探求×教訓的】知識を求める旅を通じて、主人公が仲間との絆こそが真の宝であることを学ぶ成長物語を描きたい。読者にも人間関係の大切さを実感してもらえる。"
+        - "【悲劇×道徳的】正義を追求するあまり独裁者となってしまう展開で、善意から始まった行動がいかに危険な結果を招くかを描き、権力の怖さを伝えたい。"
+        - "【再生×逆説的】失敗や挫折を経験した主人公が、それらを受け入れることで真の強さを得る物語。完璧を求めることの虚しさと、不完全さの美しさを表現したい。"
+
+  # 主要構成要素（概要レベル）
+  core_elements:
+    main_characters:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      description: "主要キャラクター（名前・基本的役割のみ）"
+      examples:
+        - - name: "リア"
+            role: "主人公・古代魔法研究者"
+            brief_description: "知識への純粋な探求心を持つ20代女性"
+          - name: "ゼノン" 
+            role: "敵対者・魔法統制局長官"
+            brief_description: "秩序維持のため非情な手段も厭わない40代男性"
+          - name: "ガイオン"
+            role: "支援者・情報ブローカー"
+            brief_description: "中立的立場で情報を提供する30代男性"
+    
+    key_locations:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      description: "重要な場所（名前・基本的機能のみ）"
+      examples:
+        - - name: "賢者の書庫"
+            function: "知識の保管庫・研究拠点"
+            brief_description: "古代魔法の知識が眠る神秘的な図書館"
+          - name: "アストラル・プラザ"
+            function: "権力の中枢・対立の舞台"
+            brief_description: "魔法統制局の本部がある政治的中心地"
+          - name: "境界の橋"
+            function: "象徴的な転機の場所"
+            brief_description: "新旧市街を結ぶ、価値観の変化を象徴する橋"
+    
+    significant_objects:
+      type: "array"
+      min_items: 0
+      max_items: 5
+      description: "象徴的なアイテム（名前・基本的意味のみ）"
+      examples:
+        - - name: "エーテル・コンダクター"
+            significance: "力の象徴・責任の重さ"
+            brief_description: "魔法を増幅する古代の道具"
+          - name: "記憶水晶"
+            significance: "過去との繋がり・真実の鍵"
+            brief_description: "失われた知識を保存する水晶"
+    
+    defining_scenes:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      description: "物語の核となる印象的なシーン（概要のみ）"
+      examples:
+        - - scene: "書庫での出会い"
+            description: "主人公と敵対者が初めて対峙し、価値観の違いが明確になる場面"
+          - scene: "記憶水晶の覚醒"
+            description: "過去の真実が明らかになり、すべての関係性が変化する転換点"
+          - scene: "境界の橋での和解"
+            description: "対立していたキャラクターたちが理解し合う感動的なクライマックス"
+
+# オプションフィールド定義（発想・参考情報）
+optional_fields:
+  # インスピレーション源
+  inspiration:
+    symbolic_phrases:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "作品を象徴するフレーズ・台詞"
+      examples:
+        - ["「知識は力だ。だが、その力を誰が握るべきなのか？」"]
+        - ["「完璧な秩序とは、完璧な牢獄のことだ」"]
+        - ["「古きを守り、新しきを創る。それが真の継承だ」"]
+    
+    visual_motifs:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "視覚的モチーフ・象徴"
+      examples:
+        - ["古い書物と新しい魔法装置の対比"]
+        - ["光と影の交錯"]
+        - ["橋という境界線の象徴"]
+    
+    thematic_references:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "参考作品・理論・現実の出来事"
+      examples:
+        - ["ジョージ・オーウェル『1984』の監視社会"]
+        - ["図書館戦争シリーズの知識統制"]
+        - ["現代の情報格差問題"]
+
+

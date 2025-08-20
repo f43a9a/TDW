@@ -1,0 +1,150 @@
+# ストーリーパターン組み合わせ: Tragedy × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+# Case 03 並行プロットで実証済みパターン
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Moral"
+  pattern_id: "tragedy_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "validated_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "道徳的"  # Moral
+    validation_status: "tested"  # Case 03で検証済み
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "moral"
+    - "power_corruption"
+    - "justice"
+    - "downfall"
+    - "character_flaw"
+    - "validated"
+
+# パターン概要
+concept: "善なる動機から始まった行動が、性格的欠陥や判断ミスにより破滅的結果をもたらし、道徳的教訓を示す物語"
+
+central_theme: "権力の腐敗、善意の暴走、道徳的責任"
+
+target_message: "どんなに善なる目的でも、手段を誤れば悲劇を招く。真の正義とは何か、力を持つ者の責任とは何かを問いかける"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公の理想 vs 現実の複雑さ"
+    secondary: "主人公 vs 理想を理解しない周囲"
+  
+  internal_conflict:
+    primary: "善なる動機 vs 性格的欠陥（傲慢・頑固・視野狭窄）"
+    secondary: "理想の追求 vs 手段の正当化への誘惑"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "正義感に燃える主人公の理想と、将来の破滅の種の提示"
+    pattern_role: ["【Tragedy】運命的な欠陥の暗示", "【Moral】正義への強い動機"]
+    key_events:
+      - "社会的不正や問題の認識"
+      - "主人公の強い正義感と理想の表明"
+      - "性格的欠陥の微細な兆候"
+    character_dynamics: "主人公 → 正義（強い信念）、主人公 ⚔️ 不正（対立の開始）"
+    conflict_state: "理想 🤝 動機、将来の破滅の種が潜在"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "理想実現への着手と初期の成功"
+    pattern_role: ["【Tragedy】一時的な栄光", "【Moral】正義の行動による成果"]
+    key_events:
+      - "理想実現のための具体的行動開始"
+      - "初期の成功と周囲からの支持"
+      - "手段の正当化への最初の兆候"
+    character_dynamics: "主人公 🤝 支持者（協力関係）、主人公 → 目標（順調な進展）"
+    conflict_state: "正義 🤝 行動、手段への疑問の萌芽"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "理想と現実のギャップ、手段の過激化"
+    pattern_role: ["【Tragedy】性格的欠陥の表面化", "【Moral】善意と手段の乖離"]
+    key_events:
+      - "理想通りに進まない現実への直面"
+      - "より強硬な手段への転換"
+      - "周囲からの批判や反対の出現"
+    character_dynamics: "主人公 ⚔️ 現実（理想との衝突）、主人公 ⚔️ 批判者（孤立の始まり）"
+    conflict_state: "理想 ⚔️ 現実、手段の正当化 → 道徳的妥協"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な道徳的転落と破滅的行動"
+    pattern_role: ["【Tragedy】致命的な選択", "【Moral】善意から悪への転落"]
+    key_events:
+      - "目的のためなら手段を選ばない状態"
+      - "無実の人々への害悪"
+      - "完全な孤立と周囲の恐怖"
+    character_dynamics: "主人公 ⚔️ 全ての人（完全な孤立）、元の理想 ⚔️ 現在の行動（完全な矛盾）"
+    conflict_state: "破滅 ⚔️ 理性、道徳的崩壊の完成"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "破滅の完成と道徳的教訓の提示"
+    pattern_role: ["【Tragedy】破滅の完成", "【Moral】教訓的な終結"]
+    key_events:
+      - "主人公の最終的な破滅（死・失脚・孤独死）"
+      - "周囲の人々による反省と学習"
+      - "真の正義とは何かの再確認"
+    character_dynamics: "主人公 → 破滅（因果応報）、周囲 → 教訓（学習と成長）"
+    conflict_state: "破滅 🤝 因果応報、教訓 → 未来への希望"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "強い正義感を持つが致命的欠陥のある理想主義者"
+  supporters: "初期は主人公に同調するが後に離反する人々"
+  critics: "主人公の危険性を早期に察知する慎重な人々"
+  victims: "主人公の暴走により害を受ける無実の人々"
+  witness: "破滅を目撃し教訓を学ぶ者（読者の代理）"
+
+object_types:
+  ideal_symbol: "主人公の理想を象徴するアイテム"
+  power_tool: "理想実現の手段となるが危険な道具"
+  corruption_mark: "道徳的堕落を示すシンボル"
+
+location_functions:
+  noble_start: "理想に燃える主人公の活動拠点"
+  conflict_arena: "理想と現実が衝突する場所"
+  isolation_space: "孤立していく主人公の最後の居場所"
+  judgment_ground: "最終的な破滅が訪れる場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "主人公への同情と批判のバランスを保つ"
+    - "善意から悪への転落過程を丁寧に描写"
+    - "道徳的教訓を説教臭くならずに表現"
+    - "破滅の必然性を読者に納得させる"
+  
+  common_pitfalls:
+    - "主人公が最初から悪人に見える"
+    - "教訓が押し付けがましい"
+    - "破滅があまりに唐突"
+    - "周囲のキャラクターが薄い"
+  
+  success_keys:
+    - "主人公の善意を読者が理解できる設定"
+    - "段階的で説得力のある堕落プロセス"
+    - "悲劇から学べる明確な教訓"
+    - "希望を失わない終わり方"
+
+# 参考事例
+reference_examples:
+  classical: "マクベス（シェイクスピア）"
+  modern: "デスノート（夜神月の堕落）"
+  case_study: "Case 03: ゼノン統制局長官の正義への執着と独裁化"
+

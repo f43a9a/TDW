@@ -1,0 +1,184 @@
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "tdw-storytelling"
+version = "1.0.0"
+description = "TDW (Test-Driven Writing) - AI時代のキャラクター表現バリエーション検証機能付きストーリーテリングシステム"
+authors = ["TDW Project <noreply@example.com>"]
+readme = "README.md"
+license = "MIT"
+homepage = "https://github.com/f43a9a/TDW"
+repository = "https://github.com/f43a9a/TDW"
+documentation = "https://github.com/f43a9a/TDW/blob/main/docs/"
+keywords = [
+    "storytelling", 
+    "writing", 
+    "character-development", 
+    "expression-validation", 
+    "creative-writing", 
+    "mbti", 
+    "schema-validation", 
+    "ml-integration",
+    "japanese-language"
+]
+package-mode = false
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Other Audience",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Japanese",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10", 
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Artistic Software",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Multimedia :: Graphics :: Editors"
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+
+# Core dependencies
+pydantic = "^2.0.0"
+PyYAML = "^6.0"
+
+# Markdown validation
+markdown-it-py = "^4.0.0"
+mdurl = "^0.1.2"
+
+# Optional ML dependencies (install separately if needed)
+torch = { version = "^2.0.0", optional = true }
+transformers = { version = "^4.0.0", optional = true }
+sentence-transformers = { version = "^3.0.0", optional = true }
+
+[tool.poetry.extras]
+ml = ["torch", "transformers", "sentence-transformers"]
+full = ["torch", "transformers", "sentence-transformers"]
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-cov = "^6.0.0"
+mypy = "^1.0.0"
+ruff = "^0.1.0"
+radon = "^6.0.0"
+pytest-xdist = "^3.0.0"
+
+[tool.poetry.group.docs.dependencies]
+sphinx = "^7.0"
+sphinx-rtd-theme = "^2.0"
+sphinx-autodoc-typehints = "^2.0"
+
+[tool.poetry.scripts]
+# Main validation tools
+tdw-validate-schema = "workspace.library.tests.schema_validation:main"
+tdw-validate-markdown = "workspace.library.tests.markdown_validation:main"
+tdw-analyze-perplexity = "workspace.library.tests.perplexity_quality:main"
+tdw-analyze-redundancy = "workspace.library.tests.redundancy_quality:main"
+
+# Legacy tools
+tdw-extract = "system.extractors.extractor:main"
+tdw-validate-md = "system.library.schemas.markdown.markdown_validator_cli:main"
+
+# Server tools (require ml extras)
+tdw-sentence-server = "system.server.sentence_transformers_server:main"
+tdw-transformers-server = "system.server.transformers_server:main"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_any_unimported = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+check_untyped_defs = true
+strict = true
+
+[tool.black]
+line-length = 120
+target-version = ['py310']
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
+
+[tool.ruff]
+line-length = 120  # より余裕のある行長制限
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "B", "C90", "D"]
+ignore = [
+    "D203",   # 1 blank line required before class docstring
+    "D213",   # Multi-line docstring summary should start at the second line
+    "D415",   # First line should end with a period, question mark, or exclamation point
+    "E501",   # Line too long (handled by line-length setting)
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.pytest.ini_options]
+testpaths = ["system/tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_functions = ["test_*"]
+addopts = [
+    "--strict-markers",
+    "--strict-config"
+]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests",
+    "unit: marks tests as unit tests"
+]
+
+[tool.coverage.run]
+source = ["system"]
+omit = [
+    "*/tests/*",
+    "*/test_*",
+    "*/__init__.py",
+    "*/server/*",  # Server files often need manual testing
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "if self.debug:",
+    "if settings.DEBUG",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if 0:",
+    "if __name__ == .__main__.:",
+    "class .*\\bProtocol\\):",
+    "@(abc\\.)?abstractmethod",
+]
+
+[tool.radon]
+exclude = "*/tests/*,*/test_*"
+show-complexity = true
+min = "B"
+max = "F"

@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Educational"
+  pattern_id: "comedy_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "教育的"  # Educational
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "educational"
+    - "learning_through_laughter"
+    - "teaching_moments"
+    - "knowledge_discovery"
+    - "humorous_enlightenment"
+
+# パターン概要
+concept: "笑いと混乱の中で、登場人物たちが意外な学習や気づきを得て、最終的には教育的な成長や知識の獲得を達成する喜劇。教育的なメッセージが説教臭くならず、笑いを通じて自然に伝わる"
+
+central_theme: "学習の喜び、教育の権威解除、笑いによる知識伝達、好奇心の覚醒"
+
+target_message: "最も效果的な学習は、笑いと楽しさを伴うもの。笑いは心を開き、知識を受け入れやすくする。教育は圧迫や義務ではなく、人生を豊かにする喜びであるべき"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "学習への抵抗や無関心 vs 教育的な環境や状況"
+    secondary: "传統的な教育方法 vs 楽しく学べる新しいアプローチ"
+  
+  internal_conflict:
+    primary: "学習への恐怖や苦手意識 vs 知識への本来の好奇心（軽微）"
+    secondary: "完璧でありたい欲望 vs 失敗を通じて学ぶことの受容"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "学習や教育に関しての初期の抵抗や無関心"
+    pattern_role: ["【Comedy】教育的な設定と登場人物", "【Educational】学習への抵抗や無関心"]
+    key_events:
+      - "学習や教育に対して無関心、抵抗、または苦手意識を持つ登場人物"
+      - "体系的で押し付けがましい传統的な教育方法や環境"
+      - "学習の必要性や学びの名目での状況設定"
+    character_dynamics: "主人公 ⚔️ 教育環境（学習への抵抗）、传統的教育 ⚔️ 楽しい学習（方法の違い）"
+    conflict_state: "学習抵抗 ⚔️ 教育の必要性、受身的学習 ⚔️ 能動的学習の可能性"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "意外な楽しさや面白さを通じた学習の始まり"
+    pattern_role: ["【Comedy】コメディ的な学習体験", "【Educational】学習の楽しさの白見"]
+    key_events:
+      - "予期しないコメディ的な状況やキャラクターとの出会い"
+      - "笑いや機智に富んだ方法での学習体験の始まり"
+      - "学ぶことの楽しさや面白さを初めて発見する瞬間"
+    character_dynamics: "主人公 🤝 楽しい学習体験（教育への新しい視点）、笑い → 学習動機（知識欲の覚醒）"
+    conflict_state: "学習の楽しさ 🤝 好奇心、笑い → 知識への開放性"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "学習の困難さや挑戦、失敗を通じた成長"
+    pattern_role: ["【Comedy】コメディ的な学習障害", "【Educational】学習の試練と成長"]
+    key_events:
+      - "より高度な学習内容や挑戦的な課題に直面"
+      - "笑える失敗や闓違いを通じての学習体験"
+      - "学習の困難さや挑戦の中でも楽しみを見つけることを学ぶ"
+    character_dynamics: "学習の困難 ⚔️ 主人公の能力（学習の試練）、失敗 → 学習機会（ポジティブな学習観）"
+    conflict_state: "学習困難 ⚔️ 楽しい学習、失敗への恐怖 ⚔️ 学習機会としての受容"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "最大の教育的混乱と学習の意味への疑問"
+    pattern_role: ["【Comedy】最大のコメディ的混乱", "【Educational】教育的危機と最終的な学習"]
+    key_events:
+      - "学習方法や教育システムが完全に混乱し、予想外の事態"
+      - "学習の意味や目的を疑い、最初の抵抗感が再び表面化"
+      - "すべてが無意味に思えるほどの最大の教育的危機"
+    character_dynamics: "教育システムの混乱 ⚔️ 主人公（学習意欲の危機）、主人公 ⚔️ 学習の意味（根本的疑問）"
+    conflict_state: "混乱 ⚔️ 学習秩序、学習意欲 ⚔️ 学習の意味への疑問"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の学習の意味と教育の喜びの発見"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Educational】教育的完成と知恵の獲得"]
+    key_events:
+      - "混乱の中から、学習の真の意味や目的を理解"
+      - "笑いと楽しさを伴った学習が最も効果的であることを実感"
+      - "教育や学習を通じて得た知恵や成長を他者と共有"
+    character_dynamics: "主人公 🤝 真の学習の意味（教育的調和）、知識 → 他者への伝授（教育の循環）"
+    conflict_state: "学習の喜び 🤝 教育の意味（教育的完成）、笑い → 学習の動力"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "学習に抵抗を持つが、本来は好奇心旺盛な人物"
+  comic_teacher: "笑いと楽しさで教える革新的な教育者"
+  fellow_learners: "同じく学習に奉闘し、互いに助け合う仲間"
+  rigid_educators: "传統的な教育方法に固執する教育者"
+  wisdom_seekers: "学習の真の意味を理解し、知恵を求める人々"
+
+object_types:
+  learning_tools: "楽しい学習を可能にする道具や教材"
+  comic_mishaps: "学習過程で起こるコメディ的な失敗や闓違い"
+  wisdom_treasures: "学習を通じて得られる知識や知恵の結晶"
+
+location_functions:
+  rigid_classroom: "传統的で窘屈な教育環境"
+  fun_learning_space: "笑いと楽しさに満ちた学習の場"
+  chaos_classroom: "教育システムが混乱したコメディ的な場"
+  wisdom_sanctuary: "真の学習の意味を理解する知恵の聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "教育的メッセージを説教臭くならず、笑いを通じて自然に伝える"
+    - "学習の楽しさと困難さの両面をバランスよく描く"
+    - "魅力的でリアルな教育環境やキャラクターを創造"
+    - "笑いが学習を促進するメカニズムを具体的に示す"
+  
+  common_pitfalls:
+    - "コメディが教育の真剣さを损なう"
+    - "教育メッセージが道徳的で説教臭い"
+    - "学習過程が現実的でなく簡単すぎる"
+    - "登場人物がステレオタイプ的な学生や先生像"
+  
+  success_keys:
+    - "読者が共感できる学習への抵抗や困難"
+    - "笑いを通じた自然な学習動機の喚起"
+    - "リアルで効果的な教育方法の提示"
+    - "学習の喜びを伝える感動的な結末"
+
+# 参考事例
+reference_examples:
+  literary: "いまでしょ物語（ユーモラスな教育批判）"
+  modern: "デッド・ポエツ・ソサエティ（革新的教育と学習の喜び）"
+  case_study: "笑いと楽しさを通じた教育的成長と知識獲得の物語パターン"

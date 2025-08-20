@@ -1,0 +1,94 @@
+# 風のカフェテラス - マークダウン検証ルール
+# 現代ドラマ3シーン構成・キャラクター心理描写重視版
+
+# 全体の文字数制限（3シーン統合版）
+min_total_chars: 3500
+max_total_chars: 6000
+
+# 段落数の制限（3シーン統合版）
+min_paragraphs: 35
+max_paragraphs: 200
+
+# 必須見出し（シーンタイトルパターン）
+required_headings: []
+
+# 見出しごとの文字数制限（シーンごとに適用）
+heading_char_limits:
+  "シーン01：初遭遇":
+    min: 1000
+    max: 2000
+  "シーン02：雨の日の転換":
+    min: 1300
+    max: 2500
+  "シーン03：新しい始まり":
+    min: 1000
+    max: 2000
+
+# 見出しレベルの制限
+max_heading_level: 3  # h3まで許可
+min_heading_level: 1  # h1から開始
+
+# 検証可能な要素のみに絞り込み
+required_keywords:
+  # 美咲のキャラクター要素（文字列検索で確認可能）
+  misaki_elements:
+    - "すみません"
+    - "髪を耳にかけ"
+    - "コーヒーカップ"
+    - "関西"
+  
+  # 田中さんのキャラクター要素
+  tanaka_elements:
+    - "そうですね"
+    - "なるほど"
+    - "眼鏡"
+    - "体を美咲の方に向け"
+  
+  # ユウタのキャラクター要素
+  yuta_elements:
+    - "手を"
+    - "割って入"
+    - "頭をかい"
+    - "明るい"
+  
+  # 現代ドラマ要素
+  contemporary_elements:
+    - "カフェ"
+    - "コーヒー"
+    - "雨"
+    - "桜"
+    - "職場"
+    - "退職"
+
+# 同一表現繰り返しチェック（バリエーション促進）
+expression_variety_check:
+  # 美咲の口癖・表現パターン
+  misaki_speech_patterns:
+    base_expression: "すみません"
+    max_occurrences: 2  # 2回まで推奨
+    variations:
+      - "申し訳ありません"
+      - "ごめんなさい"
+      - "あの"
+      - "すんません"  # 関西弁版
+      - "悪いです"
+    required_variation_ratio: 0.5  # 50%以上はバリエーション使用
+    severity: "注意"
+  
+  # 田中さんの相槌パターン
+  tanaka_speech_patterns:
+    base_expression: "そうですね"
+    max_occurrences: 2
+    variations:
+      - "なるほど"
+      - "ええ"
+      - "そうですか"
+      - "確かに"
+    required_variation_ratio: 0.5
+    severity: "注意"
+  
+  # 一般的な過度な繰り返し警告
+  general_repetition_check:
+    max_identical_phrases: 3  # 同一フレーズは3回まで
+    warning_threshold: 4      # 4回以上で警告
+    error_threshold: 6        # 6回以上でエラー

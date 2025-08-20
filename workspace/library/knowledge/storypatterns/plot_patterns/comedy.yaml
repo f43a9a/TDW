@@ -1,0 +1,173 @@
+# 基本プロットパターン: Comedy (喜劇)
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy"
+  pattern_id: "comedy"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "plot_pattern"
+  category: "basic_plot"
+  
+  # 分類情報
+  classification:
+    plot_family: "Resolution"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "humor"
+    - "resolution"
+    - "harmony"
+    - "social_healing"
+    - "happy_ending"
+
+# プロット概要
+concept: "混乱や誤解、対立に満ちた状況から始まり、コメディ的な展開を通じて最終的にはすべての問題が解決され、調和とハッピーエンドに到達する物語の基本パターン。笑いと温かさを通じて人間関係の修復と社会的調和を実現する"
+
+central_theme: "調和の回復、誤解の解消、人間関係の修復、社会的統合、喜びの共有"
+
+# 基本構造（5段階）
+basic_structure:
+  phase_1:
+    name: "予兆"
+    purpose: "混乱や対立の初期設定"
+    description: "登場人物たちの間に誤解、対立、または混乱した状況が存在"
+    key_elements:
+      - "人物間の誤解や対立"
+      - "混乱した初期状況"
+      - "解決すべき問題の提示"
+    typical_length: "15-20%"
+    
+  phase_2:
+    name: "夢"
+    purpose: "希望的な展開と期待"
+    description: "問題解決への希望的な兆しが見え、状況が好転しそうな期待が生まれる"
+    key_elements:
+      - "問題解決への兆し"
+      - "希望的な展開"
+      - "登場人物の楽観的気分"
+    typical_length: "20-25%"
+    
+  phase_3:
+    name: "挫折"
+    purpose: "混乱の拡大と複雑化"
+    description: "問題がより複雑になり、誤解や混乱が拡大して状況が悪化"
+    key_elements:
+      - "誤解の拡大"
+      - "新たな問題の発生"
+      - "状況の複雑化"
+    typical_length: "25-30%"
+    
+  phase_4:
+    name: "悪夢"
+    purpose: "最大の混乱と絶望的状況"
+    description: "すべてが最悪の状態になり、解決不可能に見える絶望的な混乱状態"
+    key_elements:
+      - "最大の混乱と対立"
+      - "絶望的な状況"
+      - "解決への最後の希望"
+    typical_length: "15-20%"
+    
+  phase_5:
+    name: "解決"
+    purpose: "調和の回復とハッピーエンド"
+    description: "すべての誤解が解け、対立が解消され、調和とハッピーエンドが実現"
+    key_elements:
+      - "誤解の完全な解消"
+      - "調和の回復"
+      - "祝祭的なハッピーエンド"
+    typical_length: "10-15%"
+
+# 登場要素の典型
+character_archetypes:
+  comic_protagonist: "混乱の中心にいる愛すべき主人公"
+  mismatched_lovers: "障害に直面する恋人たち"
+  comic_antagonist: "誤解や混乱を引き起こす敵役（悪意は少ない）"
+  wise_fool: "愚かに見えるが実は知恵のある人物"
+  authority_figure: "厳格だが最終的には理解を示す権威者"
+  reconciler: "対立を調停し調和をもたらす仲裁者"
+
+object_types:
+  mistaken_identity: "誤解や混乱の原因となるアイデンティティ"
+  comic_obstacles: "コメディ的な障害や困難"
+  resolution_catalyst: "解決をもたらすきっかけとなる出来事"
+  celebration_symbols: "調和とハッピーエンドを象徴する祝祭"
+
+location_functions:
+  conflict_arena: "対立や混乱が生じる舞台"
+  confusion_maze: "誤解が複雑に絡み合う場"
+  revelation_space: "真実が明らかになる場"
+  harmony_celebration: "調和と和解を祝う場"
+
+# 変種とバリエーション
+variations:
+  romantic_comedy: "恋愛を中心とした喜劇"
+  social_comedy: "社会的な問題を扱う喜劇"
+  family_comedy: "家族関係を描く喜劇"
+  workplace_comedy: "職場を舞台とした喜劇"
+  mistaken_identity: "人違いや正体の誤解による喜劇"
+
+# メッセージパターンとの相性
+message_compatibility:
+  high_compatibility:
+    - "social"
+    - "emotional"
+    - "educational"
+  medium_compatibility:
+    - "moral"
+    - "paradoxical"
+  creative_challenge:
+    - "philosophical"
+    - "existential"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "読者に喜びと安心を提供"
+    - "人間関係の修復を描ける"
+    - "普遍的な魅力を持つ"
+    - "社会的メッセージを軽やかに伝達"
+  
+  challenges:
+    - "深刻さとコメディのバランス"
+    - "単調な笑いを避ける必要"
+    - "キャラクターの一貫性維持"
+    - "解決の説得力確保"
+  
+  tips:
+    - "キャラクターの魅力を重視"
+    - "誤解の原因を明確に設定"
+    - "段階的な混乱の拡大を描く"
+    - "解決への伏線を巧妙に配置"
+
+# 参考事例
+classic_examples:
+  literature: "シェイクスピアの喜劇群、『高慢と偏見』、『夏の夜の夢』"
+  modern: "『ラブ・アクチュアリー』、『プリンセス・ブライド』、『ミート・ザ・ペアレンツ』"
+  animation: "『美女と野獣』、『シュレック』、『トイ・ストーリー』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "どんな誤解や対立から始まるか？"
+    - "誰と誰の関係が修復されるのか？"
+    - "どんなコメディ要素で笑いを生むか？"
+    - "最終的にどんな調和が実現するか？"
+  
+  common_pitfalls:
+    - "笑いのためだけの浅い設定"
+    - "キャラクターがステレオタイプ"
+    - "解決が都合良すぎる"
+    - "感情的深みに欠ける"
+  
+  success_factors:
+    - "魅力的で個性的なキャラクター"
+    - "自然で説得力のある誤解設定"
+    - "段階的で巧妙なコメディ展開"
+    - "心温まる調和的結末"

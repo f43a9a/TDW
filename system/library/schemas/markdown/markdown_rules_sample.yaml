@@ -1,0 +1,37 @@
+# Markdown検証ルールのサンプル
+
+# 全体の文字数制限
+min_total_chars: 500
+max_total_chars: 10000
+
+# 段落数の制限
+min_paragraphs: 3
+max_paragraphs: 50
+
+# 必須見出し（これらの見出しが必ず含まれている必要がある）
+required_headings:
+  - はじめに
+  - 概要
+  - まとめ
+
+# 見出しごとの文字数制限
+heading_char_limits:
+  はじめに:
+    min: 100
+    max: 500
+  概要:
+    min: 200
+    max: 1000
+  まとめ:
+    min: 100
+    max: 300
+
+# 必須用語（文書内に必ず含まれている必要がある用語）
+required_terms:
+  - TDW
+  - スキーマ
+  - 検証
+
+# 見出しレベルの制限
+max_heading_level: 4  # h4まで許可
+min_heading_level: 1  # h1から開始

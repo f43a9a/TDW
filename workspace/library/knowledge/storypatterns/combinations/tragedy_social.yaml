@@ -1,0 +1,149 @@
+# ストーリーパターン組み合わせ: Tragedy × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+# Case 05で実証済みパターン
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Social"
+  pattern_id: "tragedy_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "validated_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "社会的"  # Social
+    validation_status: "tested"  # Case 05で検証済み
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "social"
+    - "system_oppression"
+    - "individual_resistance"
+    - "social_critique"
+    - "structural_violence"
+    - "tested"
+
+# パターン概要
+concept: "個人の破滅の原因が個人の欠陥だけでなく、社会の不条理や構造的な圧力にあることを描く社会派悲劇"
+
+central_theme: "社会システムの不条理、個人 vs システムの対立、構造的暴力"
+
+target_message: "個人の悲劇の背後には社会の構造的問題がある。システムに立ち向かう個人の勇気と、その代償の重さを問いかける"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "システムに抗う個人（主人公） vs 抑圧的な社会システム"
+    secondary: "主人公 vs システムの代理人・協力者"
+  
+  internal_conflict:
+    primary: "人間としての尊厳 vs 社会が植え付けた劣等感や猜疑心"
+    secondary: "安楽な服従 vs 困難な抵抗への意志"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "社会システムへの順応と最初の違和感"
+    pattern_role: ["【Tragedy】運命的な対立の始まり", "【Social】システムとの最初の摩擦"]
+    key_events:
+      - "主人公が社会システムのルールに従って生活"
+      - "システムの矛盾や不条理への最初の気づき"
+      - "ささやかな疑問や抵抗の萌芽"
+    character_dynamics: "主人公 🤝 腐敗した社会（表面的順応）、システムの矛盾 ⚔️ 主人公の良心（潜在的対立）"
+    conflict_state: "順応 🤝 安定、違和感 ⚔️ システムへの疑問"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "システムへの抵抗の開始と一時的な成功"
+    pattern_role: ["【Tragedy】一時的な勝利", "【Social】変革への希望"]
+    key_events:
+      - "システムの矛盾に対する具体的な抵抗行動"
+      - "同志や理解者との出会い"
+      - "小さな勝利と変革への希望"
+    character_dynamics: "主人公 ⚔️ 腐敗した社会（公然とした対立）、主人公 🤝 同志（連帯の形成）"
+    conflict_state: "抵抗 🤝 正義感、システム ⚔️ 個人の挑戦"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "システムの本格的な反撃と孤立化"
+    pattern_role: ["【Tragedy】性格的欠陥の表面化", "【Social】システムの圧迫と個人の限界"]
+    key_events:
+      - "システムからの組織的な制裁や妨害"
+      - "同志の離反や社会からの孤立"
+      - "個人の限界と性格的欠陥の露呈"
+    character_dynamics: "社会システム ⚔️ 主人公（圧倒的な力の差）、主人公 ⚔️ 元同志（孤立の深刻化）"
+    conflict_state: "システム ⚔️ 個人（システムの優位）、孤立 ⚔️ 連帯の記憶"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な社会的追放と人間性の破壊"
+    pattern_role: ["【Tragedy】致命的な状況", "【Social】システムによる個人の抹殺"]
+    key_events:
+      - "社会的地位・関係の完全な剥奪"
+      - "人間としての尊厳の破壊"
+      - "システムに屈服するか破滅するかの最終選択"
+    character_dynamics: "社会システム ⚔️ 主人公（完全な支配）、主人公 ⚔️ 自己の尊厳（内面的危機）"
+    conflict_state: "絶望 ⚔️ 最後の抵抗意志、システム ⚔️ 人間の尊厳"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "個人の破滅とシステム批判の完成"
+    pattern_role: ["【Tragedy】破滅の完成", "【Social】社会システムへの告発"]
+    key_events:
+      - "主人公の最終的な破滅（死・社会的死）"
+      - "破滅を通じたシステムの残酷さの暴露"
+      - "観客・読者への社会批判メッセージ"
+    character_dynamics: "主人公 → 破滅（システムの犠牲）、破滅 → 社会批判（告発的メッセージ）"
+    conflict_state: "システム 🤝 表面的秩序の維持、真実 → 観客への啓示"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "社会の矛盾に気づいた良心的な個人"
+  system_agents: "システムを代表・執行する人々"
+  fellow_victims: "同じくシステムに苦しむ人々"
+  betrayer: "システムに屈服する元同志"
+  witness: "主人公の破滅を目撃し学ぶ者"
+
+object_types:
+  system_symbols: "権力や不正を象徴するアイテム"
+  resistance_tools: "抵抗に使われる道具や証拠"
+  dignity_markers: "人間の尊厳を象徴するもの"
+
+location_functions:
+  system_center: "権力や支配の中枢"
+  resistance_base: "抵抗活動の拠点"
+  isolation_space: "孤立していく主人公の場所"
+  destruction_ground: "最終的な破滅の舞台"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会システムの具体的な不条理を描く"
+    - "個人の抵抗の必然性と限界を両方表現"
+    - "システムの暴力性を告発的に描写"
+    - "主人公の破滅に社会批判の意味を込める"
+  
+  common_pitfalls:
+    - "社会批判が説教臭くなる"
+    - "システムが一面的な悪として描かれる"
+    - "主人公が完全な被害者になりすぎる"
+    - "絶望的すぎて建設的メッセージがない"
+  
+  success_keys:
+    - "システムの複雑さと個人の責任の両方を描く"
+    - "社会問題への具体的な洞察"
+    - "読者の社会意識を喚起する力"
+    - "破滅から学べる建設的な教訓"
+
+# 参考事例
+reference_examples:
+  literary: "1984（ウィンストンの抵抗と破滅）"
+  modern: "パラサイト（階級社会の悲劇）"
+  case_study: "Case 05: 社会システムに抗う個人の悲劇パターン"

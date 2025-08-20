@@ -1,0 +1,102 @@
+schema_name: "story_overview"
+schema_version: "1.0.0"
+description: "新作小説 - 現代都市を舞台にした人間関係の物語"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "contemporary-fiction"
+    - "human-relationships" 
+    - "urban-setting"
+    - "emotional-growth"
+    - "friendship"
+  category: "overview"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "story_overview"
+  project: "都市の響き - 新作"
+
+# 必須フィールド定義（作品設計の骨格）
+
+# 作品の基本コンセプト
+core_concept:
+  title: "風のカフェテラス"
+  genre: "現代ドラマ・人間関係"
+  target_length: "5000文字"
+  central_theme: "人と人との繋がりの意味、現代社会での孤独と共感、世代を超えた理解"
+  key_message: "真のコミュニケーションは言葉だけではなく、相手の立場に立って感じることから生まれる。年齢や境遇が違っても、心の奥にある本質的な想いは共通している"
+
+# ストーリー構造設計（複数パターン組み合わせ可能）
+story_structure:
+  selected_plot_patterns:
+    - "Comedy"  # 喜劇的要素 - 誤解から始まって理解に至る
+  
+  selected_message_patterns:
+    - "感情的"   # 人間関係、絆、心の成長
+    - "社会的"   # 現代社会の人間関係の問題
+  
+  combination_rationale: "【喜劇×感情的×社会的】現代社会で希薄になりがちな人間関係を、カフェという親密な空間で再構築していく物語。最初は些細な誤解や世代間のギャップから始まるが、お互いの本当の気持ちを知ることで深い絆が生まれる。読者に温かい気持ちと人との繋がりの大切さを実感してもらいたい"
+
+# 主要構成要素（概要レベル）
+core_elements:
+  main_characters:
+    - name: "美咲"
+      role: "主人公・20代OL"
+      brief_description: "仕事に疲れた会社員、人間関係に悩んでいる"
+    
+    - name: "田中さん"
+      role: "カフェ常連客・60代男性"
+      brief_description: "退職後の生活に戸惑う元サラリーマン、実は優しい人柄"
+    
+    - name: "ユウタ"
+      role: "カフェアルバイト・大学生"
+      brief_description: "明るく社交的だが、将来への不安を抱えている"
+  
+  key_locations:
+    - name: "風のカフェテラス"
+      function: "物語の中心舞台・人々が出会う場所"
+      brief_description: "住宅街の小さなカフェ、温かい雰囲気で常連客が多い"
+    
+    - name: "美咲のオフィス"
+      function: "日常の対比・ストレス源"
+      brief_description: "都心の忙しいオフィス、人間関係が希薄"
+    
+    - name: "公園のベンチ"
+      function: "心を開く場所・重要な会話の舞台"
+      brief_description: "カフェ近くの小さな公園、桜の木がある"
+  
+  significant_objects:
+    - name: "手書きのメニュー"
+      significance: "手作りの温かさ・人間らしさの象徴"
+      brief_description: "マスターが心を込めて書いた手作りメニュー"
+    
+    - name: "コーヒーカップ"
+      significance: "時間の共有・心の交流"
+      brief_description: "常連客それぞれお気に入りのカップがある"
+  
+  defining_scenes:
+    - scene: "カフェでの初遭遇"
+      description: "美咲と田中さんの最初の出会い、誤解から始まる関係"
+    
+    - scene: "雨の日の心境の変化"
+      description: "お互いの本音が見え始める転換点"
+    
+    - scene: "桜の下での和解"
+      description: "世代を超えた理解と新しい友情の始まり"
+
+# オプションフィールド定義（発想・参考情報）
+inspiration:
+  symbolic_phrases:
+    - "「コーヒーが冷めないうちに話そう」"
+    - "「年を重ねても、心は変わらないものですね」"
+    - "「忙しさの中で失くしたもの、見つけられるかな」"
+  
+  visual_motifs:
+    - "湯気の立つコーヒーカップ"
+    - "窓越しの街の風景"
+    - "季節の変化（桜、雨、陽光）"
+  
+  thematic_references:
+    - "現代社会の孤独感とSNS疲れ"
+    - "世代間のコミュニケーションギャップ"
+    - "サードプレイスとしてのカフェ文化"

@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Existential"
+  pattern_id: "overcoming_monster_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "存在論的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "existential"
+    - "absurd"
+    - "choice"
+    - "freedom"
+    - "meaning_making"
+
+# パターン概要
+concept: "不条理な世界で、自らの選択によって存在を証明する実存主義的な物語。怪物との戦いに明確な意味はないが、戦う選択そのものに存在の意味がある"
+
+central_theme: "存在の証明、自由意志、不条理との対峙、選択の責任"
+
+target_message: "世界は不条理で戦いに勝利の保証はない。しかし戦うことを選択する自由意志こそが人間存在の証明となる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "個人の自由意志 vs 世界の不条理（怪物）（勝利が不確定）"
+    secondary: "主人公 vs 戦いの意味を疑う周囲の声"
+  
+  internal_conflict:
+    primary: "無意味さへの絶望 vs それでも選択する意志"
+    secondary: "逃避への誘惑 vs 責任を引き受ける勇気"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "不条理な脅威の出現と意味の不在"
+    pattern_role: ["【Overcoming Monster】理不尽な脅威", "【Existential】不条理との遭遇"]
+    key_events:
+      - "理由も目的も不明な怪物が世界を侵食"
+      - "既存の価値観や意味体系の無力化"
+      - "「なぜ戦うのか」という根本的疑問"
+    character_dynamics: "怪物 ⚔️ 世界（不条理な対立）、無意味 → 人々（絶望の蔓延）"
+    conflict_state: "不条理 ⚔️ 理性、無意味感 ⚔️ 行動への意志"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "理由のない行動と偶然の成功"
+    pattern_role: ["【Overcoming Monster】理由なき選択", "【Existential】意志の発露"]
+    key_events:
+      - "明確な理由はないが「何かをしなければ」という衝動で行動"
+      - "偶然の勝利を得るが、その意味は不明"
+      - "行動することで一時的な充実感を得る"
+    character_dynamics: "主人公 → 選択（意志の発露）、成功 ⚔️ 意味（勝利に意味は見出せない）"
+    conflict_state: "行動 🤝 存在感、意味の欠如 ⚔️ 行動への衝動"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "戦いの無意味さの痛感と孤立"
+    pattern_role: ["【Overcoming Monster】無限性の認識", "【Existential】不条理の深刻化"]
+    key_events:
+      - "怪物を倒してもまた現れる無限性の認識"
+      - "戦いが無意味であることの痛感"
+      - "意味を求める仲間や社会からの離脱"
+    character_dynamics: "怪物の無限性 ⚔️ 主人公の有限性、孤独 🤝 主人公（孤独の受容）"
+    conflict_state: "無限 ⚔️ 有限、意味の追求 ⚔️ 無意味の受容"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "自由の重圧と選択の責任"
+    pattern_role: ["【Overcoming Monster】選択の自由", "【Existential】自由の不安"]
+    key_events:
+      - "戦いをやめる自由もあることの認識"
+      - "何を選んでも結果は不確定という不安"
+      - "自由であることの重圧と責任の実感"
+    character_dynamics: "自由 ⚔️ 不安（自由の両義性）、選択の責任 → 主人公（重圧）"
+    conflict_state: "自由 ⚔️ 安定、選択の恐怖 ⚔️ 決断への意志"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "選択行為そのものに存在意義を見出す"
+    pattern_role: ["【Overcoming Monster】存在の選択", "【Existential】自由の行使"]
+    key_events:
+      - "勝利や意味のためでなく、選択すること自体に価値を発見"
+      - "不条理を受け入れつつ、自らの意志で戦い続ける決意"
+      - "選択する自由の行使による存在の確立"
+    character_dynamics: "主人公 🤝 選択（選択との調和）、存在 → 自由意志（存在証明）"
+    conflict_state: "自由意志 🤝 存在の意味、不条理 ⚔️ 人間の尊厳（人間の勝利）"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "自由だが孤独で不安な現代的個人"
+  absurd_monster: "不条理、無意味、世界の非情さの象徴"
+  meaning_seekers: "戦いの意味や勝利を求める人々"
+  freedom_guide: "自由の重さを教える存在"
+  choice_witness: "主人公の選択を見守る者"
+
+object_types:
+  meaningless_weapon: "効果は不確定だが選択の象徴となる武器"
+  freedom_marker: "自由意志を象徴するアイテム"
+  choice_record: "選択の履歴を刻むもの"
+
+location_functions:
+  absurd_battlefield: "不条理な戦いが繰り返される場所"
+  freedom_crossroads: "重要な選択を迫られる分岐点"
+  solitude_space: "孤独と向き合う場所"
+  existence_ground: "存在を証明する最終的な場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "不条理さを具体的で説得力のある形で表現"
+    - "選択の重要性を行動を通じて示す"
+    - "自由の不安と喜びの両面を描く"
+    - "存在の証明を感動的に描写する"
+  
+  common_pitfalls:
+    - "不条理が単なる混乱になる"
+    - "哲学的テーマが説教的"
+    - "主人公が受け身すぎる"
+    - "結末が曖昧すぎる"
+  
+  success_keys:
+    - "読者も感じる不条理感の創出"
+    - "選択することの重要性の自然な表現"
+    - "現代人に響く実存的テーマ"
+    - "希望を感じられる力強い結末"
+
+# 参考事例
+reference_examples:
+  literary: "シーシュポスの神話（不条理への反抗）"
+  modern: "進撃の巨人（理由なき戦いと選択）"
+  case_study: "不条理な世界で自由意志を行使する実存的物語パターン"

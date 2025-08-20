@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rebirth × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rebirth × Emotional"
+  pattern_id: "rebirth_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Rebirth"  # 再生
+    message_type: "感情的"  # Emotional
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rebirth"
+    - "emotional"
+    - "emotional_healing"
+    - "heart_renewal"
+    - "emotional_maturation"
+    - "love_restoration"
+
+# パターン概要
+concept: "感情的な創傷や心の閉鎖により愛情や感情を表現できなくなった主人公が、深い癒しの過程を通じて感情的な豊かさを回復し、愛する能力と感情的なつながりを再び発見して新しい人生を始める心の再生物語"
+
+central_theme: "感情的癒し、愛の回復、心の開放、感情的成熟"
+
+target_message: "どんなに深い感情的な傷も、愛情と理解によって癒すことができる。真の再生は心を開き、愛する勇気を取り戻すことから始まる。感情的な豊かさと愛情深いつながりこそが、人生を最も意味あるものにする"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "感情的な閉鎖や防御 vs 愛情と理解をもたらす人々"
+    secondary: "過去の創傷による恐怖 vs 新しい愛情への希望"
+  
+  internal_conflict:
+    primary: "心を守る防御 vs 愛情への開放（物語の核）"
+    secondary: "感情的な安全 vs 愛することのリスク"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "初期状態"
+    purpose: "感情的創傷による心の閉鎖と愛情の拒絶"
+    pattern_role: ["【Rebirth】感情的停滞状態", "【Emotional】心の防御と閉鎖"]
+    key_events:
+      - "過去の裏切り、喪失、虐待などで深く傷つき、感情を閉ざした状態"
+      - "愛情や親密さを恐れ、他者との感情的なつながりを拒絶"
+      - "感情を表現することができず、冷たく距離を置いた生活"
+    character_dynamics: "主人公 ⚔️ 感情的開放（心の防御）、過去の創傷 → 現在の閉鎖（感情的麻痺）"
+    conflict_state: "感情的防御 ⚔️ 愛情への渇望、閉鎖 ⚔️ つながりへの恐怖"
+
+  - phase_number: 2
+    phase_name: "誘惑"
+    purpose: "愛情や理解との最初の接触"
+    pattern_role: ["【Rebirth】変化への小さな兆し", "【Emotional】感情的解氷の始まり"]
+    key_events:
+      - "無条件の愛情や理解を示す人との出会い"
+      - "小さな親切や温かさに触れ、心が微かに動く体験"
+      - "感情的なつながりの可能性を感じるが、まだ強い抵抗がある"
+    character_dynamics: "主人公 🤝 温かい愛情（小さな開放）、抵抗 ⚔️ 感情的信頼（変化への躊躇）"
+    conflict_state: "小さな温かさ 🤝 心の反応、恐怖 ⚔️ 愛情への開放"
+
+  - phase_number: 3
+    phase_name: "危機"
+    purpose: "感情的脆弱性への恐怖と再び閉ざそうとする衝動"
+    pattern_role: ["【Rebirth】変化への抵抗", "【Emotional】感情的恐怖の増大"]
+    key_events:
+      - "心を開くことで感じる脆弱性や再び傷つく可能性への恐怖"
+      - "過去の創傷が蘇り、愛情を受け入れることへの激しい抵抗"
+      - "感情的なつながりから逃げ、再び心を閉ざそうとする"
+    character_dynamics: "感情的恐怖 ⚔️ 主人公（愛情への抵抗）、脆弱性 ⚔️ 安全への逃避（心の後退）"
+    conflict_state: "愛情 ⚔️ 創傷の恐怖、開放性 ⚔️ 防御的閉鎖"
+
+  - phase_number: 4
+    phase_name: "最終的危機"
+    purpose: "完全な感情的孤立と愛情の完全な拒絶"
+    pattern_role: ["【Rebirth】最深の感情的危機", "【Emotional】愛情の完全拒絶"]
+    key_events:
+      - "恐怖に支配され、愛情や理解を完全に拒絶し、完全な孤立状態"
+      - "自分を愛してくれる人々を傷つけ、すべての関係を破綻させる"
+      - "感情的な砂漠で、愛することも愛されることもない絶望的状況"
+    character_dynamics: "完全な孤立 ⚔️ 愛情への渇望（最深の矛盾）、主人公 ⚔️ 自己破壊（感情的絶望）"
+    conflict_state: "孤立 ⚔️ 愛への根深い渇望、恐怖 ⚔️ 愛情の必要性"
+
+  - phase_number: 5
+    phase_name: "再生"
+    purpose: "愛情の受容と感情的な豊かさの回復"
+    pattern_role: ["【Rebirth】新しい感情的人生", "【Emotional】愛の回復と感情的成熟"]
+    key_events:
+      - "無条件の愛情と忍耐強い理解によって心の傷が癒される"
+      - "愛する勇気と愛される価値を受け入れ、感情的豊かさを回復"
+      - "新しい愛情深い関係を築き、感情的に充実した新しい人生を開始"
+    character_dynamics: "主人公 🤝 愛情の受容（感情的調和）、癒された心 → 他者への愛情（愛の循環）"
+    conflict_state: "愛情 🤝 感情的豊かさ（心の統合）、開放性 → 深いつながり"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "深い感情的創傷を抱え、愛情を恐れるが本来は愛情深い人物"
+  unconditional_lover: "無条件の愛情と忍耐で主人公を支える人物"
+  healing_community: "温かい理解と愛情で主人公を包む共同体"
+  fellow_wounded: "同じく感情的創傷を持ち、共に癒しを求める仲間"
+  wise_healer: "感情的癒しの過程を理解し、導く知恵ある人物"
+
+object_types:
+  emotional_barriers: "心を閉ざすために築いた感情的な壁"
+  healing_tokens: "愛情や理解を表す癒しのシンボル"
+  love_bridges: "感情的なつながりを築く愛情の架け橋"
+
+location_functions:
+  emotional_fortress: "感情的に閉ざされた孤立の要塞"
+  healing_sanctuary: "愛情と理解に満ちた癒しの聖域"
+  vulnerability_crossroads: "感情的脆弱性と向き合う勇気の分岐点"
+  love_garden: "愛情と感情的豊かさに満ちた新しい人生の楽園"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "感情的創傷を深く共感できる形で描く"
+    - "癒しの過程を段階的かつ自然に表現"
+    - "無条件の愛情の力を感動的に描写"
+    - "感情的な豊かさの回復を心温まる形で示す"
+  
+  common_pitfalls:
+    - "創傷が極端すぎて非現実的"
+    - "癒しのプロセスが急激で説得力がない"
+    - "愛情の表現がクリーシェで陳腐"
+    - "感情的場面が過度でメロドラマ的"
+  
+  success_keys:
+    - "読者が共感できるリアルな感情的痛み"
+    - "段階的で自然な心の開放過程"
+    - "真実で深い愛情の力の表現"
+    - "希望と愛に満ちた心温まる結末"
+
+# 参考事例
+reference_examples:
+  literary: "『ジェーン・エア』（シャーロット・ブロンテ）- 愛情への恐怖の克服"
+  modern: "『グッド・ウィル・ハンティング』（愛情と理解による心の癒し）"
+  case_study: "感情的創傷から回復して愛情の豊かさを取り戻す心の再生物語パターン"

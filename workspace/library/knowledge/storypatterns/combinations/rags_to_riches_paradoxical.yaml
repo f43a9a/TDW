@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Paradoxical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Paradoxical"
+  pattern_id: "rags_to_riches_paradoxical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 成り上がり
+    message_type: "逆説的"  # Paradoxical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "paradoxical"
+    - "hollow_victory"
+    - "loss_of_humanity"
+    - "corruption"
+    - "empty_success"
+
+# パターン概要
+concept: "成功の果てに人間性や愛といった本当に大切なものを失う、栄光と転落の皮肉な物語"
+
+central_theme: "成功の代償、真の価値の喪失、空虚な勝利"
+
+target_message: "望んだものを手に入れても、その過程で失ったものの方が重要だった。真の豊かさとは何かを問いかける"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "富と名声を求める主人公 vs 社交界のライバルや時代の波"
+    secondary: "成功した主人公 vs 取り残された過去の人々"
+  
+  internal_conflict:
+    primary: "過去の純粋な自分 vs 成功のために汚れていく現在の自分（物語の核）"
+    secondary: "野心 vs 人間関係への愛情"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "失ったものを取り戻すための野心の芽生え"
+    pattern_role: ["【Rags to Riches】成功への動機", "【Paradoxical】復讐心の始まり"]
+    key_events:
+      - "過去の屈辱や喪失による深い傷"
+      - "富と名声への強い渇望の形成"
+      - "『見返してやる』という復讐的動機"
+    character_dynamics: "主人公 ⚔️ 屈辱的過去（復讐の動機）、失われたもの → 野心（行動原理）"
+    conflict_state: "屈辱 ⚔️ 尊厳、復讐心 🤝 成功への渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "手段を選ばない成功と人間性の最初の犠牲"
+    pattern_role: ["【Rags to Riches】成功の獲得", "【Paradoxical】道徳的妥協の始まり"]
+    key_events:
+      - "社交界での巧妙な立ち回りと成功"
+      - "富と名声を手に入れる過程での人間関係の軽視"
+      - "目的のためなら手段を選ばない姿勢の定着"
+    character_dynamics: "主人公 🤝 富と名声（一時的調和）、主人公 ⚔️ 失われたもの（人間性との乖離開始）"
+    conflict_state: "成功 🤝 満足感、人間性 ⚔️ 野心"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "成功の虚しさと真の価値の認識"
+    pattern_role: ["【Rags to Riches】成功の頂点", "【Paradoxical】空虚さの発見"]
+    key_events:
+      - "望んでいた全てを手に入れたはずの状況"
+      - "しかし心の空虚さと孤独感の深刻化"
+      - "本当に欲しかったものは手に入らない現実"
+    character_dynamics: "富と名声 ⚔️ 失われたもの（対立の明確化）、成功 ⚔️ 心の充足"
+    conflict_state: "達成感 ⚔️ 空虚感、孤立 ⚔️ 人間的つながり"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "成功の砂上の楼閣性と人々の離反"
+    pattern_role: ["【Rags to Riches】成功の崩壊", "【Paradoxical】因果応報の開始"]
+    key_events:
+      - "築き上げた成功が虚構であることの露呈"
+      - "利用し踏み台にした人々からの報復や離反"
+      - "真の友情や愛情を失っていた現実との対峙"
+    character_dynamics: "主人公 ⚔️ 社交界（信頼の失墜）、過去の行い → 現在の孤立（因果応報）"
+    conflict_state: "成功の虚構 ⚔️ 現実、孤立 ⚔️ 人間的つながりへの渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "全てを失った主人公の空虚な勝利"
+    pattern_role: ["【Rags to Riches】皮肉な結末", "【Paradoxical】逆説的教訓"]
+    key_events:
+      - "物質的成功を維持するが精神的に完全に空虚"
+      - "失われたものの価値への遅すぎる気づき"
+      - "成功の無意味さを悟った孤独な結末"
+    character_dynamics: "主人公 ⚔️ 富と名声（精神的決別）、空虚さ 🤝 孤独（皮肉な調和）"
+    conflict_state: "成功 ⚔️ 幸福（成功の無意味性）、教訓 → 読者（警告的メッセージ）"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "野心家、過去にコンプレックスを持つ人物"
+  lost_love: "成功の過程で失われる真の愛や友情"
+  social_climber: "同じく成功を目指すライバルたち"
+  authentic_person: "主人公の変化を嘆く昔からの知人"
+  empty_crowd: "主人公を取り囲む表面的な人々"
+
+object_types:
+  success_symbols: "富や地位を示すが空虚なアイテム"
+  lost_treasures: "かつて持っていた真の価値あるもの"
+  hollow_crown: "手に入れたが意味のない成功の象徴"
+
+location_functions:
+  humble_beginning: "純粋だった過去の場所"
+  climbing_stages: "成功への階段を登る様々な場所"
+  empty_palace: "成功の頂点だが孤独な場所"
+  isolation_tower: "精神的孤立の象徴的空間"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "成功と引き換えに失われるものを具体的に描く"
+    - "主人公の変化を段階的かつ説得力を持って表現"
+    - "空虚さと孤独感を読者が実感できるように"
+    - "皮肉な結末に深い教訓を込める"
+  
+  common_pitfalls:
+    - "主人公が最初から悪人すぎる"
+    - "成功の過程が非現実的"
+    - "失われるものの価値が曖昧"
+    - "皮肉が浅く表面的"
+  
+  success_keys:
+    - "読者が同情できる主人公の動機"
+    - "成功と代償のリアルなバランス"
+    - "心に残る空虚さの描写"
+    - "深い人生への洞察"
+
+# 参考事例
+reference_examples:
+  literary: "華麗なるギャツビー（空虚な成功の象徴）"
+  modern: "ソーシャル・ネットワーク（成功と孤独）"
+  case_study: "成功の代償としての人間性喪失パターン"

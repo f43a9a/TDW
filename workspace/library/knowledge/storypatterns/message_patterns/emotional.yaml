@@ -1,0 +1,209 @@
+# 基本メッセージパターン: Emotional (感情的)
+# TDWストーリーパターン体系
+
+# メタデータ
+metadata:
+  pattern_name: "Emotional"
+  pattern_id: "emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "message_pattern"
+  category: "basic_message"
+  
+  # 分類情報
+  classification:
+    message_family: "Heart-centered"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "emotional"
+    - "feelings"
+    - "heart"
+    - "empathy"
+    - "love"
+    - "healing"
+
+# メッセージ概要
+concept: "人間の感情の豊かさ、愛情の力、心の癒し、感情的成長を伝える物語メッセージ。登場人物の感情的な旅路を通じて、読者に感情の価値や人とのつながりの大切さを実感させ、心の成長を促す"
+
+central_theme: "愛情の力、感情の価値、心の癒し、共感の重要性、感情的成熟"
+
+# 基本要素
+core_elements:
+  emotional_journey:
+    description: "感情的な成長や変化の過程"
+    purpose: "感情の自然な流れと発展を示す"
+    examples:
+      - "悲しみから立ち直る過程"
+      - "愛情の芽生えと深化"
+      - "怒りから理解への変化"
+  
+  emotional_connection:
+    description: "人と人との深い感情的絆"
+    purpose: "つながりの美しさと力を表現"
+    examples:
+      - "家族の絆"
+      - "友情の深まり"
+      - "恋愛関係の発展"
+  
+  emotional_healing:
+    description: "傷ついた心の回復と癒し"
+    purpose: "感情的困難の克服可能性を示す"
+    examples:
+      - "失恋からの立ち直り"
+      - "トラウマの克服"
+      - "孤独感からの解放"
+
+# メッセージ伝達の仕組み
+delivery_mechanisms:
+  empathy_building:
+    description: "登場人物への感情移入の促進"
+    function: "読者の共感能力を育成"
+    
+  emotional_catharsis:
+    description: "感情的浄化と解放の体験"
+    function: "感情の健全な処理と表現を促す"
+    
+  heart_opening:
+    description: "心を開く体験と勇気の提供"
+    function: "感情的な脆弱性の受容を促進"
+    
+  love_demonstration:
+    description: "様々な形の愛情の具体的表現"
+    function: "愛の多様性と普遍性を示す"
+
+# 感情的テーマの領域
+emotional_themes:
+  love_relationships:
+    - "ロマンチックな愛情"
+    - "家族愛の深さ"
+    - "友情の価値"
+    - "自己愛と自己受容"
+  
+  loss_and_grief:
+    - "大切な人との別れ"
+    - "失われたものへの悲しみ"
+    - "変化への適応"
+    - "記憶の中の愛"
+  
+  emotional_growth:
+    - "感情的成熟への道"
+    - "自分の感情の理解"
+    - "他者への共感の発達"
+    - "感情表現の学習"
+  
+  healing_and_recovery:
+    - "心の傷の癒し"
+    - "トラウマからの回復"
+    - "希望の回復"
+    - "新しい始まりへの勇気"
+
+# プロットパターンとの相性
+plot_compatibility:
+  high_compatibility:
+    - "rebirth": "感情的な再生と変革"
+    - "comedy": "愛による調和の実現"
+    - "rags_to_riches": "愛情豊かな成功"
+  
+  medium_compatibility:
+    - "tragedy": "愛の喪失と悲しみ"
+    - "voyage_and_return": "感情的発見の旅"
+  
+  creative_challenge:
+    - "quest": "愛を求める探求"
+    - "overcoming_the_monster": "恐怖や憎しみとの戦い"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "読者の心に直接訴える力"
+    - "普遍的な人間体験の描写"
+    - "感情的カタルシスの提供"
+    - "共感と理解の促進"
+  
+  challenges:
+    - "感傷的になりすぎる危険"
+    - "ステレオタイプの回避"
+    - "感情の真実性の確保"
+    - "多様な感情表現への配慮"
+  
+  effective_techniques:
+    - "具体的な感情の瞬間の描写"
+    - "非言語的表現の活用"
+    - "感情の変化の段階的描写"
+    - "読者の体験との関連づけ"
+
+# 避けるべき落とし穴
+common_pitfalls:
+  melodrama: "過度な感情表現による非現実感"
+  emotional_manipulation: "読者の感情を不当に操作"
+  stereotype_emotions: "性別や文化的ステレオタイプ"
+  shallow_sentiment: "表面的な感情描写"
+  emotional_avoidance: "困難な感情からの逃避"
+
+# 成功要因
+success_factors:
+  authentic_emotions: "リアルで共感できる感情表現"
+  emotional_complexity: "単純ではない複雑な感情の描写"
+  gradual_development: "段階的で自然な感情の発展"
+  universal_themes: "文化を超えた普遍的感情体験"
+  hopeful_resolution: "希望と癒しへの道筋"
+
+# 感情表現の技法
+emotional_techniques:
+  show_dont_tell:
+    description: "行動や状況を通じた感情の表現"
+    effect: "より深く真実な感情体験を提供"
+    
+  emotional_subtext:
+    description: "言葉の下に隠された真の感情"
+    effect: "より豊かで複雑な感情の表現"
+    
+  sensory_emotion:
+    description: "五感を通じた感情の表現"
+    effect: "より身体的で実感的な感情体験"
+    
+  emotional_metaphor:
+    description: "比喩や象徴による感情の表現"
+    effect: "言葉では表現困難な感情の伝達"
+
+# 感情的成長の段階
+emotional_stages:
+  emotional_awareness: "自分の感情への気づき"
+  emotional_acceptance: "感情の存在の受容"
+  emotional_expression: "適切な感情表現の学習"
+  emotional_regulation: "感情の健全な管理"
+  emotional_empathy: "他者の感情への共感"
+
+# 応用例と参考事例
+example_applications:
+  romance_stories: "『プライドと偏見』『君の名は。』"
+  family_dramas: "『となりのトトロ』『リメンバー・ミー』"
+  friendship_tales: "『スタンド・バイ・ミー』『アナと雪の女王』"
+  healing_narratives: "『秘密の花園』『心の旅路』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "どんな感情的体験を描きたいか？"
+    - "登場人物の感情的成長をどう表現するか？"
+    - "読者にどんな感情的気づきを与えたいか？"
+    - "愛や癒しをどう具体的に示すか？"
+  
+  development_process:
+    1. "核となる感情的テーマの選定"
+    2. "登場人物の感情的背景と動機の設定"
+    3. "感情的変化の段階的計画"
+    4. "感情表現の具体的場面の設計"
+    5. "読者の感情的体験の考慮"
+  
+  evaluation_criteria:
+    - "感情の真実性と深さ"
+    - "読者の共感度"
+    - "感情的成長の説得力"
+    - "ステレオタイプの回避"
+    - "希望と癒しのメッセージ"

@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Existential"
+  pattern_id: "rags_to_riches_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 立身出世
+    message_type: "存在的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "existential"
+    - "self_creation"
+    - "authentic_existence"
+    - "meaning_making"
+    - "existential_wealth"
+
+# パターン概要
+concept: "物質的貧困から始まり、自己の存在意義を見つけ、自分らしい生き方を構築する存在的成長物語。真の成功は外的成果ではなく、自分らしく存在すること"
+
+central_theme: "存在的自由、自己定義、本来性の追求、存在的充実"
+
+target_message: "真の豊かさは社会が定義する成功ではなく、自分自身が選び取った意味ある生き方にある。自分らしく存在し、自分の価値を創造することが最も豊かな人生"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "存在的自由への渇望 vs 社会が強制する成功モデル"
+    secondary: "自己定義への追求 vs 社会的期待や規範"
+  
+  internal_conflict:
+    primary: "安全な社会的成功 vs 不安だが本来的な自己実現（物語の核）"
+    secondary: "所属への渇望 vs 独立した個人としての道"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "物質的貧困と存在的疑問の芽生え"
+    pattern_role: ["【Rags to Riches】初期の不遇状態", "【Existential】存在的覚醒"]
+    key_events:
+      - "物質的に恵まれない環境での不安定な生活"
+      - "「自分は何者で、何のために生きているのか」という根本的疑問"
+      - "社会が用意したレールや役割への違和感"
+    character_dynamics: "主人公 ⚔️ 社会的レール（存在的違和）、存在的疑問 → 主人公（内的覚醒）"
+    conflict_state: "社会的安定 ⚔️ 存在的不安、既存の道 ⚔️ 自己探求"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "自己探求と本来性の片鱗"
+    pattern_role: ["【Rags to Riches】自己発見の始まり", "【Existential】本来性の体験"]
+    key_events:
+      - "小さな選択やチャレンジを通じた自己発見"
+      - "自分らしさを表現したときの充実感と解放感"
+      - "本来の自己でいることの美しさと意味を体験"
+    character_dynamics: "主人公 🤝 本来の自己（存在的調和）、自分らしさ → 内的平和（存在的充実）"
+    conflict_state: "本来性 🤝 存在的充実、自己表現 → 意味の発見"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "存在的選択の代償と社会的圧力"
+    pattern_role: ["【Rags to Riches】自由の代償", "【Existential】存在的孤立"]
+    key_events:
+      - "自分らしく生きることで失う社会的地位や安定"
+      - "周囲からの理解の得られない選択への批判や孤立"
+      - "自由に生きることの不安や責任の重さを実感"
+    character_dynamics: "社会的圧力 ⚔️ 主人公の選択（存在的孤立）、本来性 ⚔️ 安定への渇望（存在的不安）"
+    conflict_state: "自由 ⚔️ 安定の喪失、本来性 ⚔️ 社会的所属"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "存在的危機と自己の選択への最大の疑問"
+    pattern_role: ["【Rags to Riches】存在的絶望", "【Existential】意味の危機"]
+    key_events:
+      - "完全な孤立と自己の選択に対する最大の疑問"
+      - "自分の存在意義や価値そのものへの深い懐疑"
+      - "社会の一員としての安全と個人としての自由の最終選択"
+    character_dynamics: "存在的不安 ⚔️ 主人公（最深の精神的危機）、主人公 ⚔️ 意味の存在（根本的疑問）"
+    conflict_state: "自由 ⚔️ 存在的恐怖、意味 ⚔️ 虚無の誘惑"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "存在的コミットメントと自己創造の完成"
+    pattern_role: ["【Rags to Riches】存在的成功", "【Existential】自己定義の完成"]
+    key_events:
+      - "自分自身で選び取った意味ある生き方へのコミットメント"
+      - "社会的成功を超えた存在的充実と平和の達成"
+      - "自分らしい生き方を通じた他者へのインスピレーション"
+    character_dynamics: "主人公 🤝 自己定義的な生（存在的調和）、本来性 → 他者への影響（自由の伝播）"
+    conflict_state: "自己定義 🤝 存在的平和（最終的調和）、自由 → 存在的豊かさ"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "自己の存在意義を求める存在的探求者"
+  existential_mentor: "存在的自由を生きる手本となる先達"
+  conformist_society: "社会的成功モデルを強制する社会的圧力"
+  fellow_seekers: "同じく自己の道を歩む存在的仲間"
+  liberated_community: "本来性を認め合う新しい共同体"
+
+object_types:
+  social_masks: "社会的役割を象徴する仮面や制服"
+  authentic_tools: "本来の自己を表現する道具や手段"
+  meaning_artifacts: "自分が創造した意味や価値の物質化"
+
+location_functions:
+  conventional_world: "既存の社会的ルールが支配する世界"
+  crossroads_of_choice: "存在的選択を迫られる分岐点"
+  wilderness_of_freedom: "自由だが不安定な自己探求の場"
+  authentic_sanctuary: "本来の自己でいられる空間"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "存在的ジレンマを現代的でリアルに描く"
+    - "自己探求の過程を段階的かつ細かく表現"
+    - "社会と個人のバランスを絶妙に描く"
+    - "存在的自由の美しさと不安を両立させる"
+  
+  common_pitfalls:
+    - "存在主義が抽象的で理解しづらい"
+    - "社会を一面的に悪者扱いしすぎる"
+    - "主人公が独善的で高潔に見える"
+    - "結末が孤立的で希望がない"
+  
+  success_keys:
+    - "読者が共感できるアイデンティティの問題"
+    - "リアルで立体的な人物描写"
+    - "段階的で納得できる存在的成長"
+    - "希望と自由に満ちた結末"
+
+# 参考事例
+reference_examples:
+  literary: "異郷人（カミュ）"
+  modern: "グッド・ウィル・ハンティング（自己探求と存在的成長）"
+  case_study: "存在的探求を通じた真の自己実現と存在的成功の物語パターン"

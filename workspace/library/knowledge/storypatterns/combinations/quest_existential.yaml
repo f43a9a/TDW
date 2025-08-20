@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Quest × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Existential"
+  pattern_id: "quest_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "存在的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "quest"
+    - "existential"
+    - "self_discovery"
+    - "authenticity"
+    - "existential_choice"
+    - "being_and_becoming"
+
+# パターン概要
+concept: "自己の真のアイデンティティを探求し、本当の自分として生きる方法を見つける存在的な旅。他者の期待や社会の角割ではなく、自分らしさを求める"
+
+central_theme: "本来性の探求、自己定義、存在の意味、自分らしさの発見"
+
+target_message: "真の幸福は他者のモノサシや社会の角割ではなく、自分の心に正直に生きることから生まれる。自分らしさを見つけ、それを勇気を持って生きること"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "自分らしさへの渇望 vs 社会の角割や他者の期待"
+    secondary: "本当の自分 vs 他者が定義するアイデンティティ"
+  
+  internal_conflict:
+    primary: "安全な虚偽の自己 vs 不安だが本当の自己（物語の核）"
+    secondary: "所属への渇望 vs 独立した個人としての歩み"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "押し付けられたアイデンティティへの違和感"
+    pattern_role: ["【Quest】存在的ジレンマの発生", "【Existential】本来性への渇望"]
+    key_events:
+      - "他者の期待や社会の役割に合わせた生き方への違和感"
+      - "「本当の自分はこんなではない」という漠然とした感覚"
+      - "自分らしさを求める内的な衝動の芽生え"
+    character_dynamics: "主人公 ⚔️ 社会の役割（アイデンティティのミスマッチ）、内なる声 → 主人公（本来性への呼びかけ）"
+    conflict_state: "社会的適合 ⚔️ 本来性、安全 ⚔️ 自己探求の衝動"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "小さな勇気と本来性の片鱗"
+    pattern_role: ["【Quest】自由への最初の一歩", "【Existential】本来性の体験"]
+    key_events:
+      - "小さな範囲で自分らしさを表現してみる"
+      - "同じように本当の自分を求める人たちとの出会い"
+      - "自分らしく生きることの喜びと解放感"
+    character_dynamics: "主人公 🤝 本当の自分（初めての實現）、同じ路を歩む人々 → 鼓舞と支援"
+    conflict_state: "本来性 🤝 自由の喜び、共鳴 🤝 理解者の存在"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "独立の代償と孤立の現実"
+    pattern_role: ["【Quest】本来性の代償", "【Existential】存在的不安"]
+    key_events:
+      - "自分らしく生きることで失うものたち（関係、地位等）"
+      - "家族や友人からの理解の得られない選択への批判"
+      - "本当の自分でいることの孤独さと不安"
+    character_dynamics: "主人公 ⚔️ 周囲の無理解（存在的孤立）、本来性 ⚔️ 社会的安定（選択の代償）"
+    conflict_state: "本来性 ⚔️ 所属感、自由 ⚔️ 安定の喪失"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "最大の存在的危機と最後の選択"
+    pattern_role: ["【Quest】存在的極限状態", "【Existential】最終的選択"]
+    key_events:
+      - "完全な孤立と社会からの選別に面面"
+      - "偽りの自分に戻るか、本当の自分を貫くかの最終選択"
+      - "自分の存在意義への最大の疑問と不安"
+    character_dynamics: "主人公 ⚔️ 存在的不安（最終的な内的戦い）、本来性 ⚔️ 安全への誘惑（逆行の選択肢）"
+    conflict_state: "本来性 ⚔️ 存在的恐怖、自由 ⚔️ 存在の孤独"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "本来性への最終コミットメントと自己受容"
+    pattern_role: ["【Quest】存在的解放", "【Existential】本来的生き方の選択"]
+    key_events:
+      - "独立した個人として自分らしく生きることを選択"
+      - "孤独さを受け入れつつ、自己の理想を追求"
+      - "本当の自分でいることの深い平和と充実感"
+    character_dynamics: "主人公 🤝 本来の自己（存在的調和）、個人的幸福 → 他者へのインスピレーション"
+    conflict_state: "本来性 🤝 存在的充実（絶対的調和）、自己受容 → 平安"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "自己の本来性を求める存在的探求者"
+  authentic_guides: "自分らしく生きる人たちの手本"
+  conformity_voices: "社会的角割や期待を体現する人々"
+  existential_mirror: "主人公の存在的ジレンマを映す存在"
+  liberated_community: "本来性を生きる人たちの新しい共同体"
+
+object_types:
+  mask_of_conformity: "社会的角割を表す仮面"
+  mirror_of_truth: "本当の自己を映す鏡"
+  key_to_authenticity: "本来性への鍵（勇気、自己受容等）"
+
+location_functions:
+  conformist_world: "社会的角割が支配する日常世界"
+  identity_crossroads: "アイデンティティの選択を迫られる分かれ道"
+  wilderness_of_self: "存在的不安と孤独の荒野"
+  sanctuary_of_being: "本来の自己でいられる聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "読者が共感できるアイデンティティのジレンマ"
+    - "本来性と適合の間の絶妙なバランス"
+    - "存在的不安を美しくかつ深く描写"
+    - "自己発見の喜びと解放感を表現"
+  
+  common_pitfalls:
+    - "存在主義が抽象的すぎる"
+    - "社会を一面的に悪者扱いする"
+    - "主人公が独善的すぎる"
+    - "結末が孤立的すぎる"
+  
+  success_keys:
+    - "現代人が直面するリアルなジレンマ"
+    - "魅力的で立体的な人物描写"
+    - "段階的で納得できる成長過程"
+    - "希望と充実感に満ちた結末"
+
+# 参考事例
+reference_examples:
+  literary: "ライ麦界でつかまえて（サリンジャー）"
+  modern: "ファイトクラブ（存在的危機と自己解放）"
+  case_study: "本来性を求める存在的探求の物語パターン"

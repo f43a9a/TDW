@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Quest × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Quest × Social"
+  pattern_id: "quest_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Quest"  # 探求
+    message_type: "社会的"  # Social
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "quest"
+    - "social"
+    - "social_justice"
+    - "community_healing"
+    - "equality_struggle"
+    - "collective_mission"
+
+# パターン概要
+concept: "社会の不平等や不正を正すために、共同体全体のために戦う探求の物語。個人の栄光ではなく、皆の幸福を目指す社会変革の冒険"
+
+central_theme: "社会正義、集団の利益、平等への闘争、共同体の癒し"
+
+target_message: "個人の力では限界があっても、正義を信じる人々が団結すれば、社会の不平等や偏見を変えることができる。真の英雄は社会全体を救う"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "正義を求める集団 vs 既得権益を守ろうとする支配層"
+    secondary: "社会変革の理想 vs 現実の制度的障壁"
+  
+  internal_conflict:
+    primary: "個人的な安全 vs 社会のための犠牲精神（軽微）"
+    secondary: "理想への信念 vs 挫折による疑念"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "社会的不正の発見と集団的使命の確立"
+    pattern_role: ["【Quest】社会問題への目覚め", "【Social】集団的正義感の芽生え"]
+    key_events:
+      - "社会の片隅で苦しむ人々の存在に気づく"
+      - "構造的な不平等や差別の実態の発見"
+      - "社会全体を救うという集団的使命の誕生"
+    character_dynamics: "主人公 ⚔️ 社会不正（問題への直面）、苦しむ人々 → 主人公（使命感の喚起）"
+    conflict_state: "現状維持 ⚔️ 変革への意志、無関心 ⚔️ 社会的責任感"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "同志との結束と最初の社会的成果"
+    pattern_role: ["【Quest】仲間との連帯", "【Social】集団的力の実感"]
+    key_events:
+      - "同じ理想を持つ多様な仲間たちとの出会い"
+      - "小規模な社会改善プロジェクトの成功"
+      - "変革への確信と集団としての団結力の高まり"
+    character_dynamics: "主人公 🤝 同志（強固な連帯）、集団 ⚔️ 小さな不正（協力による改善）"
+    conflict_state: "連帯 🤝 正義、集団の力 ⚔️ 個別の問題"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "既得権益の組織的反撃と分裂の危機"
+    pattern_role: ["【Quest】権力との対立", "【Social】集団の試練"]
+    key_events:
+      - "支配層による組織的な妨害や弾圧"
+      - "仲間内での戦略対立や内部分裂"
+      - "社会変革の困難さと個人的犠牲の増大"
+    character_dynamics: "権力構造 ⚔️ 変革集団（制度的圧力）、主人公 ⚔️ 仲間（戦略的対立）"
+    conflict_state: "権力 ⚔️ 正義、現実の困難 ⚔️ 理想への信念"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な孤立と社会的使命への最終確認"
+    pattern_role: ["【Quest】絶望的状況", "【Social】集団の真の結束"]
+    key_events:
+      - "仲間の多くが脱落し、ほぼ孤立無援状態"
+      - "社会からの無理解や批判に直面"
+      - "それでも諦めない社会への責任感の確認"
+    character_dynamics: "社会の無関心 ⚔️ 主人公+少数の同志（孤立状態）、使命感 🤝 社会への愛（内的支え）"
+    conflict_state: "孤立 ⚔️ 使命感、社会の冷淡さ ⚔️ 責任への信念"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "民衆の覚醒による社会変革の実現"
+    pattern_role: ["【Quest】社会的勝利", "【Social】集団的解放"]
+    key_events:
+      - "主人公たちの努力が民衆の心を動かす"
+      - "社会全体が不正に立ち上がる大きな変革"
+      - "より平等で公正な社会システムの実現"
+    character_dynamics: "主人公+同志 🤝 覚醒した民衆（社会的連帯）、正義 ⚔️ 既得権益（正義の勝利）"
+    conflict_state: "民衆の覚醒 ⚔️ 支配構造（社会変革）、新しい社会 🤝 集団的幸福"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "社会正義に目覚めた理想主義的な活動家"
+  comrades: "多様な背景を持つ同じ志の仲間たち"
+  oppressed: "救済を求める社会の弱者たち"
+  power_structure: "既得権益を守る支配層"
+  awakened_masses: "最終的に立ち上がる一般民衆"
+
+object_types:
+  social_weapon: "不正を暴く証拠や手段"
+  unity_symbol: "団結を象徴するアイテム"
+  liberation_tool: "社会変革を実現する手段"
+
+location_functions:
+  injustice_ground: "不正が行われている現場"
+  gathering_space: "同志が集まる秘密の場所"
+  confrontation_arena: "権力と対峙する公的な場"
+  liberated_community: "変革を実現した新しい社会"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会問題の深刻さを具体的に描写"
+    - "多様な仲間の個性と役割を明確に"
+    - "集団の力と連帯の美しさを表現"
+    - "社会変革の困難と意義を両立させる"
+  
+  common_pitfalls:
+    - "説教臭い社会批判になる"
+    - "敵が一面的な悪役すぎる"
+    - "理想論が現実離れしている"
+    - "個人の成長が見えない"
+  
+  success_keys:
+    - "読者が共感できる社会問題の設定"
+    - "魅力的で多様な仲間たちの描写"
+    - "説得力のある社会変革プロセス"
+    - "希望に満ちた新しい社会の提示"
+
+# 参考事例
+reference_examples:
+  literary: "アラバマ物語（人種差別との闘い）"
+  modern: "ダークナイト（社会の腐敗との戦い）"
+  case_study: "集団の力による社会変革を描く物語パターン"

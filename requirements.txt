@@ -1,0 +1,44 @@
+# TDW (Test-Driven Writing) System Dependencies
+# ==============================================
+# 統一requirements.txt - ルートディレクトリ配置
+# pyproject.tomlと併用：基本依存はpyproject.toml、サーバー等特別な依存はここに記載
+
+# Core Python Web Framework
+flask==2.3.3
+requests==2.31.0
+
+# Machine Learning & NLP Libraries
+# ---------------------------------
+# Transformers ecosystem
+transformers==4.33.2
+torch==2.0.1
+
+# Sentence embeddings for importance analysis
+sentence-transformers==2.2.2
+
+# Japanese NLP processing  
+spacy>=3.4.0
+# Note: GiNZAは別途インストール必要
+# pip install "https://github.com/megagonlabs/ginza/releases/download/v5.1.2/ja_ginza_electra-5.1.2-py3-none-any.whl"
+
+# Scientific computing
+numpy==1.24.3
+
+# Development & Quality Tools (optional)
+# =====================================
+# 以下はpyproject.toml [project.optional-dependencies] devセクションと重複
+# サーバー環境での直接インストール用
+#black>=23.0.0
+#ruff>=0.1.0  
+#mypy>=1.0.0
+#pytest>=7.0.0
+#pytest-cov>=4.0.0
+
+# Notes:
+# ------
+# - pyproject.tomlの基本依存: pydantic, pyyaml, pytest, pytest-cov, bunkai
+# - このファイルは主にsystem/server/配下の機械学習サーバー用
+# - spaCy + GiNZA追加インストール手順:
+#   pip install -r requirements.txt
+#   pip install "https://github.com/megagonlabs/ginza/releases/download/v5.1.2/ja_ginza_electra-5.1.2-py3-none-any.whl"
+#   python -c "import spacy; spacy.load('ja_ginza_electra')"  # 動作確認

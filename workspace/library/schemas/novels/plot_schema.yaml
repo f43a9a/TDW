@@ -1,0 +1,320 @@
+# プロット展開スキーマ
+# 物語の段階的展開構造定義用（7段階ワークフローのStage 4）
+# v1.0.0: 初版作成・可変長フェーズ・パターン役割割り当て対応
+
+schema_name: "story_plot"
+schema_version: "1.0.0"
+description: "物語のプロット展開構造（ストーリーパターン×メッセージパターン統合版）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "plot"
+    - "fiction"
+    - "creative-writing"
+    - "story-structure"
+    - "narrative-patterns"
+  category: "narrative"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "all"  # 全ジャンル対応
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "short-story"
+    - "novella"
+    - "structured-fiction"
+  required_knowledge:
+    - "ストーリーパターン体系の基本理解"
+    - "overview_schema.yamlでの基本設計完了"
+  workflow_stage: "structure_development"
+  related_schemas:
+    - "overview"
+    - "character"
+    - "location"
+    - "object"
+    - "scene"
+
+# テスト設定
+test_file: ["test_schema.py", "test_textlint.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/plot_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ overview_schema.yaml - 基本コンセプトとテーマ設定
+     → 選択したストーリーパターンとメッセージパターンを確認
+     → 作品の中心テーマと価値観を各フェーズに一貫して反映
+  
+  ✅ character_schema.yaml - 主要登場人物の設定
+     → 各キャラクターのinternal_conflict（内的葛藤）をプロット展開に活用
+     → behavioral_patterns（行動パターン）を各フェーズの展開に反映
+     → character_arc（成長軌跡）をフェーズ間の変化として設計
+  
+  【活用チェックポイント】
+  ⚠️  キャラクターの内的葛藤がプロットの転換点と連動しているか？
+  ⚠️  各フェーズのcharacter_statesがキャラクター設定と矛盾していないか？
+  ⚠️  成長・変化の軌跡が心理学的に自然で説得力があるか？
+
+# 作成ガイダンス
+guidance: |
+  overview_schema.yamlで設定した基本コンセプトとストーリーパターンを基に、
+  物語の具体的な展開構造を設計してください。
+  
+  フェーズ数は選択したストーリーパターンによって決まります。
+  各パターンには固有の展開構造（5段階「予兆→夢→挫折→悪夢→解決」等）があり、
+  これらのフェーズを確実に消化することが重要です。
+  
+  短編で複数パターンを組み合わせる場合は、一つのフェーズに複数の
+  ストーリー・メッセージ的意味を持たせて効率的に展開してください。
+  
+  「対立と調和のダンス」記法（⚔️🤝→）を使って関係性の変化を記述してください。
+
+# 必須フィールド定義（プロット構造の骨格）
+required_fields:
+  # 構造概要（平坦化）
+  basic_structure:
+    plot_types:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      item_type: "string"
+      allowed_values: 
+        - "OvercomingTheMonster"
+        - "RagsToRiches"
+        - "Quest"
+        - "VoyageAndReturn"
+        - "Comedy"
+        - "Tragedy"
+        - "Rebirth"
+      description: "採用する基本プロット（overview_schema.yamlと連動）"
+      examples:
+        - ["Quest"]
+        - ["Quest", "Tragedy"]
+        - ["RagsToRiches", "Tragedy"]
+    
+    message_types:
+      type: "array"
+      min_items: 1
+      max_items: 3
+      item_type: "string"
+      allowed_values:
+        - "道徳的"
+        - "逆説的"
+        - "社会的"
+        - "教訓的"
+        - "宗教的/哲学的"
+        - "感情的"
+        - "存在論的"
+      description: "採用するメッセージパターン（overview_schema.yamlと連動）"
+      examples:
+        - ["教訓的"]
+        - ["道徳的", "逆説的"]
+        - ["感情的", "社会的"]
+    
+    narrative_complexity:
+      type: "string"
+      allowed_values: ["単純", "複合", "並行", "収束"]
+      description: "物語構造の複雑性タイプ"
+      examples:
+        - "単純"    # Case 01: 1つのストーリーライン
+        - "複合"    # Case 02: 時系列で複数パターン
+        - "並行"    # Case 03: 複数キャラクターの並行展開
+        - "収束"    # Case 05: 独立した複数ラインの収束
+
+  # フェーズ展開（可変長構造）
+  phase_development:
+    phases:
+      type: "array"
+      min_items: 3
+      max_items: 7
+      description: "プロットの段階的展開（可変長）"
+      items:
+        type: "object"
+        required_properties:
+          phase_number:
+            type: "integer"
+            min_value: 1
+            max_value: 7
+            description: "フェーズ番号（順序）"
+            examples: [1, 2, 3, 4, 5]
+        
+          phase_name:
+            type: "string"
+            min_length: 2
+            max_length: 50
+            description: "フェーズ名（予兆/夢/挫折/悪夢/解決等）"
+            examples: 
+              - "予兆"      # 問題の始まり
+              - "夢"        # 一時的な成功
+              - "挫折"      # 転換点での失敗
+              - "悪夢"      # 最大の危機
+              - "解決"      # 最終的な決着
+              - "新たな出発" # エピローグ的展開
+        
+          phase_purpose:
+          type: "string"
+          min_length: 20
+          max_length: 200
+          description: "このフェーズの物語上の役割・目的"
+          examples:
+            - "主人公の日常に亀裂が入り、冒険への呼び声が響く"
+            - "仲間との出会いと最初の成功体験、希望に満ちた出発"
+            - "大きな障害との遭遇、仲間との絆が試される試練"
+            - "すべてを失いかける絶望的状況、真の敵の正体が明らかに"
+            - "成長した主人公による最終決戦、価値観の統合と新しい世界"
+        
+        pattern_role:
+          type: "array"
+          min_items: 1
+          max_items: 4
+          item_type: "string"
+          description: "このフェーズが担うストーリーパターン・メッセージパターンでの役割（複数可）"
+          examples:
+            - ["【探求】冒険への呼び声"]
+            - ["【探求】冒険への呼び声", "【教訓的】自己認識の始まり"]
+            - ["【悲劇】性格的欠陥の表面化", "【道徳的】善悪の境界の曖昧化"]
+            - ["【再生】新しい自己の誕生", "【教訓的】学びの統合"]
+        
+        key_events:
+          type: "array"
+          min_items: 1
+          max_items: 5
+          item_type: "string"
+          description: "このフェーズで起こる主要な出来事"
+          examples:
+            - ["古い地図の発見", "謎の訪問者の警告"]
+            - ["仲間との出会い", "最初の遺跡探索", "小さな成功体験"]
+            - ["強力な敵との遭遇", "仲間の負傷", "一時撤退"]
+            - ["裏切りの発覚", "最大の敵の正体判明", "すべてを失う"]
+            - ["真の力の覚醒", "最終決戦", "新しい世界の始まり"]
+        
+        character_states:
+          type: "string"
+          min_length: 30
+          max_length: 300
+          description: "キャラクターの状態変化・心理的変化"
+          examples:
+            - "平穏な日常に飽き足らない主人公。好奇心と不安が入り混じる状態。"
+            - "希望に満ち、仲間への信頼が芽生える。自分の可能性を信じ始める。"
+            - "自信を失い、仲間への責任感に押し潰されそうになる。真の試練に直面。"
+            - "絶望の淵で、これまでの価値観が根底から揺らぐ。しかし諦めない意志も。"
+            - "成長を遂げ、新しい価値観を統合。他者を真に理解し、未来への希望を得る。"
+        
+        conflict_dynamics:
+          type: "string"
+          min_length: 20
+          max_length: 200
+          description: "対立・調和の関係性変化（⚔️対立、🤝調和、→変化・影響）"
+          examples:
+            - "主人公 ⚔️ 日常 → 冒険への憧れが勝利"
+            - "主人公 🤝 仲間 → 信頼関係の構築"
+            - "仲間 ⚔️ 試練 → 絆が試される局面"
+            - "主人公 ⚔️ 敵 → 価値観の根本的対立"
+            - "全キャラクター 🤝 新しい価値観 → 調和的統合"
+
+# オプションフィールド定義（高度な技法・詳細設定）
+optional_fields:
+  # 高度な構造技法
+  advanced_techniques:
+    parallel_storylines:
+      type: "array"
+      max_items: 3
+      description: "並行する複数のストーリーライン（並行構造の場合）"
+      examples:
+        - - storyline_id: "A"
+            character_focus: "主人公リア"
+            pattern_combination: "Quest × 教訓的"
+          - storyline_id: "B"
+            character_focus: "敵対者ゼノン"
+            pattern_combination: "Tragedy × 道徳的"
+    
+    convergence_points:
+      type: "array"
+      max_items: 3
+      description: "複数ラインの収束ポイント（収束構造の場合）"
+      examples:
+        - - convergence_phase: 3
+            description: "すべてのキャラクターが同じ場所で遭遇"
+            dramatic_effect: "それぞれの動機と価値観が明確に対立"
+          - convergence_phase: 5
+            description: "最終的な価値観の統合と相互理解"
+            dramatic_effect: "対立から調和への昇華"
+    
+    time_structure:
+      type: "string"
+      allowed_values: ["linear", "flashback", "parallel_time", "circular"]
+      description: "時系列構造"
+      examples:
+        - "linear"        # 直線的時系列
+        - "flashback"     # 回想を含む
+        - "parallel_time" # 同時進行
+        - "circular"      # 円環構造
+    
+    pov_management:
+      type: "string"
+      max_length: 200
+      description: "視点管理・語り手の方針"
+      examples:
+        - "主人公リア視点で一貫、内面描写重視"
+        - "章ごとに視点切り替え、多角的理解を促進"
+        - "三人称全知、複数キャラクターの心理を描写"
+
+  # テンポ・リズム管理
+  pacing_control:
+    phase_tempo:
+      type: "array"
+      max_items: 7
+      description: "各フェーズのテンポ設定"
+      examples:
+        - - phase: 1
+            tempo: "slow"      # ゆっくり世界観構築
+          - phase: 2
+            tempo: "medium"    # 適度な展開
+          - phase: 3
+            tempo: "fast"      # 緊迫感のある展開
+    
+    climax_positioning:
+      type: "string"
+      max_length: 100
+      description: "クライマックスの位置づけ"
+      examples:
+        - "フェーズ4で最大の危機、フェーズ5で解決"
+        - "フェーズ5で複数の対立が同時に解決"
+    
+    emotional_curve:
+      type: "string"
+      max_length: 200
+      description: "感情的起伏の設計"
+      examples:
+        - "希望→絶望→再生のカーブ、読者の感情移入を最大化"
+        - "段階的な緊張上昇、カタルシス効果を重視"
+
+  # メタ情報
+  development_notes:
+    inspiration_sources:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "プロット設計の参考源"
+      examples:
+        - ["Case 03: 並行プロットの成功例"]
+        - ["古典的英雄の旅の現代的アレンジ"]
+        - ["現実の歴史的事件からの着想"]
+    
+    potential_variations:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "可能なバリエーション・代替展開"
+      examples:
+        - ["敵対者を味方にする展開"]
+        - ["悲劇的結末への変更可能性"]
+        - ["続編への展開可能性"]

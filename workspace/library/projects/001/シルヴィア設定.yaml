@@ -1,0 +1,147 @@
+schema_name: "character"
+schema_version: "3.0.0"
+description: "カイル・エヴァンス - 古代文明を研究する若き学者"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "researcher"
+    - "love-interest"
+    - "scholar"
+    - "partner"
+    - "knowledge-seeker"
+  category: "character"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "character_definition"
+  project: "失われた記憶の図書館"
+
+# 必須フィールド定義（キャラクター設定の本質）
+basic_info:
+  name: "カイル・エヴァンス"
+  age: 26
+  gender: "男性"
+  occupation: "古代文献研究者・大学院生"
+
+# 外見情報（基本描写は必須）
+physical:
+  physical_description: "中背で引き締まった体格。明るい茶色の髪と活発な印象の青い瞳。カジュアルながら清潔感のある服装を好む。研究に夢中になると時間を忘れる集中力を持ち、発見した時の子供のような純粋な喜びが印象的。"
+  height: 175
+  weight: 68
+  build: "標準"
+  age_appearance: "年相応の26歳"
+  hair_color: "明るい茶色"
+  hair_style: "短めでやや無造作なスタイル"
+  eye_color: "青"
+  eye_shape: "好奇心に満ちた大きめの目"
+  facial_features:
+    - "親しみやすい笑顔"
+    - "やや丸みのある顔立ち"
+    - "表情豊かな眉"
+  distinguishing_marks:
+    - "右眉に小さな傷跡"
+    - "左耳にピアスの穴（現在は着けていない）"
+  accessories:
+    - "革製の腕時計"
+    - "大学のバッジ"
+  clothing_style: "カジュアルなシャツとジーンズが基本。研究時は白衣を着用。背負い心地の良いリュックサックを愛用"
+  posture: "前のめりで熱心な姿勢"
+  gait: "早足で活発な歩き方"
+  gestures:
+    - "興奮すると身振り手振りが大きくなる"
+    - "考える時は髪をかき上げる"
+    - "発見があると両手を叩く"
+  voice_quality: "明るく張りのある声で、情熱が感じられる"
+  scent: "かすかにコーヒーとインクの香り"
+  overall_impression: "知識への純粋な探求心と若々しいエネルギーに満ちた、親しみやすい研究者"
+
+personality:
+  mbti_type: "ENFP"
+  
+  cognitive_functions: ["Ne", "Fi", "Te", "Si"]
+  
+  behavioral_patterns:
+    - "新しい発見に興奮して周りに共有したがる"
+    - "研究に没頭すると食事を忘れる"
+    - "古い本を見つけると目を輝かせる"
+    - "考え事をしながら歩き回る"
+    - "メモを取りながら独り言を言う"
+  
+  speech_patterns:
+    - "「すごい発見だ！」が口癖"
+    - "熱心に説明する時は早口になる"
+    - "専門用語を使いがちで後から言い直す"
+    - "「これはつまり」と要約する癖がある"
+  
+  core_values:
+    - "知識への純粋な探求心"
+    - "真実の発見"
+    - "仲間との協力"
+    - "学問の自由"
+  
+  internal_conflict: "絶対的な力への渇望と、かつての師ガイオンへの愛憎半ばする感情。人間的な感情を切り捨てたいと思いながら、完全には捨てきれない弱さ。自分が正しいと信じる一方で、心の奥にある疑念。"
+
+competencies:
+  primary_skills:
+    dark_magic:
+      skill_name: "闇の魔法"
+      proficiency_level: "expert"
+      description: "禁じられた古代魔法の高度な使用技術"
+    
+    manipulation:
+      skill_name: "心理操作"
+      proficiency_level: "master"
+      description: "他者の心理を読み、操作する高度な技術"
+    
+    ancient_knowledge:
+      skill_name: "古代知識収集"
+      proficiency_level: "expert"
+      description: "危険な古代知識の収集と応用"
+  
+  secondary_skills:
+    - "戦略立案"
+    - "組織管理"
+    - "情報収集"
+    - "暗号解読"
+  
+  talents_abilities:
+    - "危険察知能力"
+    - "冗長な計画立案"
+    - "感情制御"
+    - "多重人格演技"
+    - "魔力操作"
+  
+  character_flaws:
+    - "過度な自信"
+    - "他者への共感の欠如"
+    - "感情的な判断ミス"
+    - "孤独への恐怖"
+
+background:
+  life_events:
+    - age_period: "0-12歳"
+      event_description: "裕福な家庭に生まれるが、愛情に渇いた幼少期を過ごす"
+    
+    - age_period: "13-20歳"
+      event_description: "天才として知識への飢餓感を覚え、ガイオンの弟子となる"
+    
+    - age_period: "21-28歳"
+      event_description: "ガイオンの下で古代知識を学び、その力に魅了される"
+    
+    - age_period: "29-32歳"
+      event_description: "禁じられた知識に手を出し、ガイオンと決別。闇の組織に加わる"
+  
+  formative_experiences: "幼少期の愛情不足が、力への渇望の根源となる。ガイオンとの出会いで初めて真の知識に触れ、その力に魅了される。禁じられた知識の一端を知った瞬間、もはや引き返せなくなる。ガイオンとの決別は、愛と憎しみが交錠した最も痛みを伴う選択だった。"
+  
+  social_network:
+    - name: "リア"
+      relationship: "敵対者・目標"
+      description: "記憶水晶の所持者。その力を奪い取るべき対象"
+    
+    - name: "ガイオン"
+      relationship: "元師匠（現在は敵対）"
+      description: "かつての師。愛憎半ばする複雑な感情を抱く"
+    
+    - name: "闇の組織"
+      relationship: "所属組織"
+      description: "古代の力を独占しようとする秘密結社"

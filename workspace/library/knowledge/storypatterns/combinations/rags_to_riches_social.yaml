@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Social
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Social"
+  pattern_id: "rags_to_riches_social"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 成り上がり
+    message_type: "社会的"  # Social
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "social"
+    - "class_struggle"
+    - "social_justice"
+    - "inequality"
+    - "systemic_change"
+
+# パターン概要
+concept: "個人の成功物語を通じて、社会の階級構造や不平等を告発・批判し、真の変革を目指す物語"
+
+central_theme: "階級闘争、社会正義、構造的不平等、連帯の力"
+
+target_message: "個人の成功だけでなく、不公正なシステム自体を変革しなければ真の解決はない。一人の成功が社会変革の出発点となる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "抑圧された探求者たち vs 彼らを妨害する支配的な社会システム"
+    secondary: "個人としての主人公 vs 社会の壁（階級、差別、既得権益）"
+  
+  internal_conflict:
+    primary: "個人的な成功への欲求 vs 出身共同体への責任感"
+    secondary: "安全な個人的上昇 vs 危険な社会変革への参与"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "社会の不条理への気づきと脱出への決意"
+    pattern_role: ["【Rags to Riches】不遇な出発点", "【Social】社会構造の認識"]
+    key_events:
+      - "下層階級の不条理で理不尽な生活の実感"
+      - "社会システムの壁の存在への気づき"
+      - "個人の努力で這い上がる決意"
+    character_dynamics: "社会構造 ⚔️ 下層共同体（構造的抑圧）、主人公 🤝 下層共同体（連帯と共感）"
+    conflict_state: "不平等 ⚔️ 正義感、現状 ⚔️ 変革への意志"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "才能の発揮と上流階級への憧憬"
+    pattern_role: ["【Rags to Riches】能力の発現", "【Social】階級移動の開始"]
+    key_events:
+      - "持って生まれた才能や努力で社会的上昇"
+      - "上流階級の豊かな文化と生活への魅力"
+      - "下層共同体との距離の始まり"
+    character_dynamics: "主人公 ⚔️ 社会構造（壁を乗り越える努力）、主人公 ⚷ 下層共同体（距離の発生）"
+    conflict_state: "個人的成功 🤝 努力、共同体への責任 ⚔️ 個人的野心"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "上流階級の腐敗発見と価値観の対立"
+    pattern_role: ["【Rags to Riches】成功の両面性", "【Social】システムの本質暴露"]
+    key_events:
+      - "上流階級の腐敗、偽善、搾取構造の発見"
+      - "自分の成功が他者の犠牲の上に成り立つ現実"
+      - "個人的成功と社会正義の間での葛藤"
+    character_dynamics: "主人公 ⚔️ 上流階級（価値観の対立）、良心 ⚔️ 個人的利益（内的対立の激化）"
+    conflict_state: "成功への憧れ ⚔️ 道徳的良心、個人的利益 ⚔️ 社会的責任"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "選択の時：個人的成功か社会的正義か"
+    pattern_role: ["【Rags to Riches】重大な選択", "【Social】立場の明確化"]
+    key_events:
+      - "上流階級から排斥されるか、良心を捨てるかの選択"
+      - "下層共同体からの批判と上流階級からの圧力"
+      - "どちらにも完全には属せない中間的立場の苦悩"
+    character_dynamics: "主人公 ⚔️ 両方の階級（どちらからも疎外）、内的対立の極点到達"
+    conflict_state: "孤立 ⚔️ 所属欲求、原則 ⚔️ 安楽な妥協"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "社会変革への献身と新たな連帯の形成"
+    pattern_role: ["【Rags to Riches】真の成功の定義", "【Social】社会変革の開始"]
+    key_events:
+      - "個人的成功を捨てても社会正義を選ぶ決断"
+      - "下層共同体の解放と社会システム変革への参与"
+      - "新しい形の成功と豊かさの発見"
+    character_dynamics: "主人公 🤝 下層共同体（再結合と指導）、変革運動 ⚔️ 既存システム（新たな戦いの開始）"
+    conflict_state: "社会正義 🤝 真の成功、変革 → 希望ある未来"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "抑圧された階級出身の才能ある個人"
+  lower_class_community: "主人公のルーツ、変革を待つ人々"
+  upper_class_corrupt: "腐敗と偽善の象徴的存在"
+  system_gatekeepers: "既存の権力構造を維持する人々"
+  fellow_fighters: "社会変革を目指す同志たち"
+
+object_types:
+  class_symbols: "階級を象徴するアイテム（服装、言葉遣い等）"
+  oppression_tools: "不平等を維持する制度や道具"
+  liberation_means: "変革を促す手段や武器"
+
+location_functions:
+  oppressed_origin: "抑圧された出身階級の生活空間"
+  elite_spaces: "上流階級の豊かだが腐敗した空間"
+  battleground: "階級闘争が繰り広げられる場所"
+  new_community: "変革後の希望に満ちた共同体"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "社会構造の具体的な不条理を描く"
+    - "個人の成長と社会意識の覚醒を両立"
+    - "階級間の複雑な関係性を表現"
+    - "希望のある建設的な結末を目指す"
+  
+  common_pitfalls:
+    - "社会批判が一面的で単純"
+    - "階級対立が戯画的"
+    - "個人の成長が社会問題に埋もれる"
+    - "結末が理想論すぎる"
+  
+  success_keys:
+    - "リアルな社会構造の描写"
+    - "読者の社会意識を高める内容"
+    - "個人と社会の関係への深い洞察"
+    - "希望と現実のバランス"
+
+# 参考事例
+reference_examples:
+  literary: "怒りの葡萄（階級闘争と連帯）"
+  modern: "パラサイト（階級格差の現実）"
+  case_study: "社会変革を目指す個人の成長物語パターン"

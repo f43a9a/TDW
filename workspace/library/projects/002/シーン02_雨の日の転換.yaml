@@ -1,0 +1,151 @@
+schema_name: "story_scene"
+schema_version: "1.0.0"
+description: "風のカフェテラス - シーン02：雨の日の転換（転換フェーズ）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "scene-02"
+    - "turning-point"
+    - "heart-to-heart"
+    - "rainy-day"
+    - "breakthrough"
+  category: "scene"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "scene_design"
+  project: "風のカフェテラス"
+
+# 必須フィールド定義（シーン設計の骨格）
+
+# シーン識別情報
+scene_identification:
+  scene_number: 2
+  scene_title: "雨の日の転換"
+  related_plot_phase: 3
+  plot_phase_purpose: "【雨の日の転換フェーズ】雨で足止めされた二人が初めて本音で話す機会を得る。お互いの抱える孤独感や悩みが明らかになる重要な転換点。"
+
+# シーン構成要素
+scene_content:
+  setting_location: "風のカフェテラス・店内"
+  time_setting: "平日の夕方、突然の激しい雨、外は暗く雨音が響く静かな時間"
+  active_characters:
+    - "美咲"
+    - "田中さん"
+    - "ユウタ"
+  key_objects:
+    - "コーヒーカップ"
+    - "手書きのメニュー"
+  main_events:
+    - "突然の激しい雨で美咲と田中さんが足止め"
+    - "他の客が帰り、二人だけの静かな時間"
+    - "ユウタが温かい気遣いでコーヒーをサービス"
+    - "美咲が職場での人間関係の辛さを吐露"
+    - "田中さんが退職後の孤独感を語る"
+  dialogue_highlights:
+    - speaker: "ユウタ"
+      line: "「雨、すごいですね。よろしければ、ゆっくりしていってください。コーヒーのおかわり、サービスします」"
+      purpose: "ESFP特性の自然な気遣い。場の雰囲気を和ませる役割"
+    - speaker: "美咲"
+      line: "「すみません...本当は、人と話すのが怖くて。でも、一人でいるのも辛くて」"
+      purpose: "ISFJ特性の率直な感情表現。内的葛藤の核心を吐露"
+    - speaker: "田中さん"
+      line: "「私も同じです。退職してから、自分が何の役に立つのかわからなくて...」"
+      purpose: "ENFJ特性の共感的な応答。自分の弱さを素直に認める"
+
+# 物語機能
+narrative_function:
+  plot_advancement: "物語の最重要転換点。誤解から理解への橋渡しとなる場面。お互いの本音を知ることで、後の友情の基盤を築く。現代社会の孤独問題を具体的な個人の体験として描写。"
+  character_development: "美咲のISFJ特性（他者への思いやりと自己の脆弱性）、田中さんのENFJ特性（他者理解と自己開示）、ユウタのESFP特性（場の調和への貢献）が最も自然に発揮される場面。"
+  theme_expression: "現代社会で多くの人が抱える孤独感の共通性を描き、世代や立場を超えた人間の根本的な感情の共有を表現。真のコミュニケーションの価値を実感させる。"
+
+# オプションフィールド定義（詳細技法・演出）
+
+# 技術的詳細
+technical_details:
+  pov_character: "三人称・美咲視点（時々田中さんの視点も交える）"
+  mood_atmosphere: "雨音に包まれた静寂で親密な雰囲気。外の激しさと内の温かさの対比。心の扉が開かれていく安心感と緊張感の混在。"
+  pacing_notes: "雨の始まりは急激に、その後はゆっくりと心を開いていく流れ。会話の間に雨音と沈黙を効果的に配置し、心の動きを丁寧に描写。"
+  sensory_details:
+    - "激しい雨音が窓を叩く音"
+    - "温かいコーヒーカップを両手で包む感覚"
+    - "店内の暖かい照明と外の暗さの対比"
+    - "美咲の緊張が和らぐ肩の力の抜け方"
+    - "田中さんの声に込められた優しさ"
+  foreshadowing:
+    - "二人の共通点への気づき"
+    - "ユウタの成長への兆し"
+    - "カフェが本当の居場所になる可能性"
+
+# 演出・表現技法
+dramatic_techniques:
+  conflict_visualization: "雨という外的要因による物理的な接近と、心理的距離の縮まりを同期させる。座席の距離も自然に近くなる演出。"
+  emotional_beats:
+    - timing: "雨の開始"
+      emotion: "困惑・諦め"
+      trigger: "突然の天候変化"
+    - timing: "二人だけの時間"
+      emotion: "緊張・期待"
+      trigger: "他の客の退店"
+    - timing: "美咲の告白"
+      emotion: "解放・不安"
+      trigger: "本音を語る勇気"
+    - timing: "田中さんの共感"
+      emotion: "安心・理解"
+      trigger: "同じ悩みを持つ相手の発見"
+    - timing: "シーン終盤"
+      emotion: "温かさ・希望"
+      trigger: "相互理解の実感"
+  symbolic_elements:
+    - "雨（浄化と新しい始まり）"
+    - "温かいコーヒー（心の温もり）"
+    - "手書きメニュー（人間らしさへの回帰）"
+
+# 実用的情報
+production_notes:
+  estimated_wordcount: 1500
+  writing_challenges:
+    - "美咲のISFJ特性（慎重だが思いやり深い）の自然な表現"
+    - "田中さんのENFJ特性（他者理解と自己開示のバランス）"
+    - "ユウタのESFP特性（状況に応じた気遣い）"
+    - "雨の音や雰囲気を効果的に使った感情描写"
+    - "急激すぎない心の変化の描写"
+  key_research_needs:
+    - "雨の日のカフェの雰囲気描写"
+    - "世代を超えた心の交流の表現方法"
+    - "内面的な変化の外的表現技法"
+
+# 依存関係チェックポイント実践
+character_integration_check:
+  misaki_elements:
+    speech_patterns_used:
+      - "「すみません」から始まる素直な表現"
+      - "相手の気持ちを気遣う表現"
+      - "関西弁が少し出る親しみやすさ"
+    behavioral_patterns_used:
+      - "コーヒーカップを両手で包む"
+      - "考え事をするときの仕草"
+      - "緊張が和らぐ際の肩の変化"
+    internal_conflict_reflected: "人との関係を深めたい気持ちと傷つくことへの恐れが、素直な告白として表現される転換点"
+  
+  tanaka_elements:
+    speech_patterns_used:
+      - "相手の話を受け止める「そうですね」「なるほど」"
+      - "「私の時代とは違うかもしれませんが」の前置き"
+      - "温かみのある標準語"
+    behavioral_patterns_used:
+      - "体を相手の方に向ける姿勢"
+      - "考えるときコーヒーを一口飲む"
+      - "眼鏡を押し上げる仕草"
+    internal_conflict_reflected: "退職後の存在意義への疑問が、美咲との共通点発見により新しい価値観へと変化する"
+  
+  yuta_elements:
+    speech_patterns_used:
+      - "「大丈夫っす」の優しい口癖"
+      - "相手に合わせた敬語と親しみやすさ"
+      - "気遣いの自然な表現"
+    behavioral_patterns_used:
+      - "困った人への自然な駆け寄り"
+      - "場を和ませようとする身振り"
+      - "相手の様子をよく観察する"
+    internal_conflict_reflected: "明るく振る舞いながらも、二人の心の交流を見て自分の成長への気づきが生まれる"

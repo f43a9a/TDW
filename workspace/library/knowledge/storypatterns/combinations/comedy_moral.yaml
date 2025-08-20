@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Moral"
+  pattern_id: "comedy_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "道徳的"  # Moral
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "moral"
+    - "true_love"
+    - "virtue_rewarded"
+    - "obstacles_overcome"
+    - "community_harmony"
+
+# パターン概要
+concept: "正直さと善良さが、悪意ある策略や社会的な障害を乗り越え、最終的に報われる古典的な恋愛喜劇"
+
+central_theme: "純粋な愛の勝利、善の報い、真の価値の認識"
+
+target_message: "純粋で一途な愛と善良さは、どんな策略や障害も乗り越えて、最終的に幸福をもたらす。真の価値は外見ではなく内面にある"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "純粋な恋人たち vs 彼らの仲を裂こうとする妨害者や社会の壁"
+    secondary: "真の愛 vs 偽りの愛（見た目や財産目当て）"
+  
+  internal_conflict:
+    primary: "誤解によって生じる一時的な不信感や嫉妬（軽微）"
+    secondary: "自信のなさ vs 相手への信頼"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "純粋な愛の芽生えと妨害の兆候"
+    pattern_role: ["【Comedy】恋の始まり", "【Moral】純粋な愛の確立"]
+    key_events:
+      - "恋人たちの出会いと純粋な愛の芽生え"
+      - "妨害者が彼らの関係を快く思わない兆候"
+      - "社会的地位や財産の違いなどの障害の存在"
+    character_dynamics: "恋人たち 🤝 愛（純粋な感情）、妨害者 ⚔️ 恋人たち（対立の始まり）"
+    conflict_state: "愛 🤝 相互理解、障害 ⚔️ 恋愛の進展"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "協力者の助けによる愛の育み"
+    pattern_role: ["【Comedy】恋愛の順調な進展", "【Moral】善意による支援"]
+    key_events:
+      - "気の利く友人や召使いなど協力者の登場"
+      - "協力者の助けで障害を一時的に乗り越える"
+      - "恋人たちの愛がより深くなる"
+    character_dynamics: "恋人たち 🤝 協力者（善意の支援）、愛 🤝 成長（愛の深化）"
+    conflict_state: "善意 🤝 愛の成就、妨害の策略 ⚔️ 純粋な感情"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "妨害者の策略による深刻な誤解"
+    pattern_role: ["【Comedy】最大の障害", "【Moral】悪意による試練"]
+    key_events:
+      - "妨害者の巧妙な策略や陰謀の実行"
+      - "恋人たち間の深刻な誤解や不信の発生"
+      - "関係の断絶と絶望的な状況"
+    character_dynamics: "誤解 ⚔️ 恋人たち（関係の断絶）、妨害者 → 誤解（悪意の実現）"
+    conflict_state: "策略 ⚔️ 純粋さ、絶望 ⚔️ 愛への信念"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "最悪の事態と絶望の極致"
+    pattern_role: ["【Comedy】絶望的状況", "【Moral】善の最大の試練"]
+    key_events:
+      - "誤解が解けないまま事態は最悪の方向へ"
+      - "望まない結婚や永続的な別れの危機"
+      - "妨害者の計画が成就しかける状況"
+    character_dynamics: "妨害者の計画 ⚔️ 恋人たちの幸福（危機の極点）、恋人たち ⚔️ 絶望（内面的苦闘）"
+    conflict_state: "絶望 ⚔️ 最後の希望、悪の勝利 ⚔️ 善への信念"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "誤解の解消と愛の勝利"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Moral】善の最終的勝利"]
+    key_events:
+      - "協力者の活躍や偶然により誤解が完全に解ける"
+      - "妨害者の策略が暴露され失脚"
+      - "恋人たちの結ばれる幸福な結婚と共同体の祝福"
+    character_dynamics: "恋人たち ⚔️ 誤解（誤解の打破）、恋人たち 🤝 共同体の祝福（最終的調和）"
+    conflict_state: "愛の真実 ⚔️ 策略（真実の勝利）、ハッピーエンド 🤝 道徳的勝利"
+
+# 登場要素テンプレート
+character_archetypes:
+  lovers: "純粋で一途な愛を持つ主人公たち"
+  antagonist: "恋敵、欲深い親など策略を巡らす人物"
+  helpers: "恋人たちの味方となる気の利く友人や召使い"
+  community: "最終的に恋人たちを祝福する社会"
+  authority: "結婚を認める権威者（父親、王など）"
+
+object_types:
+  love_tokens: "愛を象徴するアイテム（指輪、手紙等）"
+  disguise_tools: "身分を偽るための道具"
+  revelation_items: "真実を明かすための証拠"
+
+location_functions:
+  meeting_place: "恋人たちが出会う運命的な場所"
+  obstacle_ground: "障害が立ちはだかる場所"
+  hiding_space: "策略を練るまたは避難する場所"
+  celebration_hall: "最終的な結婚式の場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "恋人たちの純粋さを魅力的に描く"
+    - "妨害者の策略を巧妙だが卑劣に表現"
+    - "協力者の善意と機知を活かす"
+    - "ハッピーエンドを心から祝福できる内容に"
+  
+  common_pitfalls:
+    - "恋人たちが完璧すぎて退屈"
+    - "妨害者が一面的な悪役"
+    - "誤解の解消があまりに偶然的"
+    - "道徳的メッセージが説教臭い"
+  
+  success_keys:
+    - "親しみやすく魅力的な恋人たち"
+    - "読者がハラハラする巧妙な策略"
+    - "自然で納得できる誤解の解消"
+    - "心温まる感動的な結末"
+
+# 参考事例
+reference_examples:
+  literary: "夏の夜の夢（シェイクスピア）"
+  modern: "ノッティングヒルの恋人"
+  case_study: "古典的な恋愛喜劇の王道パターン"

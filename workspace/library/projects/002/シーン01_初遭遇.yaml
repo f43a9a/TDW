@@ -1,0 +1,144 @@
+schema_name: "story_scene"
+schema_version: "1.0.0"
+description: "風のカフェテラス - シーン01：初遭遇（すれ違いフェーズ）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "scene-01"
+    - "first-encounter"
+    - "misunderstanding"
+    - "cafe-setting"
+    - "generation-gap"
+  category: "scene"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "scene_design"
+  project: "風のカフェテラス"
+
+# 必須フィールド定義（シーン設計の骨格）
+
+# シーン識別情報
+scene_identification:
+  scene_number: 1
+  scene_title: "初遭遇"
+  related_plot_phase: 1
+  plot_phase_purpose: "【すれ違いフェーズ】美咲がカフェで田中さんと初遭遇。世代間のギャップと先入観による誤解が生まれる。現代社会の人間関係の希薄さを象徴的に描写。"
+
+# シーン構成要素
+scene_content:
+  setting_location: "風のカフェテラス・店内"
+  time_setting: "平日の夕方18時頃、仕事帰りの時間帯、外は薄暗くなり始めている"
+  active_characters:
+    - "美咲"
+    - "田中さん"
+    - "ユウタ"
+  key_objects:
+    - "手書きのメニュー"
+    - "コーヒーカップ"
+  main_events:
+    - "疲れた美咲がカフェに入店"
+    - "田中さんが新聞を読みながら長居している"
+    - "美咲が田中さんの行動を誤解する"
+    - "ユウタが気を遣うが空回り"
+    - "両者が不快感を抱いたまま終了"
+  dialogue_highlights:
+    - speaker: "美咲"
+      line: "「すみません、お時間大丈夫でしょうか...」"
+      purpose: "遠回しな表現で、田中さんへの苛立ちを示す。ISFJ特性の間接的なコミュニケーション"
+    - speaker: "田中さん"
+      line: "「え、何か...？ああ、新聞ですか。もう少し読ませていただいても」"
+      purpose: "状況を理解していない様子。ENFJ特性だが相手の感情を読み取れていない"
+    - speaker: "ユウタ"
+      line: "「あ、えーっと、こちらのお席もご利用いただけますよ！」"
+      purpose: "ESFP特性で場を和ませようとするが、的外れな提案"
+
+# 物語機能
+narrative_function:
+  plot_advancement: "物語の出発点となる誤解の設定。美咲と田中さんの価値観や世代の違いを明確にし、後の理解と対比させる基盤を作る。現代社会のコミュニケーション不足問題を具体的に描写。"
+  character_development: "美咲の疲労とストレスによる人間関係への過敏さ、田中さんの状況把握の鈍さ、ユウタの善意だが空回りする性格を確立。各キャラクターの第一印象と内面のギャップを暗示。"
+  theme_expression: "現代社会での人と人との心の距離、世代間の理解不足、善意がすれ違う現実を描写。後の心の交流との対比で、人間関係の可能性と課題を提示。"
+
+# オプションフィールド定義（詳細技法・演出）
+
+# 技術的詳細
+technical_details:
+  pov_character: "三人称・美咲視点"
+  mood_atmosphere: "疲労と緊張感に満ちた重い雰囲気。カフェの温かさと美咲の心の冷たさの対比。夕方の薄暗さが心理状態を反映。"
+  pacing_notes: "美咲の入店からゆっくり始まり、田中さんとの微妙なやり取りで緊張感を高め、最後は気まずい沈黙で余韻を残す。"
+  sensory_details:
+    - "コーヒーの香りと疲労した体への暖かさ"
+    - "新聞をめくる音がやけに大きく聞こえる"
+    - "夕方の街の騒音が窓越しに聞こえる"
+    - "美咲の肩の重さと緊張"
+    - "田中さんの穏やかだが場違いな存在感"
+  foreshadowing:
+    - "田中さんの読んでいる本の内容（人生論的なもの）"
+    - "ユウタの困った表情に見える優しさ"
+    - "美咲の内心の孤独感の暗示"
+
+# 演出・表現技法
+dramatic_techniques:
+  conflict_visualization: "物理的には近い距離にいるが心理的距離は遠い状況を座席配置で表現。美咲の緊張した姿勢と田中さんの読書に没頭する姿の対比。"
+  emotional_beats:
+    - timing: "シーン開始"
+      emotion: "疲労・ストレス"
+      trigger: "美咲の仕事帰りの重い足取り"
+    - timing: "田中さん発見"
+      emotion: "苛立ち・困惑"
+      trigger: "長居している高齢者への先入観"
+    - timing: "会話失敗"
+      emotion: "気まずさ・失望"
+      trigger: "コミュニケーションの失敗"
+    - timing: "シーン終盤"
+      emotion: "孤独感・諦め"
+      trigger: "理解されない寂しさ"
+  symbolic_elements:
+    - "新聞（世代の違いの象徴）"
+    - "手書きメニュー（人間らしさへの憧れ）"
+    - "夕暮れの光（一日の終わりと疲労）"
+
+# 実用的情報
+production_notes:
+  estimated_wordcount: 1000
+  writing_challenges:
+    - "美咲のISFJ特性（間接的コミュニケーション）を自然に表現"
+    - "田中さんのENFJ特性が裏目に出る様子を描写"
+    - "ユウタのESFP特性（場を和ませたい気持ち）の空回りを表現"
+    - "誤解を生む会話を不自然にならないよう描写"
+  key_research_needs:
+    - "カフェでの微妙な人間関係の描写方法"
+    - "疲労時の心理状態の表現技法"
+    - "世代間ギャップの自然な描写"
+
+# 依存関係チェックポイント実践
+character_integration_check:
+  misaki_elements:
+    speech_patterns_used:
+      - "「すみません」の多用"
+      - "遠回しな表現"
+      - "敬語の維持"
+    behavioral_patterns_used:
+      - "困ったとき髪を耳にかける仕草"
+      - "相手の表情をよく観察"
+      - "疲れると無意識にため息"
+    internal_conflict_reflected: "人との関係を深めたい気持ちと、傷つくことを恐れて距離を置いてしまう矛盾が、田中さんへの対応に現れる"
+  
+  tanaka_elements:
+    speech_patterns_used:
+      - "丁寧語だが親しみやすい話し方"
+      - "「そうですね」「なるほど」の相槌"
+      - "状況を理解しようとする姿勢"
+    behavioral_patterns_used:
+      - "新聞を読むとき眼鏡を押し上げる"
+      - "話を聞くとき体を相手の方に向ける"
+    internal_conflict_reflected: "退職後の自分の存在意義への疑問が、美咲の反応に対する戸惑いとして表現される"
+  
+  yuta_elements:
+    speech_patterns_used:
+      - "フランクで親しみやすい話し方"
+      - "「大丈夫っす」の口癖"
+    behavioral_patterns_used:
+      - "困った客がいるとすぐに駆け寄る"
+      - "話すとき手をよく動かす"
+    internal_conflict_reflected: "明るく振る舞いながら、実際は状況の解決ができない自分への歯がゆさ"

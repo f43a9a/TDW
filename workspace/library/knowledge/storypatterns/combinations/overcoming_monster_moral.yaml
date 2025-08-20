@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Moral
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Moral"
+  pattern_id: "overcoming_monster_moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "道徳的"  # Moral
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "moral"
+    - "good_vs_evil"
+    - "heroism"
+    - "justice"
+    - "courage"
+
+# パターン概要
+concept: "正義が悪を討つ、勧善懲悪の英雄譚。純粋な善と悪の対立において、正義の力が勝利を収める"
+
+central_theme: "善悪の明確な区分、正義の勝利、勇気と仲間の力"
+
+target_message: "正義と勇気があれば、どんな邪悪な力にも打ち勝つことができる。真の英雄は個人の力だけでなく、仲間との協力で勝利する"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 怪物（善 vs 悪という明確でシンプルな二項対立）"
+    secondary: "主人公一行 vs 怪物の手下・配下"
+  
+  internal_conflict:
+    primary: "恐怖心 vs 勇気（軽微な内的対立）"
+    secondary: "個人の力への過信 vs 仲間との協力の価値"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "平和への脅威の出現と英雄の召命"
+    pattern_role: ["【Overcoming Monster】脅威の出現", "【Moral】正義への召命"]
+    key_events:
+      - "怪物が共同体を襲い平和を破壊"
+      - "権威者が主人公に討伐を命じる"
+      - "正義感と使命感の芽生え"
+    character_dynamics: "怪物 ⚔️ 共同体（平和の破壊）、権威 → 主人公（使命の授与）"
+    conflict_state: "邪悪 ⚔️ 平和、正義の使命 → 主人公"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "力を得ての初期勝利と英雄視"
+    pattern_role: ["【Overcoming Monster】初期の優勢", "【Moral】善の力の発揮"]
+    key_events:
+      - "聖なる武器や力の獲得"
+      - "怪物の手下を打ち破る勝利"
+      - "共同体からの称賛と英雄視"
+    character_dynamics: "主人公+力 ⚔️ 怪物の手下（善の優勢）、主人公 🤝 共同体（称賛と支持）"
+    conflict_state: "善の力 ⚔️ 邪悪、英雄 🤝 人々の期待"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "怪物本体の強大さと一時的敗北"
+    pattern_role: ["【Overcoming Monster】真の脅威との直面", "【Moral】善の試練"]
+    key_events:
+      - "怪物本体との直接対決"
+      - "圧倒的な力の差による敗北"
+      - "仲間の危機と自己の限界認識"
+    character_dynamics: "主人公 ⚔️ 怪物（圧倒的劣勢）、力の無効化 → 絶望"
+    conflict_state: "邪悪の力 ⚔️ 善の意志、絶望 ⚔️ 希望"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "内面的成長と真の力の発見"
+    pattern_role: ["【Overcoming Monster】真の力の覚醒", "【Moral】真の善の理解"]
+    key_events:
+      - "権威者（賢者）からの真の教え"
+      - "個人の力を超えた真の力の理解"
+      - "仲間との絆の重要性の認識"
+    character_dynamics: "権威 → 主人公（真の力の伝授）、絶望 ⚔️ 新たな勇気"
+    conflict_state: "真の理解 🤝 内面的成長、新しい力 → 希望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "仲間との協力による最終勝利"
+    pattern_role: ["【Overcoming Monster】怪物の完全な打倒", "【Moral】善の最終的勝利"]
+    key_events:
+      - "仲間との完璧な協力による戦い"
+      - "怪物の完全な打倒と破滅"
+      - "平和の回復と新たな調和の確立"
+    character_dynamics: "主人公+仲間 ⚔️ 怪物（善の完全勝利）、共同体 🤝 新たな平和"
+    conflict_state: "善 ⚔️ 邪悪（善の勝利）、調和 🤝 世界の秩序回復"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "純粋で勇敢な正義の担い手"
+  authority: "主人公を導く賢者や王"
+  companions: "主人公を支える忠実な仲間たち"
+  community: "守るべき平和な人々"
+  monster: "純粋な悪、世界の破壊者"
+
+object_types:
+  sacred_weapon: "善の力を宿した武器"
+  protective_item: "共同体を守る重要なアイテム"
+  power_source: "主人公の力の源泉"
+
+location_functions:
+  peaceful_homeland: "守るべき平和な故郷"
+  monster_lair: "邪悪な力の根源地"
+  trial_ground: "力を試される場所"
+  final_battleground: "最終決戦の舞台"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "善悪の対立を明確かつ魅力的に描く"
+    - "主人公の成長を内面と行動の両面で表現"
+    - "仲間との協力の価値を具体的に示す"
+    - "正義の勝利を感動的に描写する"
+  
+  common_pitfalls:
+    - "善悪が単純すぎて深みがない"
+    - "主人公が完璧すぎて成長が見えない"
+    - "怪物が一面的で脅威が軽い"
+    - "道徳的メッセージが説教臭い"
+  
+  success_keys:
+    - "魅力的で複雑な善悪の描写"
+    - "段階的で説得力のある主人公の成長"
+    - "読者が応援したくなる仲間関係"
+    - "心に響く正義のメッセージ"
+
+# 参考事例
+reference_examples:
+  literary: "ベオウルフ（英雄による怪物退治）"
+  modern: "指輪物語（フロドの使命）"
+  case_study: "古典的な勧善懲悔の英雄物語パターン"

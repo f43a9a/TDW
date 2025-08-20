@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Voyage and Return × Existential
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return × Existential"
+  pattern_id: "voyage_return_existential"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "VoyageAndReturn"  # 旅と帰還
+    message_type: "存在的"  # Existential
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "existential"
+    - "self_discovery"
+    - "authentic_existence"
+    - "existential_awakening"
+    - "identity_journey"
+
+# パターン概要
+concept: "自己の本当のアイデンティティや存在の意味を求めて異世界へ旅立ち、異なる存在様式や価値観との出会いを通じて本来の自己を発見し、自分らしい生き方を見つけて故郷に帰る存在的探求の物語"
+
+central_theme: "存在的自由、自己定義、本来性の発見、自分らしさの追求"
+
+target_message: "真の自分らしさは他者や社会が定義する役割ではなく、自己自身が選択し創造するもの。異なる世界との出会いが自己の本質を明らかにし、自由に生きる勇気を与える"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "存在的自由への渇望 vs 社会的役割や他者の期待"
+    secondary: "本来的な自己 vs 異世界の新しい誘惑や役割"
+  
+  internal_conflict:
+    primary: "安全な虚偽の自己 vs 不安だが本当の自己（物語の核）"
+    secondary: "所属への渇望 vs 独立した個人としての道"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "存在的不安と自己探求を求めて異世界へ"
+    pattern_role: ["【Voyage and Return】存在的動機での旅立ち", "【Existential】存在的ジレンマの発生"]
+    key_events:
+      - "他者の期待や社会の役割に合わせた生き方への漠然とした違和感"
+      - "「本当の自分は何者なのか」という根本的な存在的問い"
+      - "自分らしさや本来の自己を求めて異世界への旅立ち"
+    character_dynamics: "主人公 ⚔️ 社会的役割（存在的違和）、存在的疑問 → 異世界（自己探求の渇望）"
+    conflict_state: "既存のアイデンティティ ⚔️ 本来的自己、安定 ⚔️ 存在的不安"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "異世界での新しいアイデンティティの探索"
+    pattern_role: ["【Voyage and Return】異世界での自由な存在", "【Existential】本来性の体験"]
+    key_events:
+      - "異世界での自由な存在様式や多様な生き方との出会い"
+      - "社会的制約から解放され、自分らしさを表現する喜び"
+      - "本来の自己の片鱗や小さな存在的発見"
+    character_dynamics: "主人公 🤝 異世界の多様性（存在的学習）、自由な表現 → 本来性（存在的充実）"
+    conflict_state: "自由 🤝 自己発見、本来性 → 存在的喜び"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "本来性へのコミットメントの代償と存在的孤立"
+    pattern_role: ["【Voyage and Return】異世界での存在的試練", "【Existential】存在的不安の面面"]
+    key_events:
+      - "自分らしく生きることで失う安定や所属感"
+      - "本来の自己でいることの孤独さや理解の得られなさ"
+      - "存在的自由の重さや責任を痛感する経験"
+    character_dynamics: "本来の自己 ⚔️ 存在的孤立（自由の代償）、主人公 ⚔️ 存在的不安（本来性の重さ）"
+    conflict_state: "本来性 ⚔️ 存在的不安、自由 ⚔️ 孤立の痛み"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "最大の存在的危機と自己への最終的問い"
+    pattern_role: ["【Voyage and Return】帰還の危機", "【Existential】存在的極限状態"]
+    key_events:
+      - "自己の存在意義やアイデンティティへの最大の疑問"
+      - "本当の自己でいることの意味や価値への最深の懐疑"
+      - "存在的孤立や不安を逃れて元の安全な役割に戻りたい誘惑"
+    character_dynamics: "存在的恐怖 ⚔️ 主人公（最深の存在的危機）、主人公 ⚔️ 本来性（最終的な心の戦い）"
+    conflict_state: "本来性 ⚔️ 存在的恐怖、自由 ⚔️ 安全への逃避"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "本来の自己へのコミットメントと自分らしい帰還"
+    pattern_role: ["【Voyage and Return】本来的自己での帰還", "【Existential】存在的受容と自己定義"]
+    key_events:
+      - "本当の自己でいることを選択し、存在的自由を受容"
+      - "異世界で得た存在的知恵を持って故郷に帰還"
+      - "自分らしい生き方を実践し、他者にも本来性の可能性を示す"
+    character_dynamics: "主人公 🤝 本来的な自己（存在的調和）、自分らしい生き方 → 他者へのインスピレーション（存在的影響）"
+    conflict_state: "本来性 🤝 存在的平和（最終的調和）、自由 → 存在的充実"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "自己の本来性や存在意義を求める存在的探求者"
+  authentic_guide: "異世界で自分らしく生きる手本を示す存在"
+  conformity_pressure: "社会的役割や期待を体現する圧力的存在"
+  existential_mirror: "主人公の存在的ジレンマを映し出す人物"
+  liberated_souls: "本来性を生きる自由な魂たちの共同体"
+
+object_types:
+  identity_mask: "社会的役割や期待を表す仮面"
+  authenticity_key: "本来の自己を解放する鍵（勇気、自己受容等）"
+  existence_compass: "存在的選択を導く内的な羅針盤"
+
+location_functions:
+  conformist_homeland: "社会的役割が支配する既存の故郷"
+  freedom_otherworld: "多様な存在様式が許される異世界"
+  existential_wilderness: "存在的不安と孤立の荒野"
+  authentic_sanctuary: "本来の自己でいられる自由の聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "存在的ジレンマを現代的でリアルに描く"
+    - "異世界の多様な存在様式を魅力的に表現"
+    - "存在的成長の過程を段階的かつ深く描写"
+    - "本来性へのコミットメントを感動的に示す"
+  
+  common_pitfalls:
+    - "存在主義が抽象的で理解しづらい"
+    - "社会を一方的に悪者扱いしすぎる"
+    - "主人公が独善的で高潔になる"
+    - "結末が孤立的で希望がない"
+  
+  success_keys:
+    - "読者が共感できるアイデンティティの悩み"
+    - "リアルで魅力的な多様な生き方の描写"
+    - "段階的で納得できる存在的成長"
+    - "希望と自由に満ちた本来的結末"
+
+# 参考事例
+reference_examples:
+  literary: "吉本ばなな『キッチン』（自己探求と本来性の発見）"
+  modern: "イート・プレイ・ラブ（自分らしい生き方の探求）"
+  case_study: "異世界での体験を通じた自己の本来性発見と存在的自由の獲得物語パターン"

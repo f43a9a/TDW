@@ -1,0 +1,174 @@
+# 基本プロットパターン: Voyage and Return (旅と帰還)
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Voyage and Return"
+  pattern_id: "voyage_and_return"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "plot_pattern"
+  category: "basic_plot"
+  
+  # 分類情報
+  classification:
+    plot_family: "Discovery"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "voyage_return"
+    - "journey"
+    - "discovery"
+    - "transformation"
+    - "otherworld"
+    - "homecoming"
+
+# プロット概要
+concept: "主人公が異世界や未知の場所へ旅立ち、そこで特別な体験や発見をした後、変化した姿で故郷に帰還する物語の基本パターン。物理的な旅が内的変化と並行して進行し、帰還時には新しい知恵や視点を獲得している"
+
+central_theme: "発見、変化、成長、異文化体験、帰郷、知恵の獲得"
+
+# 基本構造（5段階）
+basic_structure:
+  phase_1:
+    name: "召命"
+    purpose: "旅立ちの動機と異世界への誘い"
+    description: "日常に飽き足らない主人公が異世界への扉を発見し、旅立ちを決意"
+    key_elements:
+      - "日常世界での不満や退屈"
+      - "異世界への扉の発見"
+      - "旅立ちへの決意"
+    typical_length: "10-15%"
+    
+  phase_2:
+    name: "異世界への到着"
+    purpose: "新しい世界での最初の驚きと適応"
+    description: "異世界に到着し、その奇妙さや美しさに驚き、新しい環境に適応し始める"
+    key_elements:
+      - "異世界の発見と驚き"
+      - "新しい規則や環境への適応"
+      - "異世界の住人との出会い"
+    typical_length: "20-25%"
+    
+  phase_3:
+    name: "探索と学習"
+    purpose: "異世界での体験と発見"
+    description: "異世界を探索し、新しい価値観や知識を学び、様々な体験を積む"
+    key_elements:
+      - "異世界の探索と発見"
+      - "新しい知識や価値観の習得"
+      - "重要な体験や出会い"
+    typical_length: "25-30%"
+    
+  phase_4:
+    name: "危機と脱出"
+    purpose: "異世界での危機と帰還の必要性"
+    description: "異世界で重大な危機に直面し、故郷への帰還の必要性を実感"
+    key_elements:
+      - "異世界での重大な危機"
+      - "帰還への強い動機"
+      - "脱出の困難と努力"
+    typical_length: "20-25%"
+    
+  phase_5:
+    name: "帰還と統合"
+    purpose: "故郷への帰還と体験の統合"
+    description: "故郷に帰還し、異世界での体験を日常生活に統合し、新しい視点で生活"
+    key_elements:
+      - "故郷への無事な帰還"
+      - "体験の統合と理解"
+      - "新しい視点での生活開始"
+    typical_length: "10-15%"
+
+# 登場要素の典型
+character_archetypes:
+  protagonist: "冒険心を持つ好奇心旺盛な主人公"
+  otherworld_guide: "異世界での案内者や友人"
+  threshold_guardian: "世界間の境界を守る存在"
+  otherworld_inhabitants: "異世界の住人たち"
+  homeworld_anchor: "故郷で主人公を待つ人々"
+  transformed_self: "体験を通じて変化した新しい自己"
+
+object_types:
+  portal: "異世界への入り口や扉"
+  otherworld_artifacts: "異世界の不思議な道具や物"
+  wisdom_tokens: "学んだ知恵を象徴する記念品"
+  return_key: "故郷への帰還を可能にする鍵"
+
+location_functions:
+  familiar_homeland: "主人公の慣れ親しんだ故郷"
+  threshold: "日常世界と異世界の境界"
+  wonderland: "奇妙で美しい異世界"
+  trial_ground: "異世界での試練の場"
+  transformed_home: "体験を経て新たに見える故郷"
+
+# 変種とバリエーション
+variations:
+  fantasy_voyage: "魔法や幻想的な異世界への旅"
+  time_travel: "過去や未来への時間旅行"
+  cultural_journey: "異なる文化圏への旅"
+  psychological_voyage: "心の内面や無意識への旅"
+  dream_journey: "夢や想像の世界への旅"
+
+# メッセージパターンとの相性
+message_compatibility:
+  high_compatibility:
+    - "philosophical"
+    - "existential"
+    - "educational"
+  medium_compatibility:
+    - "social"
+    - "moral"
+  creative_challenge:
+    - "paradoxical"
+    - "emotional"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "想像力を刺激する設定"
+    - "内的成長を自然に描ける"
+    - "対比効果で変化を強調"
+    - "普遍的な憧れに訴える"
+  
+  challenges:
+    - "異世界設定の説得力"
+    - "帰還の必然性の確保"
+    - "体験の意味の明確化"
+    - "現実とのバランス"
+  
+  tips:
+    - "異世界の独自性を重視"
+    - "主人公の変化を段階的に描く"
+    - "故郷との対比を効果的に使う"
+    - "学んだ教訓を具体的に示す"
+
+# 参考事例
+classic_examples:
+  literature: "『不思議の国のアリス』、『ガリバー旅行記』、『オズの魔法使い』"
+  modern: "『千と千尋の神隠し』、『ナルニア国物語』、『ライフ・オブ・パイ』"
+  film: "『ET』、『アバター』、『インセプション』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "なぜ主人公は旅立つのか？"
+    - "異世界はどんな特徴を持つか？"
+    - "そこで何を学ぶのか？"
+    - "どのように変化して帰るのか？"
+  
+  common_pitfalls:
+    - "異世界が単なる現実の焼き直し"
+    - "帰還の動機が弱い"
+    - "体験の意味が曖昧"
+    - "変化が表面的"
+  
+  success_factors:
+    - "魅力的で独創的な異世界設定"
+    - "明確な学習や成長の軌跡"
+    - "故郷との意味ある対比"
+    - "体験を通じた深い変化の描写"

@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Educational
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Educational"
+  pattern_id: "rags_to_riches_educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 立身出世
+    message_type: "教育的"  # Educational
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "educational"
+    - "knowledge_power"
+    - "learning_journey"
+    - "wisdom_through_study"
+    - "education_transformation"
+
+# パターン概要
+concept: "教育や学習を通じて知識と知恵を身につけ、それによって社会的地位や人生を変える成長物語。学ぶことの価値と継続の重要性を示す"
+
+central_theme: "学習の力、知識の価値、教育による変革、努力の積み重ね"
+
+target_message: "真の教育は単なる知識の蓄積ではなく、人格の成長と社会貢献につながる。継続的な学習と向上心があれば、どんな境遇からでも人生を変えることができる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "学習への意欲 vs 学習機会の不足や社会的障壁"
+    secondary: "知識による成長 vs 反知性主義や学歴偏見"
+  
+  internal_conflict:
+    primary: "努力の継続 vs 諦めや怠惰への誘惑（軽微）"
+    secondary: "謙虚な学習姿勢 vs 知識による驕り"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "教育の機会への憧れと学習の始まり"
+    pattern_role: ["【Rags to Riches】不遇な状況の確立", "【Educational】学習欲求の芽生え"]
+    key_events:
+      - "貧しい環境や教育機会の不足という現実"
+      - "知識や教育への強い憧れと向学心"
+      - "独学や限られた機会での学習の開始"
+    character_dynamics: "主人公 ⚔️ 教育格差（社会的障壁）、向学心 → 主人公（学習への強い動機）"
+    conflict_state: "現状の制約 ⚔️ 学習への意欲、知識への憧れ 🤝 努力の決意"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "学習機会の獲得と知識の蓄積"
+    pattern_role: ["【Rags to Riches】成長への道筋", "【Educational】知識の獲得と応用"]
+    key_events:
+      - "奨学金、メンターとの出会い、学習機会の獲得"
+      - "基礎知識の習得と応用能力の向上"
+      - "学習成果が認められ始める小さな成功"
+    character_dynamics: "主人公 🤝 メンター（知識の伝授）、努力 → 成果（学習の実り）"
+    conflict_state: "学習 🤝 成長、知識 → 機会の拡大"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "学習の壁と知識の限界の実感"
+    pattern_role: ["【Rags to Riches】成長の困難", "【Educational】真の学習への試練"]
+    key_events:
+      - "高度な知識や技能習得の困難さに直面"
+      - "知識はあっても実践や応用での失敗"
+      - "努力に見合わない結果や周囲との格差の実感"
+    character_dynamics: "高度な学習 ⚔️ 主人公の能力（知識の壁）、理論 ⚔️ 実践（応用の困難）"
+    conflict_state: "努力 ⚔️ 結果の不一致、知識 ⚔️ 実践的能力"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "学習の意味への疑問と最大の試練"
+    pattern_role: ["【Rags to Riches】最大の困難", "【Educational】教育の真の意味への問い"]
+    key_events:
+      - "努力が報われず、学習の意味を疑い始める"
+      - "知識があっても解決できない現実的問題に遭遇"
+      - "学歴や知識偏重への疑問と価値観の揺らぎ"
+    character_dynamics: "現実の複雑さ ⚔️ 学習した知識（知識の限界）、主人公 ⚔️ 学習の意味（根本的疑問）"
+    conflict_state: "知識 ⚔️ 現実の複雑さ、努力 ⚔️ 意味への疑問"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の教育の意味の発見と社会貢献"
+    pattern_role: ["【Rags to Riches】成功の達成", "【Educational】教育の真価の実現"]
+    key_events:
+      - "知識を他者のために活用する方法の発見"
+      - "教育や学習の真の価値は社会貢献にあることを理解"
+      - "知識と人格の両面で成長し、社会に貢献する立場に"
+    character_dynamics: "主人公 🤝 社会（知識による貢献）、学習 → 他者への教授（知識の循環）"
+    conflict_state: "知識 🤝 社会貢献（教育の完成）、成功 → 次世代への継承"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "向学心に燃える境遇に恵まれない学習者"
+  mentor: "知識と人格を兼ね備えた優れた教育者"
+  supporters: "主人公の学習を支援する人々（図書館員、奨学金提供者等）"
+  skeptics: "教育の価値を疑う反知性主義的な人物"
+  beneficiaries: "主人公が教育で得た知識により恩恵を受ける人々"
+
+object_types:
+  books_and_materials: "学習の源となる書籍や教材"
+  scholarship: "学習機会を提供する奨学金や支援"
+  knowledge_application: "学んだ知識を活用する実践の場"
+
+location_functions:
+  humble_beginning: "学習機会に恵まれない出発点"
+  temple_of_learning: "図書館、学校など学習の聖地"
+  real_world_laboratory: "知識を実践で試す現実の場"
+  teaching_ground: "知識を他者に伝える教育の場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "学習への純粋な情熱を魅力的に描く"
+    - "知識獲得の段階的プロセスを丁寧に表現"
+    - "学習の困難さと喜びの両面を描写"
+    - "教育の社会的価値を自然に示す"
+  
+  common_pitfalls:
+    - "学習が順調すぎて苦労が見えない"
+    - "知識偏重で人格成長が描かれない"
+    - "教育の価値が説教臭くなる"
+    - "現実離れした成功を描く"
+  
+  success_keys:
+    - "読者が共感できる学習への動機"
+    - "段階的で納得できる知識習得過程"
+    - "知識と人格の両面での成長"
+    - "教育の社会的意義の自然な表現"
+
+# 参考事例
+reference_examples:
+  literary: "グッド・ウィル・ハンティング（天才数学者の成長）"
+  modern: "ビリギャル（学習による人生の変革）"
+  case_study: "教育を通じた社会的上昇と人格形成の物語パターン"

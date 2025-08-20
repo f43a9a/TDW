@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Philosophical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Philosophical"
+  pattern_id: "comedy_philosophical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "哲学的"  # Philosophical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "philosophical"
+    - "wisdom_through_laughter"
+    - "philosophical_comedy"
+    - "thinking_humor"
+    - "intellectual_joy"
+
+# パターン概要
+concept: "深い哲学的問題や人生の根本的な疑問を、笑いとユーモアを交えて探求し、最終的にはコメディの力で哲学的な洞察や知恵を得る物語。重厚な哲学が軽やかな笑いと調和し、思考する喜びを発見する"
+
+central_theme: "笑いによる哲学的洞察、思考の喜び、知恵への軽やかなアプローチ、ユーモアの哲学的価値"
+
+target_message: "最も深い哲学的真理も、笑いとユーモアを通じてより深く理解される。重厚で難解な思考よりも、軽やかで楽しい哲学的探求の方が、しばしばより大きな洞察と知恵をもたらす"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "深刻な哲学的問題 vs 軽やかなコメディアプローチ"
+    secondary: "伝統的な重厚な哲学 vs 新しいユーモラスな思考法"
+  
+  internal_conflict:
+    primary: "真剣さへの義務感 vs 笑いながら学ぶことの受容（軽微）"
+    secondary: "哲学的権威への依存 vs 独自の軽やかな思考"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "深刻な哲学的問題や疑問に直面"
+    pattern_role: ["【Comedy】コメディ的な設定と登場人物", "【Philosophical】哲学的問題の提起"]
+    key_events:
+      - "人生の意味、存在の本質、価値観などの深い哲学的問題に直面"
+      - "従来の重厚で真面目な哲学的アプローチでは答えが見つからない"
+      - "偶然のコメディ的状況や軽やかな出会いの始まり"
+    character_dynamics: "主人公 ⚔️ 深刻な哲学的問題（思考の重さ）、重厚な哲学 ⚔️ 軽やかなアプローチ（方法論の違い）"
+    conflict_state: "哲学的重厚さ ⚔️ コメディ的軽やかさ、真剣さ ⚔️ ユーモアの可能性"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "笑いを通じた哲学的発見の始まり"
+    pattern_role: ["【Comedy】コメディ的な哲学的体験", "【Philosophical】軽やかな思考の発見"]
+    key_events:
+      - "コメディ的な状況や人物を通じて意外な哲学的洞察を得る"
+      - "笑いながら考えることで、従来とは違う視点や理解を発見"
+      - "重厚な哲学よりも軽やかなアプローチの方が効果的だと実感"
+    character_dynamics: "主人公 🤝 軽やかな哲学（新しい思考法）、笑い → 哲学的洞察（ユーモラスな発見）"
+    conflict_state: "軽やかさ 🤝 哲学的深み、ユーモア → 思考の自由"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "軽薄さの批判と真剣さへの要求"
+    pattern_role: ["【Comedy】コメディ的困難", "【Philosophical】哲学的権威からの挑戦"]
+    key_events:
+      - "哲学的権威や真面目な思想家から軽薄だと批判される"
+      - "ユーモラスなアプローチが深刻さに欠けると疑問視される"
+      - "笑いと哲学の両立の困難さや周囲の理解不足"
+    character_dynamics: "哲学的権威 ⚔️ 主人公（アプローチの対立）、真剣さの要求 ⚔️ 軽やかな思考（方法論の衝突）"
+    conflict_state: "軽やかさ ⚔️ 重厚さの要求、ユーモア ⚔️ 真剣さの圧力"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "哲学的思考とコメディの完全な混乱"
+    pattern_role: ["【Comedy】最大のコメディ的混乱", "【Philosophical】哲学的思考の危機"]
+    key_events:
+      - "笑いと真剣さが完全に混乱し、どちらも中途半端になる"
+      - "哲学的深みもコメディ的楽しさも失われた最悪の状況"
+      - "思考すること自体の意味や価値を見失う哲学的危機"
+    character_dynamics: "混乱 ⚔️ 主人公（思考の迷い）、哲学とコメディの分裂 ⚔️ 統合への渇望（調和の必要性）"
+    conflict_state: "混乱 ⚔️ 明晰な思考、分裂 ⚔️ 統合への希望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "笑いと哲学の完全な調和による知恵の獲得"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Philosophical】哲学的完成と知恵の統合"]
+    key_events:
+      - "笑いと哲学的思考が完璧に調和した新しい知恵を発見"
+      - "ユーモアこそが最も深い哲学的洞察をもたらすことを実感"
+      - "思考する喜びと笑いの哲学的価値を他者と共有"
+    character_dynamics: "主人公 🤝 統合された知恵（哲学的調和）、笑いの哲学 → 他者への伝授（知恵の共有）"
+    conflict_state: "笑い 🤝 哲学的深み（最終的統合）、ユーモア → 知恵の源泉"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "深い哲学的疑問を持ちながらも、軽やかなユーモアセンスを持つ思想家"
+  comic_philosopher: "笑いを交えて深い哲学を語る軽やかな賢者"
+  serious_academic: "伝統的で重厚な哲学を重視する学術的権威"
+  laughing_wisdom: "笑いの中に深い知恵を見出す理解者"
+  thoughtful_comedians: "コメディを通じて哲学的洞察を共有する仲間"
+
+object_types:
+  comic_wisdom: "笑いを伴った哲学的洞察や知恵"
+  philosophical_jokes: "深い意味を含んだユーモラスな思考実験"
+  wisdom_laughter: "哲学的理解をもたらす心からの笑い"
+
+location_functions:
+  serious_academy: "重厚で真面目な哲学的学究の場"
+  comedy_salon: "笑いと思考が調和するユーモラスな知的空間"
+  confusion_chamber: "笑いと真剣さが混乱したコメディ的思考の場"
+  wisdom_theater: "笑いと哲学が完全に統合された知恵の劇場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "哲学的深みを失わずにコメディ要素を巧妙に組み込む"
+    - "笑いが哲学的洞察を促進するメカニズムを描く"
+    - "重厚さと軽やかさの絶妙なバランスを維持"
+    - "思考することの喜びを感染的に表現"
+  
+  common_pitfalls:
+    - "哲学が浅くなりすぎてコメディだけになる"
+    - "笑いが哲学的真剣さを損なう"
+    - "知的エリート主義に陥って親しみやすさを失う"
+    - "ユーモアが強制的で自然さに欠ける"
+  
+  success_keys:
+    - "読者が共感できる身近な哲学的疑問"
+    - "自然で機知に富んだユーモラスな思考"
+    - "笑いと洞察の相乗効果の巧妙な演出"
+    - "思考することの純粋な喜びの伝達"
+
+# 参考事例
+reference_examples:
+  literary: "ダグラス・アダムス『銀河ヒッチハイクガイド』（宇宙の意味を軽やかに問う）"
+  modern: "ソクラテス・カフェ（哲学を楽しく語り合う場）"
+  case_study: "笑いとユーモアを通じた哲学的洞察の獲得と思考する喜びの発見物語パターン"

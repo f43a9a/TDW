@@ -1,0 +1,209 @@
+# 基本メッセージパターン: Educational (教育的)
+# TDWストーリーパターン体系
+
+# メタデータ
+metadata:
+  pattern_name: "Educational"
+  pattern_id: "educational"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "message_pattern"
+  category: "basic_message"
+  
+  # 分類情報
+  classification:
+    message_family: "Knowledge-focused"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "educational"
+    - "learning"
+    - "knowledge"
+    - "wisdom"
+    - "teaching"
+    - "growth"
+
+# メッセージ概要
+concept: "学習の価値、知識の重要性、教育の力を伝える物語メッセージ。登場人物の学習過程や知識の獲得を通じて、読者に学ぶことの喜びや意義を伝え、生涯学習への意欲を促進する"
+
+central_theme: "学習の喜び、知識の力、教育の価値、好奇心の重要性、知恵の獲得"
+
+# 基本要素
+core_elements:
+  learning_journey:
+    description: "知識や技能を段階的に獲得する過程"
+    purpose: "学習の自然な流れと成長を示す"
+    examples:
+      - "新しい技能の習得過程"
+      - "複雑な概念の理解への道筋"
+      - "失敗から学ぶ経験"
+  
+  knowledge_application:
+    description: "学んだことを実際の状況で活用"
+    purpose: "学習の実用性と価値を証明"
+    examples:
+      - "緊急時での知識の活用"
+      - "問題解決への応用"
+      - "他者への知識の伝達"
+  
+  wisdom_discovery:
+    description: "知識を超えた深い理解や洞察の獲得"
+    purpose: "学習の究極的価値を示す"
+    examples:
+      - "人生の意味についての理解"
+      - "複雑な状況での賢明な判断"
+      - "経験から得られる人生の知恵"
+
+# メッセージ伝達の仕組み
+delivery_mechanisms:
+  mentor_student:
+    description: "教師と学習者の関係性"
+    function: "知識伝達の美しさと責任を表現"
+    
+  curiosity_driven:
+    description: "好奇心に導かれる自然な学習"
+    function: "内発的動機による学習の力を示す"
+    
+  trial_and_error:
+    description: "失敗と成功を通じた学習"
+    function: "学習過程の現実性と粘り強さを表現"
+    
+  knowledge_sharing:
+    description: "学んだことを他者と共有する"
+    function: "知識の社会的価値と責任を示す"
+
+# 教育的テーマの領域
+educational_themes:
+  academic_learning:
+    - "基礎学力の重要性"
+    - "科学的思考法の習得"
+    - "歴史から学ぶ教訓"
+    - "文学による感性の育成"
+  
+  life_skills:
+    - "問題解決能力の開発"
+    - "コミュニケーション技術"
+    - "批判的思考力"
+    - "創造性の発揮"
+  
+  emotional_intelligence:
+    - "自己理解の深化"
+    - "他者への共感能力"
+    - "感情の管理と表現"
+    - "人間関係の構築"
+  
+  wisdom_acquisition:
+    - "経験からの学習"
+    - "価値観の形成"
+    - "人生観の発達"
+    - "精神的成長"
+
+# プロットパターンとの相性
+plot_compatibility:
+  high_compatibility:
+    - "quest": "知識や知恵を求める探求"
+    - "rags_to_riches": "教育による社会的上昇"
+    - "voyage_and_return": "学習体験としての旅"
+  
+  medium_compatibility:
+    - "comedy": "学習過程での楽しい発見"
+    - "rebirth": "教育による人格的変革"
+  
+  creative_challenge:
+    - "tragedy": "知識の誤用や教育の失敗"
+    - "overcoming_the_monster": "無知や偏見との戦い"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "普遍的な価値としての学習"
+    - "成長の具体的描写可能性"
+    - "読者の知的好奇心刺激"
+    - "実用的なメッセージ"
+  
+  challenges:
+    - "説教臭さの回避"
+    - "学習過程の面白さの確保"
+    - "知識の押し付け回避"
+    - "多様な学習スタイルへの配慮"
+  
+  effective_techniques:
+    - "発見の喜びの表現"
+    - "学習の困難さと報酬のバランス"
+    - "知識の実践的応用の示示"
+    - "学習者の主体性の尊重"
+
+# 避けるべき落とし穴
+common_pitfalls:
+  academic_elitism: "学問的エリート主義の押し付け"
+  oversimplification: "複雑な学習過程の単純化"
+  one_size_fits_all: "画一的な学習方法の絶対視"
+  knowledge_worship: "知識の盲目的崇拝"
+  teacher_centeredness: "教師中心の一方的な教育観"
+
+# 成功要因
+success_factors:
+  relatable_struggles: "読者が共感できる学習の困難"
+  meaningful_progress: "実感できる成長と進歩"
+  practical_relevance: "日常生活での知識の有用性"
+  emotional_engagement: "感情に訴える学習体験"
+  diverse_pathways: "多様な学習方法の提示"
+
+# 教育的メッセージの手法
+educational_techniques:
+  learning_by_doing:
+    description: "実践を通じた知識の獲得"
+    effect: "体験的学習の価値を示す"
+    
+  peer_learning:
+    description: "仲間同士での教え合い"
+    effect: "協働学習の効果を表現"
+    
+  reflective_learning:
+    description: "経験の振り返りから得る洞察"
+    effect: "内省的学習の重要性を示す"
+    
+  transformative_learning:
+    description: "世界観を変える深い学習"
+    effect: "教育の人生に対する影響力を表現"
+
+# 学習段階の表現
+learning_stages:
+  unconscious_incompetence: "知らないことを知らない段階"
+  conscious_incompetence: "知らないことを知った段階"
+  conscious_competence: "意識的に行える段階"
+  unconscious_competence: "無意識に行える段階"
+  teaching_others: "他者に教えられる段階"
+
+# 応用例と参考事例
+example_applications:
+  school_stories: "『ハリー・ポッター』『グレート・ティーチャー鬼塚』"
+  skill_mastery: "『ベスト・キッド』『料理の鉄人』"
+  intellectual_growth: "『ソフィーの世界』『博士の愛した数式』"
+  life_lessons: "『アルジャーノンに花束を』『マチルダ』"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "どんな知識や技能を扱うか？"
+    - "学習過程をどう魅力的に描くか？"
+    - "知識の価値をどう示すか？"
+    - "読者にどんな学習意欲を喚起したいか？"
+  
+  development_process:
+    1. "扱う知識・技能領域の選定"
+    2. "学習者の初期状態と目標の設定"
+    3. "学習過程の段階的計画"
+    4. "困難と成功の適切な配置"
+    5. "知識応用場面の設計"
+  
+  evaluation_criteria:
+    - "学習過程の現実性"
+    - "教育メッセージの自然さ"
+    - "知識の実用性の示示"
+    - "学習者の主体性の尊重"
+    - "多様な学習スタイルへの配慮"

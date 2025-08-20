@@ -1,0 +1,471 @@
+# オブジェクト・アイテム設定スキーマ
+# 小説、物語に登場する重要なモノ・アイテムの設定用
+# v1.0.0: 物理的特徴重視・物語機能分離
+
+schema_name: "object"
+schema_version: "1.0.0"
+description: "小説・物語に登場する重要なオブジェクト・アイテムの設定定義（モノ重視・物語機能分離版）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "object"
+    - "item"
+    - "prop"
+    - "symbol"
+    - "artifact"
+  category: "narrative"
+  last_updated: "2025-01-15"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "fantasy"
+    - "mystery"
+    - "historical-fiction"
+    - "slice-of-life"
+    - "drama"
+    - "romance"
+  skill_level: "beginner"
+  typical_use_cases:
+    - "novel"
+    - "short-story"
+    - "screenplay"
+    - "game-scenario"
+  required_knowledge:
+    - "基本的な描写技法"
+    - "象徴性の理解"
+    - "物的証拠の扱い"
+  complexity: "low"
+  related_schemas:
+    - "character"
+    - "location"
+    - "plot"
+
+# テスト設定
+test_file: ["test_schema.py", "test_textlint.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/object_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ overview_schema.yaml - 作品の基本設計
+     → 作品のテーマ・象徴性とオブジェクトの意味を連動させる
+  
+  ✅ character_schema.yaml - 関連キャラクターの設定
+     → オブジェクトとキャラクターの関係性・感情的結びつきを設計
+  
+  【後続スキーマでの活用注意事項】
+  ⚠️  scene_schema.yaml作成時は以下を必ず反映
+     → sensory_experience（五感体験）を具体的描写に活用
+     → distinctive_features（特徴）を視覚的描写に含める
+     → operation_method（使用方法）をキャラクターの行動に反映
+     → emotional_bonds（感情的結びつき）を心理描写に活用
+
+# 作成ガイダンス
+guidance: |
+  物語に登場するモノは単なる小道具ではありません。
+  キャラクターの心情を表現し、プロットを推進し、
+  テーマを象徴する重要な要素として機能します。
+  五感に訴える具体的な描写と、そのモノが持つ
+  機能的・感情的な意味を明確にすることが重要です。
+  
+  v1.0.0では、モノ自体の特徴と物語での機能を分離しました。
+  必須項目でモノの本質を定義し、オプション項目で物語展開要素を補完してください。
+
+# 必須フィールド定義（モノ自体の特徴）
+required_fields:
+  basic_information:
+    name:
+      type: "string"
+      min_length: 1
+      max_length: 100
+      description: "オブジェクトの名前・呼び方"
+      examples:
+        - "祖父の懐中時計"
+        - "母の結婚指輪"
+        - "古い革張りの日記帳"
+    
+    object_type:
+      type: "string"
+      allowed_values: [
+        "装身具", "道具", "武器", "楽器", "書物", "文書", "写真", "絵画", 
+        "家具", "食器", "衣類", "アクセサリー", "機械", "電子機器", "玩具", 
+        "記念品", "宝石", "貨幣", "鍵", "その他"
+      ]
+      description: "オブジェクトの種類・カテゴリ"
+      examples:
+        - "装身具"
+        - "書物"
+        - "記念品"
+    
+    era_style:
+      type: "string"
+      min_length: 5
+      max_length: 100
+      description: "時代・様式・製造時期"
+      examples:
+        - "大正時代のアンティーク"
+        - "現代の手作り品"
+        - "昭和初期の工業製品"
+        - "江戸時代の伝統工芸"
+    
+    current_location:
+      type: "string"
+      min_length: 3
+      max_length: 200
+      description: "現在の場所・管理者・保管状況"
+      examples:
+        - "主人公の部屋の机の引き出し"
+        - "図書館の特別書庫"
+        - "母親が大切に保管"
+        - "行方不明・最後に目撃されたのは書斎"
+
+  physical_characteristics:
+    appearance:
+      type: "string"
+      min_length: 50
+      max_length: 400
+      description: "外観・見た目の詳細描写"
+      examples:
+        - "金色に輝く円形の懐中時計。表面に繊細な唐草模様の彫刻が施され、12時の位置に小さなダイヤモンドが埋め込まれている。"
+        - "プラチナの細いバンドに小さなダイヤモンドが一粒セットされたシンプルな指輪。光の加減で虹色に輝く。"
+        - "深緑色の革で装丁された日記帳。角の部分は使い込まれて色が薄くなり、金の留め具が経年で味のある色合いに変化している。"
+    
+    materials_composition:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string"
+      description: "素材・材質・構成要素"
+      examples:
+        - ["真鍮製のケース", "ガラスの文字盤", "革の鎖"]
+        - ["プラチナ950", "ダイヤモンド0.3カラット"]
+        - ["牛革の表紙", "和紙のページ", "真鍮の留め具"]
+    
+    dimensions_weight:
+      type: "string"
+      min_length: 10
+      max_length: 150
+      description: "サイズ・重量・形状"
+      examples:
+        - "直径5cm、厚さ1.5cm、重量約150g"
+        - "内径15.5mm、幅2mm、重さ3g"
+        - "縦20cm×横15cm×厚さ3cm、重量約400g"
+    
+    distinctive_features:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string"
+      description: "特徴的な部分・マーク・装飾・個性"
+      examples:
+        - ["裏蓋に「T.S. 1923」の刻印", "12時の位置にダイヤモンド", "鎖に小さな傷"]
+        - ["内側に「Forever M&D」の刻印", "バンドに細かい模様"]
+        - ["1ページ目に押し花", "ページの端に手書きのメモ", "しおり紐が青色"]
+
+  functional_aspects:
+    primary_function:
+      type: "string"
+      min_length: 10
+      max_length: 200
+      description: "主な機能・用途"
+      examples:
+        - "時刻の計測、装身具としての役割"
+        - "装身具、愛の証としての象徴"
+        - "個人的な記録・思い出の保存"
+    
+    operation_method:
+      type: "string"
+      min_length: 10
+      max_length: 300
+      description: "使用方法・操作法・扱い方"
+      examples:
+        - "竜頭を引いて針を合わせ、押し込んで動作開始。チェーンでベストのポケットに装着"
+        - "薬指にはめて着用。サイズが合わない場合は調整が必要"
+        - "留め具を外してページを開く。インクペンまたは鉛筆で記入"
+    
+    performance_capability:
+      type: "string"
+      min_length: 10
+      max_length: 200
+      description: "性能・能力・効果・品質"
+      examples:
+        - "機械式で±30秒/日の精度、24時間駆動"
+        - "プラチナ製で変色せず、ダイヤモンドの輝きは永続的"
+        - "和紙のため長期保存に適している、インクの滲みが少ない"
+    
+    limitations_constraints:
+      type: "array"
+      min_items: 1
+      max_items: 4
+      item_type: "string"
+      description: "制限・制約・弱点・注意点"
+      examples:
+        - ["湿気に弱い", "強い磁気で狂う", "定期的な手入れが必要"]
+        - ["衝撃で石が外れる可能性", "化学薬品で変色", "サイズ変更に限界"]
+        - ["水に濡れると滲む", "直射日光で変色", "虫害の可能性"]
+
+  condition_status:
+    current_condition:
+      type: "string"
+      allowed_values: ["新品同様", "良好", "普通", "やや劣化", "要修理", "破損"]
+      description: "現在の状態・品質レベル"
+      examples:
+        - "良好"
+        - "やや劣化"
+        - "普通"
+    
+    wear_damage:
+      type: "string"
+      min_length: 10
+      max_length: 300
+      description: "摩耗・損傷・劣化の具体的状況"
+      examples:
+        - "ケースに小さな擦り傷、チェーンの一部が緩んでいる"
+        - "バンドに軽微な擦り傷、石に曇りなし"
+        - "表紙の角が擦れて革が薄くなっている、ページに軽微なシミ"
+    
+    functionality_status:
+      type: "string"
+      min_length: 5
+      max_length: 200
+      description: "機能の動作状況・不具合"
+      examples:
+        - "正常に動作、時々止まることがある"
+        - "問題なく着用可能"
+        - "留め具がやや緩い、ページはすべて使用可能"
+    
+    maintenance_history:
+      type: "string"
+      min_length: 5
+      max_length: 200
+      description: "手入れ・修理・メンテナンスの履歴"
+      examples:
+        - "5年前にオーバーホール済み、定期的に乾拭き"
+        - "購入時にサイズ調整、月1回の清拭"
+        - "特別な手入れはしていない、時々ページを開いて風通し"
+
+  sensory_experience:
+    visual_qualities:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "視覚的印象・美しさ・色彩"
+      examples:
+        - "夕日に照らされると温かな金色に輝く"
+        - "光の角度によって虹色の輝きを見せる"
+        - "深い緑色が落ち着いた印象を与える"
+    
+    tactile_qualities:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "触感・手触り・重み・温度感"
+      examples:
+        - "ひんやりとした金属の感触、適度な重量感"
+        - "滑らかな金属表面、軽やかな装着感"
+        - "柔らかな革の手触り、ページのざらざら感"
+    
+    auditory_qualities:
+      type: "string"
+      min_length: 5
+      max_length: 150
+      description: "音・響き（該当する場合は「無音」も記載）"
+      examples:
+        - "カチカチという規則正しい秒針の音"
+        - "無音"
+        - "ページをめくる時のかすかな音"
+    
+    olfactory_qualities:
+      type: "string"
+      min_length: 5
+      max_length: 150
+      description: "匂い・香り（該当しない場合は「無臭」も記載）"
+      examples:
+        - "かすかに古い油と金属の匂い"
+        - "無臭"
+        - "古い革と紙の匂い、わずかにインクの香り"
+
+  narrative_function:
+    plot_role:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "物語での役割・機能・重要性"
+      examples:
+        - "過去と現在を繋ぐ重要な手がかり。祖父の秘密を解く鍵となる"
+        - "母から娘への愛の継承を象徴。主人公の成長と共に輝きを増す"
+        - "失われた記憶を呼び覚ます触媒。クライマックスで真実が明かされる"
+    
+    character_connection:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "キャラクターとの関係性・絆・相互作用"
+      examples:
+        - "祖父との思い出を共有する特別な存在。主人公の成長の証人"
+        - "母娘間の愛情の象徴。世代を超えた絆を物理的に表現"
+        - "主人公の内面世界への扉。自己発見の重要な手段"
+    
+    dramatic_significance:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "劇的効果・感情的インパクト・物語への影響"
+      examples:
+        - "発見の瞬間に物語が動く。真実の暴露で読者の心を揺さぶる"
+        - "継承の瞬間に成長を実感。家族の愛を確信する感動的シーン"
+        - "記憶回復で過去が蘇る。主人公の運命を決定づける重要性"
+
+# オプションフィールド定義（物語機能・背景詳細）
+optional_fields:
+  # 物語機能詳細
+  narrative_details:
+    symbolic_meaning:
+      type: "string"
+      min_length: 10
+      max_length: 200
+      description: "象徴的な意味・メタファー・テーマ性"
+      examples:
+        - "時の流れ、世代を超えた絆、失われた価値観"
+        - "永遠の愛、家族の絆、女性の強さ"
+        - "記憶の宝庫、内なる世界、秘密の共有"
+
+  # 歴史的背景
+  historical_context:
+    origin_story:
+      type: "string"
+      min_length: 50
+      max_length: 500
+      description: "由来・起源・製造背景・誕生の物語"
+      examples:
+        - "大正12年、祖父が新入社員時代に初任給で購入。当時としては贅沢品だったが、「時間を大切にする男になれ」という父の教えを胸に決意して買った。"
+        - "昭和28年、両親が結婚式で交わした指輪。戦後の復興期、物資不足の中で父が苦労して入手したプラチナ。母への愛の証として一生を捧げた。"
+        - "明治時代の文豪が愛用した日記帳。最愛の人への想いを綴り続けたが、結ばれることなく生涯を終えた。古書店で偶然発見された。"
+    
+    previous_owners:
+      type: "array"
+      min_items: 0
+      max_items: 5
+      description: "過去の所有者・継承の歴史"
+      examples:
+        - - name: "祖父（太郎）"
+            period: "1923年-1987年"
+            relationship: "初代所有者"
+            significance: "生涯の愛用品として64年間使用"
+          - name: "母（Mary）"
+            period: "1953年-2018年"
+            relationship: "父からの結婚指輪"
+            significance: "65年間変わらぬ愛の証として着用"
+    
+    significant_events:
+      type: "array"
+      min_items: 0
+      max_items: 5
+      item_type: "string"
+      description: "そのオブジェクトに関連する重要な出来事"
+      examples:
+        - ["祖父の就職祝いでの購入", "戦時中の疎開で唯一持参", "祖父の最期に孫への継承"]
+        - ["両親の結婚式での交換", "母の入院時も外さず", "臨終時の娘への託し"]
+        - ["文豪の恋愛時代の記録", "古書店での発見", "研究者による内容解読"]
+    
+    cultural_journey:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "文化的な旅路・時代的変遷・社会的背景"
+      examples:
+        - "大正ロマンの時代から平成まで、日本の近現代史と共に歩んできた時計"
+        - "戦後復興から高度経済成長、バブル崩壊まで母の人生と共にあった指輪"
+        - "明治文学の黄金期から現代まで、恋愛観の変遷を見つめ続けた日記"
+
+  # 関係性・所有
+  relationship_dynamics:
+    ownership_history:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "所有関係の変遷・継承の経緯"
+      examples:
+        - "祖父→父（遺産として）→主人公（大学進学時の贈り物として）"
+        - "両親の共有財産→母の個人所有→主人公（遺品として継承）"
+        - "古書店での偶然の発見→主人公が購入→研究対象として保管"
+    
+    emotional_bonds:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "感情的な結びつき・心理的意味合い"
+      examples:
+        - "祖父への憧れと責任感。持つたびに「立派な大人になれ」という声が聞こえる"
+        - "母への感謝と喪失感。着けることで母がそばにいるような安心感を得る"
+        - "未知の恋人への共感と羨望。純粋な愛への憧れと現実への複雑な想い"
+    
+    social_implications:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "社会的な意味合い・ステータス・評価"
+      examples:
+        - "アンティーク時計として希少価値あり、時計愛好家からの注目"
+        - "シンプルながら上質、品格のある女性の象徴として周囲が認識"
+        - "文学的価値のある資料として学術関係者から関心"
+    
+    inheritance_legacy:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "継承・遺産としての価値・次世代への意味"
+      examples:
+        - "家族の伝統と価値観を次世代に伝える重要な役割"
+        - "愛の継承、女性の生き方のモデルとして娘に託したい"
+        - "恋愛文学の貴重な資料として後世に残すべき文化遺産"
+
+  # 実用的詳細
+  practical_details:
+    acquisition_method:
+      type: "string"
+      min_length: 10
+      max_length: 200
+      description: "入手方法・経路・購入/取得の詳細"
+      examples:
+        - "祖父の遺品整理時に発見、家族会議で主人公が継承"
+        - "母の遺言により主人公が単独相続"
+        - "神保町の古書店で偶然発見、店主の説明に感動して購入"
+    
+    market_value:
+      type: "string"
+      min_length: 10
+      max_length: 150
+      description: "市場価値・希少性・金銭的評価"
+      examples:
+        - "アンティーク市場で15-20万円程度、状態により変動"
+        - "素材価値は3-5万円、感情的価値は計り知れない"
+        - "古書としては5万円程度、文学的価値は専門家でなければ不明"
+    
+    maintenance_requirements:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string"
+      description: "手入れ・保管の要件・注意事項"
+      examples:
+        - ["月1回の乾拭き", "湿気を避けた保管", "3年毎のオーバーホール"]
+        - ["着用後の清拭", "化学薬品を避ける", "専用ケースでの保管"]
+        - ["直射日光を避ける", "湿度管理", "定期的な虫干し"]
+    
+    legal_status:
+      type: "string"
+      min_length: 10
+      max_length: 200
+      description: "法的地位・権利関係・所有権の状況"
+      examples:
+        - "合法的相続により主人公の正当な所有物"
+        - "遺産分割協議により主人公の単独所有が確定"
+        - "適法な売買契約により主人公が所有権取得"

@@ -1,0 +1,350 @@
+# シーン詳細スキーマ
+# 物語の個別シーン構築・コンテ設計用（7段階ワークフローのStage 5）
+# v1.0.0: 初版作成・プロット連携・要素統合対応
+
+schema_name: "story_scene"
+schema_version: "1.0.0"
+description: "物語の個別シーン設計（プロットから実際のシーンへの具体化）"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "scene"
+    - "fiction"
+    - "creative-writing"
+    - "screenplay"
+    - "dialogue"
+  category: "narrative"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報（スキーマ固有の実用情報）
+classification:
+  applicable_genres:
+    - "all"  # 全ジャンル対応
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "short-story"
+    - "scene-writing"
+    - "screenplay"
+    - "detailed-planning"
+  required_knowledge:
+    - "plot_schema.yamlでのプロット設計完了"
+    - "character/location/object設計完了"
+    - "シーン構築の基本理解"
+  workflow_stage: "scene_development"
+  related_schemas:
+    - "plot"
+    - "character"
+    - "location"
+    - "object"
+    - "style"
+
+# テスト設定
+test_file: ["test_schema.py", "test_textlint.py"]
+pytest_command: "python3 -m pytest workspace/library/tests/schema_validation.py --target-file [対象ファイル] --schema workspace/library/schemas/novels/scene_schema.yaml -v -s --tb=short"
+textlint_command: "python3 -m pytest workspace/library/tests/textlint_quality.py --target-file [対象ファイル] -v -s --tb=short"
+
+# 作成ガイダンス
+guidance: |
+  plot_schema.yamlで設計したプロット展開を、実際に執筆可能な
+  具体的なシーンレベルまで詳細化してください。
+  
+  各シーンはプロットの特定フェーズと明確に関連付け、
+  そのフェーズの目的を達成するための具体的な出来事・対話・描写を設計します。
+  
+  character/location/object_schema.yamlで定義した要素を効果的に活用し、
+  読者が映像として想像できるレベルの具体性を目指してください。
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ character_schema.yaml - 登場キャラクターの詳細設定
+     → 各キャラクターのspeech_patterns（口癖・語調）を必ず確認
+     → behavioral_patterns（行動の癖・習慣）を具体的に反映
+     → internal_conflict（内的葛藤）をシーンの心理描写に活用
+     → MBTI認知機能に基づく反応パターンを考慮
+  
+  ✅ location_schema.yaml - 舞台設定の詳細
+     → 空間の雰囲気・照明・音響などを感覚描写に反映
+  
+  ✅ object_schema.yaml - 重要アイテムの設定
+     → キャラクターとオブジェクトの相互作用を具体化
+  
+  ✅ plot_schema.yaml - プロット構造
+     → 該当フェーズの目的と感情アークを確認
+  
+  ✅ style_schema.yaml - 文体・表現方針
+     → 指定された文体に合わせて対話・描写を調整
+  
+  【活用チェックポイント】
+  ⚠️  キャラクターの台詞に口癖・語尾・語調の特徴が反映されているか？
+  ⚠️  各キャラクターの行動パターン（仕草・癖）が描写に含まれているか？
+  ⚠️  内的独白でキャラクター固有の思考・葛藤が表現されているか？
+  ⚠️  感情変化が段階的で、キャラクターの性格と一貫しているか？
+
+# 必須フィールド定義（シーン設計の骨格）
+required_fields:
+  # シーン識別情報
+  scene_identification:
+    scene_number:
+      type: "integer"
+      min_value: 1
+      max_value: 100
+      description: "シーン通し番号（執筆順序）"
+      examples: [1, 2, 3, 15, 23]
+    
+    scene_title:
+      type: "string"
+      min_length: 3
+      max_length: 100
+      description: "シーンタイトル（内容を表す短い見出し）"
+      examples:
+        - "書庫での運命的な出会い"
+        - "記憶水晶の覚醒"
+        - "境界の橋での最終対決"
+        - "真実の告白"
+        - "新しい出発"
+    
+    related_plot_phase:
+      type: "integer"
+      min_value: 1
+      max_value: 7
+      description: "対応するプロットフェーズ番号（plot_schema.yamlとの連携）"
+      examples: [1, 3, 5]
+    
+    plot_phase_purpose:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "このシーンがプロットフェーズで果たす具体的役割"
+      examples:
+        - "【予兆フェーズ】主人公と敵対者の価値観の違いを明確に提示"
+        - "【挫折フェーズ】仲間との信頼関係が破綻し、孤立状態を作り出す"
+        - "【解決フェーズ】新しい価値観による問題解決と関係性修復"
+
+  # シーン構成要素
+  scene_content:
+    setting_location:
+      type: "string"
+      min_length: 5
+      max_length: 100
+      description: "シーンの舞台となる場所（location_schema.yamlから選択・参照）"
+      examples:
+        - "賢者の書庫・中央閲覧室"
+        - "アストラル・プラザ・局長室"
+        - "境界の橋・中央部"
+        - "リアのアパート・居間"
+    
+    time_setting:
+      type: "string"
+      max_length: 100
+      description: "時刻・季節・天候等の時間的設定"
+      examples:
+        - "夕暮れ時、秋の雨上がり"
+        - "真夜中、静寂に包まれた時間"
+        - "朝の陽光が差し込む穏やかな時間"
+        - "嵐の夜、雷鳴が響く中"
+    
+    active_characters:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string"
+      description: "このシーンに登場するキャラクター（character_schema.yamlから参照）"
+      examples:
+        - ["リア", "ゼノン"]
+        - ["リア", "ガイオン", "アーカイブの管理人"]
+        - ["ゼノン", "部下たち"]
+    
+    key_objects:
+      type: "array"
+      min_items: 0
+      max_items: 3
+      item_type: "string"
+      description: "シーンで重要な役割を果たすアイテム（object_schema.yamlから参照）"
+      examples:
+        - ["エーテル・コンダクター", "古い魔法書"]
+        - ["記憶水晶"]
+        - ["約束の指輪"]
+        - []  # オブジェクトが重要でない場合
+    
+    main_events:
+      type: "array"
+      min_items: 1
+      max_items: 5
+      item_type: "string"
+      description: "シーンで起こる主要な出来事・アクション"
+      examples:
+        - ["リアが禁書エリアに侵入", "ゼノンが現れて制止", "価値観の対立が表面化"]
+        - ["記憶水晶が突然光を放つ", "過去の映像が浮かび上がる", "全員が真実を知る"]
+        - ["ガイオンが重要な情報を提供", "リアが新たな決意を固める"]
+    
+    dialogue_highlights:
+      type: "array"
+      min_items: 0
+      max_items: 5
+      description: "重要な台詞・会話（キャラクター性格・テーマ表現・情報開示）"
+      examples:
+        - - speaker: "リア"
+            line: "「知識は誰かが独占するものじゃない。みんなが真実にアクセスする権利がある」"
+            purpose: "主人公の価値観を明確に表明"
+          - speaker: "ゼノン"
+            line: "「君は何も分かっていない。その知識がどれだけの犠牲を生んだか」"
+            purpose: "敵対者の立場と過去の示唆"
+        - - speaker: "ガイオン"
+            line: "「時には、知らない方が幸せなこともある。でも君なら...」"
+            purpose: "情報提供者としての複雑な立場"
+
+  # 物語機能
+  narrative_function:
+    plot_advancement:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "このシーンがプロット進行に与える具体的貢献"
+      examples:
+        - "主人公と敵対者の根本的価値観の違いを読者に明示。この対立が物語全体を貫く中心軸となることを確立。"
+        - "隠されていた真実の一部を開示し、キャラクターたちの関係性を根本的に変化させる転換点を作る。"
+        - "主人公の成長を決定づける重要な決断の場面。新しい価値観による行動選択を示す。"
+    
+    character_development:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "キャラクターの成長・変化への影響"
+      examples:
+        - "リアが自分の信念を言語化することで、より確固たる意志を持つ。一方で敵対者の複雑さも理解し始める。"
+        - "ゼノンの過去の苦悩が明らかになり、単純な悪役から複雑な人物へと読者の理解が深まる。"
+        - "ガイオンが中立的立場から主人公支援へと立場を変える重要な変化点。"
+    
+    theme_expression:
+      type: "string"
+      min_length: 30
+      max_length: 300
+      description: "作品テーマの表現・深化への寄与"
+      examples:
+        - "知識へのアクセス権という中心テーマを、具体的な対立を通じて読者に印象づける。"
+        - "新旧価値観の調和というテーマを、世代の異なるキャラクター間の理解を通じて表現。"
+        - "正義と秩序のバランスという複雑なテーマを、両者の視点を公平に描くことで深化。"
+
+# オプションフィールド定義（詳細技法・演出）
+optional_fields:
+  # 技術的詳細
+  technical_details:
+    pov_character:
+      type: "string"
+      max_length: 50
+      description: "視点キャラクター（このシーンの語り手・視点の中心）"
+      examples:
+        - "リア（一人称視点）"
+        - "三人称・リア視点"
+        - "三人称全知"
+        - "ゼノン視点"
+    
+    mood_atmosphere:
+      type: "string"
+      min_length: 20
+      max_length: 200
+      description: "シーンの雰囲気・ムード・感情的トーン"
+      examples:
+        - "緊張感に満ちた対立的雰囲気。知的な議論の中に隠された感情的な温度差。"
+        - "神秘的で厳粛な雰囲気。過去と現在が交錯する不思議な空間。"
+        - "希望と不安が入り混じった、新たな出発への期待感。"
+    
+    pacing_notes:
+      type: "string"
+      max_length: 200
+      description: "テンポ・リズム・時間の流れ方"
+      examples:
+        - "最初はゆっくりとした探索、対立発生で急激に加速、最後は余韻を残してフェードアウト"
+        - "一定のテンポで進行、クライマックスで時間を停止させるような演出"
+        - "短いやりとりで素早く展開、読者を巻き込む緊迫感"
+    
+    sensory_details:
+      type: "array"
+      max_items: 5
+      item_type: "string"
+      description: "五感に訴える具体的な描写要素"
+      examples:
+        - ["古い羊皮紙のかすかな匂い", "エーテル・コンダクターの微細な振動", "足音が響く石造りの床"]
+        - ["雨上がりの清涼な空気", "記憶水晶の温かい光", "衣擦れの音"]
+        - ["コーヒーの香り", "暖炉の炎の音", "柔らかなソファの感触"]
+    
+    foreshadowing:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "このシーンに仕込む伏線・暗示"
+      examples:
+        - ["ゼノンの表情に一瞬現れる迷い", "書庫の奥に見える封印された扉"]
+        - ["ガイオンが隠している情報への言及", "記憶水晶の異常な反応"]
+        - ["約束の指輪の微細な変化", "遠くで響く不吉な音"]
+
+  # 演出・表現技法
+  dramatic_techniques:
+    conflict_visualization:
+      type: "string"
+      max_length: 200
+      description: "対立・葛藤の視覚的・感覚的表現方法"
+      examples:
+        - "物理的距離と心理的距離の対比。近くにいるが心は遠い状況を空間配置で表現。"
+        - "光と影の対比で、価値観の違いを視覚的に演出。"
+        - "音の対比（静寂vs騒音）で内面の葛藤を表現。"
+    
+    emotional_beats:
+      type: "array"
+      max_items: 5
+      description: "感情の変化ポイント・読者の心を動かす瞬間"
+      examples:
+        - - timing: "シーン前半"
+            emotion: "好奇心・期待"
+            trigger: "禁書エリアの発見"
+          - timing: "対立発生時"
+            emotion: "緊張・不安"
+            trigger: "ゼノンの突然の登場"
+          - timing: "シーン終盤"
+            emotion: "理解・複雑さ"
+            trigger: "敵対者の人間性の垣間見え"
+    
+    symbolic_elements:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "シーン内の象徴的要素・メタファー"
+      examples:
+        - ["閉じられた扉（隠された真実）", "光と影（善悪の曖昧さ）"]
+        - ["橋（対立する価値観の架け橋）", "流れる水（時間と変化）"]
+        - ["鏡（自己認識）", "鍵（問題解決の手がかり）"]
+
+  # 実用的情報
+  production_notes:
+    estimated_wordcount:
+      type: "integer"
+      min_value: 100
+      max_value: 3000
+      description: "想定文字数"
+      examples: [800, 1200, 1500]
+    
+    writing_challenges:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "執筆時の注意点・課題"
+      examples:
+        - ["両者の主張を公平に描く", "説明的にならず自然な対話で進める"]
+        - ["神秘的雰囲気を保ちつつ具体性も確保", "過去の情報開示のタイミング"]
+        - ["感動的だが説教臭くならない表現", "希望的でありつつ現実的な描写"]
+    
+    key_research_needs:
+      type: "array"
+      max_items: 3
+      item_type: "string"
+      description: "執筆前に調べるべき事項"
+      examples:
+        - ["古代魔法の設定詳細", "図書館の建築様式"]
+        - ["魔法統制局の組織構造", "権力者の心理描写技法"]
+        - ["和解シーンの文学的表現例", "橋の象徴的意味の研究"]

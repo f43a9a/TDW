@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Overcoming the Monster × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Overcoming the Monster × Emotional"
+  pattern_id: "overcoming_monster_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "OvercomingTheMonster"  # 怪物退治
+    message_type: "感情的"  # Emotional
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "overcoming_monster"
+    - "emotional"
+    - "love_power"
+    - "protection"
+    - "sacrifice"
+    - "bonds"
+
+# パターン概要
+concept: "怪物との戦いを舞台に、愛や友情、喪失といった感情の普遍性を描く人間ドラマ。愛する者を守る意志が最大の力となる"
+
+central_theme: "愛の力、守る意志、感情的絆、犠牲の尊さ"
+
+target_message: "真の強さは愛から生まれる。大切な人を守りたいという純粋な想いこそが、どんな怪物にも勝る力となる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "主人公 vs 怪物（感情的動機を触媒とする対立）"
+    secondary: "守りたい人を脅かす様々な危険"
+  
+  internal_conflict:
+    primary: "守りたいという愛情 vs 失うことへの恐怖"
+    secondary: "自己保身の本能 vs 他者への献身"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "愛する者への脅威の出現"
+    pattern_role: ["【Overcoming Monster】脅威の発生", "【Emotional】愛の動機確立"]
+    key_events:
+      - "怪物が主人公の愛する人（家族、恋人、仲間）を脅かす"
+      - "守りたいという強い感情的動機の芽生え"
+      - "愛する者との絆の深さの確認"
+    character_dynamics: "怪物 ⚔️ 主人公+守りたい人（脅威の対象）、愛情 → 主人公（行動原理）"
+    conflict_state: "脅威 ⚔️ 愛する者、守る意志 🤝 感情的絆"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "愛の力による初期勝利と絆の深化"
+    pattern_role: ["【Overcoming Monster】愛による力の発現", "【Emotional】絆の強化"]
+    key_events:
+      - "愛する者を守るための勇敢な戦い"
+      - "感情の力による予想以上の成功"
+      - "戦いを通じた二人の絆の更なる深化"
+    character_dynamics: "愛情 → 主人公（力の源泉）、主人公 ⚔️ 怪物（感情による優勢）"
+    conflict_state: "愛の力 🤝 戦闘能力、絆 🤝 相互信頼"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "関係の危機と感情的断絶"
+    pattern_role: ["【Overcoming Monster】戦力の分散", "【Emotional】愛の試練"]
+    key_events:
+      - "戦いの過程での誤解やすれ違い"
+      - "守りたい人との感情的な対立や断絶"
+      - "愛情よりも個人的な感情が優先される状況"
+    character_dynamics: "主人公 ⚔️ 守りたい人（感情的対立）、怪物 → 関係性の危機（利する状況）"
+    conflict_state: "誤解 ⚔️ 信頼、感情的混乱 ⚔️ 純粋な愛"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "喪失の恐怖と愛の真の試練"
+    pattern_role: ["【Overcoming Monster】最大の危機", "【Emotional】愛の真価が問われる"]
+    key_events:
+      - "愛する人を完全に失いかける絶望的状況"
+      - "戦う意味と力の源泉を見失う危機"
+      - "愛の真の意味と深さへの気づき"
+    character_dynamics: "喪失の恐怖 ⚔️ 愛の記憶（絶望 vs 希望）、怪物 ⚔️ 主人公（圧倒的優位）"
+    conflict_state: "絶望 ⚔️ 愛への信念、孤立 ⚔️ 愛の記憶"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "愛の力による奇跡的勝利"
+    pattern_role: ["【Overcoming Monster】愛による勝利", "【Emotional】感情的カタルシス"]
+    key_events:
+      - "純粋な愛の力による怪物への最終勝利"
+      - "愛する人との心の通じ合いと絆の再生"
+      - "愛の力が全てに勝ることの証明"
+    character_dynamics: "愛の力 ⚔️ 怪物（愛の勝利）、主人公 🤝 守りたい人（より深い調和）"
+    conflict_state: "真の愛 ⚔️ 全ての障害（愛の完全勝利）、永続的絆 🤝 平和"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "愛深く、献身的な守護者"
+  beloved: "主人公が心から愛し守りたい存在"
+  monster: "愛する者を脅かす感情的試練の具現"
+  bond_witness: "二人の絆を見守る証人"
+  love_challenger: "愛の純粋さを試す存在"
+
+object_types:
+  love_token: "愛の絆を象徴するアイテム"
+  memory_keeper: "大切な思い出を宿すもの"
+  protection_charm: "愛する者を守るお守り"
+
+location_functions:
+  sanctuary: "愛する者と過ごす安らぎの場所"
+  separation_ground: "別れや対立が起こる場所"
+  trial_arena: "愛が試される戦いの場"
+  reunion_space: "感動的な再会・和解の場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "愛情を具体的で感動的な行動で表現する"
+    - "感情の起伏を読者が共感できるよう描く"
+    - "愛する者同士の関係性を丁寧に築く"
+    - "愛の力の勝利を説得力をもって描写する"
+  
+  common_pitfalls:
+    - "感情表現が陳腐で一辺倒"
+    - "愛する者のキャラクターが薄い"
+    - "愛の力が都合よく働きすぎる"
+    - "感動の押し売りになる"
+  
+  success_keys:
+    - "読者の心に響く普遍的な愛の形"
+    - "自然で説得力のある感情の流れ"
+    - "愛の力の論理的・感情的説得力"
+    - "心から感動できる愛の勝利"
+
+# 参考事例
+reference_examples:
+  literary: "美女と野獣（愛による怪物の変容）"
+  modern: "モンスターズ・インク（愛による恐怖の克服）"
+  case_study: "愛する者を守る意志が力となる感動の物語パターン"

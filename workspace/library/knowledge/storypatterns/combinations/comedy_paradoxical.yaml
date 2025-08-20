@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Paradoxical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Paradoxical"
+  pattern_id: "comedy_paradoxical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "逆説的"  # Paradoxical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "paradoxical"
+    - "ironic_humor"
+    - "unexpected_wisdom"
+    - "comic_reversal"
+    - "satirical_insight"
+
+# パターン概要
+concept: "コメディの笑いと混乱の中で、皆が期待したものとは正反対の結果や発見がもたらされ、最終的には皮肉な形で幸福や真実に到達する物語。笑いの中に深い洞察が隠されている"
+
+central_theme: "皮肉な最善の結果、逆説的な真実、笑いの中の知恵、期待の裏切り"
+
+target_message: "人生の最高の喜びや真実は、しばしば私たちが期待したものとは正反対の形でやってくる。笑いと混乱の中でこそ、人生の皮肉な美しさや意外な知恵が発見される"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "登場人物たちの期待 vs 現実の結果の逆転"
+    secondary: "計画や目標 vs 予想外の展開や結果"
+  
+  internal_conflict:
+    primary: "理想的な結果への執着 vs 予想外の幸福への開放性（軽微）"
+    secondary: "コントロールへの欲望 vs 流れに身を任せる柔軟性"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "明確な期待と計画を持った登場人物たちの登場"
+    pattern_role: ["【Comedy】日常の設定と登場人物", "【Paradoxical】後に覆される前提の確立"]
+    key_events:
+      - "各登場人物が明確な目標や期待を持って登場"
+      - "一見合理的で予測可能な計画や状況の設定"
+      - "各人の期待や計画が明確に示される安定期"
+    character_dynamics: "登場人物 → 明確な目標（後の逆転の前提）、各人の計画 → 予想可能な未来（逆説的展開の基盤）"
+    conflict_state: "各人の計画 🤝 予想可能な未来、現実 → 期待通りの始まり"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "計画が順調に進み期待が高まる時期"
+    pattern_role: ["【Comedy】初期の順調な展開", "【Paradoxical】期待の高まり（逆転の予備）"]
+    key_events:
+      - "各登場人物の計画や期待が順調に進展"
+      - "小さな成功や順調な展開で自信と期待が高まる"
+      - "登場人物たちが目標達成に向けて楽観的になる"
+    character_dynamics: "登場人物 🤝 順調な進展（楽観的な気持ち）、計画 → 期待通りの進行（逆転の前の高揚）"
+    conflict_state: "期待 🤝 現実の一致、楽観的展望 → 自信の高まり"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "予想外の展開と計画の歪みの始まり"
+    pattern_role: ["【Comedy】コメディ的混乱の始まり", "【Paradoxical】期待と現実のズレの顕在化"]
+    key_events:
+      - "予想しなかった状況や人物の登場で計画が乱れ始める"
+      - "登場人物たちの努力が裏目に出たり、意外な結果を生む"
+      - "最初の期待や計画が方向性を失い始める"
+    character_dynamics: "予想外の状況 ⚔️ 登場人物の計画（コメディ的混乱）、努力 ⚔️ 意外な結果（皮肉の前兆）"
+    conflict_state: "計画 ⚔️ 予想外の展開、期待 ⚔️ 現実のズレ"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "完全な混乱と期待の完全な裸切り"
+    pattern_role: ["【Comedy】最大のコメディ的混乱", "【Paradoxical】期待の完全な逆転"]
+    key_events:
+      - "全ての計画が完全に裸切り、登場人物たちは混乱の渦中"
+      - "期待していたものとは正反対の状況や結果が発生"
+      - "最も望まない結果や最も不安に思っていたことが現実に"
+    character_dynamics: "最大の混乱 ⚔️ 登場人物（絶望的状態）、期待 ⚔️ 正反対の現実（最大の皮肉）"
+    conflict_state: "混乱 ⚔️ コントロールの完全な喪失、期待 ⚔️ 皮肉な現実"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "皮肉な形での幸福な結末と逆説的な知恵"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Paradoxical】逆説的な幸福の発見"]
+    key_events:
+      - "混乱の中から、期待とは違うがより良い結果が生まれる"
+      - "登場人物たちが求めていたものは実は最初から持っていたことに気づく"
+      - "皮肉だが深い知恵と、予想以上の幸福な結末"
+    character_dynamics: "登場人物 🤝 逆説的な幸福（皮肉な調和）、混乱 → 意外な知恵（逆説的な発見）"
+    conflict_state: "期待の裏切り 🤝 より大きな幸福（皮肉な統合）、混乱 → 真の秩序"
+
+# 登場要素テンプレート
+character_archetypes:
+  planning_protagonist: "明確な計画や期待を持つ主人公"
+  mismatched_pairs: "お互いに適さないと思っているカップルや組み合わせ"
+  chaos_catalyst: "予想外の混乱を引き起こす意外な人物"
+  wise_fool: "愚かに見えるが実は深い知恵を持つ人物"
+  ironic_observer: "状況の皮肉さを指摘する観察者"
+
+object_types:
+  failed_plans: "失敗した計画や期待外れの結果"
+  unexpected_gifts: "予想しなかった好意的な出来事や物"
+  ironic_solutions: "問題を皮肉な方法で解決する手段"
+
+location_functions:
+  orderly_beginning: "秩序だった最初の環境や状況"
+  chaos_center: "混乱と笑いの中心となる場所"
+  revelation_space: "皮肉な真実や知恵が明らかになる場"
+  ironic_paradise: "期待とは違うがより幸せな結末の場"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "読者も騙されるような絶妙な期待の設定"
+    - "コメディの笑いと皮肉の深さを両立させる"
+    - "登場人物の魅力的でリアルな描写"
+    - "逆説的な結末に深い意味や満足感を込める"
+  
+  common_pitfalls:
+    - "笑いだけで皮肉な深みがない"
+    - "逆説が単なるどんでん返しで終わる"
+    - "登場人物がステレオタイプすぎる"
+    - "結末が都合が良すぎて面白みがない"
+  
+  success_keys:
+    - "読者が期待したくなる魅力的な登場人物"
+    - "笑いの中に含まれる深い洞察"
+    - "絶妙なタイミングでの逆説的展開"
+    - "心から満足できる皮肉な幸福"
+
+# 参考事例
+reference_examples:
+  literary: "シェイクスピアのコメディ（間違いが生む意外な幸福）"
+  modern: "プリンセス・ブライド（お籽話の皮肉な逆転）"
+  case_study: "期待と現実の皮肉な逆転を通じた笑いと知恵の発見物語パターン"

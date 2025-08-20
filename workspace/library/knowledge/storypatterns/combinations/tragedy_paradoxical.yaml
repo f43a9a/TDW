@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Tragedy × Paradoxical
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Paradoxical"
+  pattern_id: "tragedy_paradoxical"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "逆説的"  # Paradoxical
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "paradoxical"
+    - "good_intentions"
+    - "unintended_consequences"
+    - "moral_complexity"
+    - "ironic_reversal"
+
+# パターン概要
+concept: "主人公の美徳や善意が、皮肉にも最悪の事態を引き起こしてしまう悲劇。「正しいこと」が必ずしも良い結果を生まないことを示す皮肉な物語"
+
+central_theme: "善意の逆説、意図せざる結果、世界の複雑さ、道徳の限界"
+
+target_message: "どんなに純粋な動機でも、複雑な世界では予期せぬ悲劇を招くことがある。善意だけでは世界を救えない現実の残酷さを知る"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "理想を追求する主人公 vs 彼の善意を裏切る、複雑な世界の現実"
+    secondary: "純粋な動機 vs 予測不可能な結果"
+  
+  internal_conflict:
+    primary: "貫きたい理想 vs 悪化し続ける現実（物語の核）"
+    secondary: "自己の正しさへの確信 vs 結果への疑念と後悔"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "純粋な動機による正義の行動開始"
+    pattern_role: ["【Tragedy】理想への出発", "【Paradoxical】善意の確立"]
+    key_events:
+      - "社会的不正や問題に対する主人公の強い義憤"
+      - "世界を良くしようとする純粋で高潔な動機"
+      - "正義感に基づく最初の行動の実行"
+    character_dynamics: "主人公 🤝 善意の行動（純粋な調和）、不正 ⚔️ 主人公の正義感"
+    conflict_state: "理想 🤝 行動、善意 🤝 社会への働きかけ"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "善行の成功と正しさの確信"
+    pattern_role: ["【Tragedy】一時的な栄光", "【Paradoxical】成功の錯覚"]
+    key_events:
+      - "善意の行動が一時的に成功を収める"
+      - "周囲からの称賛と自分の正しさへの確信"
+      - "より大きな善を実現しようという意欲の高まり"
+    character_dynamics: "主人公 🤝 世界の現実（一時的調和の錯覚）、成功 → 主人公の確信（慢心の芽生え）"
+    conflict_state: "成功 🤝 自信、理想 🤝 現実への楽観"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "意図せざる悪影響の発生と現実の複雑さ"
+    pattern_role: ["【Tragedy】運命的な転換点", "【Paradoxical】逆説の始まり"]
+    key_events:
+      - "善意の行動が予期せぬ悪影響を生み始める"
+      - "問題がより複雑化し、事態が悪化する兆候"
+      - "自分の行動への最初の疑問と困惑"
+    character_dynamics: "善意の行動 ⚔️ 世界の現実（複雑さとの衝突）、主人公 ⚔️ 意図せざる結果（困惑と抵抗）"
+    conflict_state: "善意 ⚔️ 複雑な現実、理想 ⚔️ 予期せぬ結果"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "善意による破滅的結果の完成"
+    pattern_role: ["【Tragedy】致命的な選択", "【Paradoxical】完全な逆転"]
+    key_events:
+      - "善行を貫こうとすればするほど状況が悪化"
+      - "無実の人々が主人公の行動により不幸になる"
+      - "理想と現実の完全な乖離状態"
+    character_dynamics: "善意の行動 → 悲劇（直接的因果関係）、主人公 ⚔️ 自己の行動（自己嫌悪と混乱）"
+    conflict_state: "善意 ⚔️ 悲劇的結果、理想の純粋さ ⚔️ 現実の残酷さ"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "善意による完全な破滅と皮肉な教訓"
+    pattern_role: ["【Tragedy】破滅の完成", "【Paradoxical】逆説的な悟り"]
+    key_events:
+      - "主人公の善意の行動が最終的に完全な破滅を引き起こす"
+      - "理想を追求した結果としての皮肉な結末"
+      - "善意の限界と世界の複雑さの残酷な提示"
+    character_dynamics: "主人公の理想 ⚔️ 世界の現実（理想の完全敗北）、破滅 → 教訓（皮肉な学び）"
+    conflict_state: "善意 ⚔️ 破滅（逆説的結果）、理想の純粋さ ⚔️ 世界の非情"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "理想に燃える純粋な善人"
+  innocent_victims: "主人公の行動により害を受ける無実の人々"
+  complex_world: "予測不可能で皮肉な現実そのもの"
+  warning_voice: "危険性を予見するが無視される賢者"
+  consequence_witness: "破滅的結果を目撃する観察者"
+
+object_types:
+  noble_cause: "主人公が追求する崇高な理想"
+  double_edged_tool: "善にも悪にもなりうる手段"
+  unintended_weapon: "善意が変化した破壊的結果"
+
+location_functions:
+  idealistic_starting: "理想に燃える出発地点"
+  complex_reality: "善意が複雑化する現実の場"
+  victims_ground: "無実の人々が害を受ける場所"
+  ironic_ending: "皮肉な結末を迎える最終地点"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "主人公の善意を読者が理解し共感できるよう描く"
+    - "意図せざる結果の連鎖を論理的に構築"
+    - "世界の複雑さを説得力を持って表現"
+    - "皮肉な結末に深い意味と教訓を込める"
+  
+  common_pitfalls:
+    - "主人公の善意が薄っぺらい"
+    - "悪い結果があまりに偶然的"
+    - "単なる不運な話になってしまう"
+    - "教訓が悲観的すぎる"
+  
+  success_keys:
+    - "読者が共感できる崇高な動機"
+    - "論理的で説得力のある因果関係"
+    - "世界の複雑さへの深い洞察"
+    - "希望を完全には失わない終わり方"
+
+# 参考事例
+reference_examples:
+  literary: "オセロ（イアーゴーの善意を装った悪意）"
+  modern: "レ・ミゼラブル（ジャベールの正義への執着）"
+  case_study: "善意が引き起こす皮肉な破滅のパターン"

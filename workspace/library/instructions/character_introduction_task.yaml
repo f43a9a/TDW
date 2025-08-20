@@ -1,0 +1,68 @@
+task_name: "キャラクター紹介記事作成"
+description: "小説キャラクターの魅力を読者に伝える紹介記事を、設定から記事構成、執筆まで段階的に作成"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "character"
+    - "article"
+    - "creative-writing"
+    - "introduction"
+    - "content-creation"
+  category: "content-creation"
+  last_updated: "2024-01-15"
+  author: "TDW Team"
+  file_type: "instructions"
+
+# 分類情報（タスク固有の実用情報）
+classification:
+  applicable_genres:
+    - "fantasy"
+    - "romance"
+    - "mystery"
+    - "slice-of-life"
+    - "historical"
+  skill_level: "beginner"
+  typical_use_cases:
+    - "character-spotlight"
+    - "fan-engagement"
+    - "author-blog"
+    - "marketing-material"
+  required_knowledge:
+    - "基本的な文章作成"
+    - "キャラクター設定の理解"
+    - "読者目線の文章構成"
+  task_complexity: "medium"
+  estimated_completion_time: "60-90分"
+
+artifacts:
+  - name: "キャラクター設定"
+    type: "yaml"
+    schema: "workspace/library/schemas/novels/character_schema.yaml"
+    reference_doc: null
+    output_path: "artifacts/characters/"
+    dependencies: []
+    
+    options: {}
+
+  - name: "記事構成案"
+    type: "yaml"
+    schema: "schemas/article_structure.yaml"
+    reference_doc: null
+    output_path: "artifacts/structure/"
+    dependencies: ["キャラクター設定"]
+    
+    options: {}
+
+  - name: "紹介記事本文"
+    type: "markdown"
+    schema: "schemas/introduction_article.yaml"
+    reference_doc: null
+    output_path: "artifacts/articles/"
+    dependencies: ["キャラクター設定", "記事構成案"]
+    
+    options: {}
+
+global_settings:
+  default_output_path: "artifacts/"
+  global_options: {}

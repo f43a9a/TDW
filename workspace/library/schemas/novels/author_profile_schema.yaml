@@ -1,0 +1,285 @@
+# 文章執筆スタイル定義 スキーマ
+# 小説執筆における具体的な文章技法・表現手法の定義用
+# v2.0.0: 文章の書き方・技法に特化した実用的スキーマ
+
+schema_name: "writing_style_definition"
+schema_version: "2.0.0"
+description: "小説執筆における文章技法、表現手法、文体の詳細定義"
+
+# メタデータ（ファイル管理・検索用）
+metadata:
+  tags:
+    - "writing-technique"
+    - "prose-style"
+    - "narrative-voice"
+    - "expression-method"
+    - "text-craft"
+  category: "writing_technique"
+  last_updated: "2025-08-20"
+  author: "TDW Team"
+  file_type: "schema"
+
+# 分類情報
+classification:
+  applicable_genres:
+    - "all"  # 全ジャンル対応
+  skill_level: "intermediate"
+  typical_use_cases:
+    - "prose_writing"
+    - "narrative_style_design"
+    - "dialogue_technique"
+    - "description_method"
+  required_knowledge:
+    - "基本的な文章技法"
+    - "日本語の文体知識"
+    - "小説の表現手法"
+  complexity: "medium"
+  related_schemas:
+    - "scene_schema"
+    - "style_schema"
+    - "character_schema"
+
+# テスト設定
+test_file: ["test_writing_style.py", "test_prose_technique.py"]
+pytest_command: "pytest workspace/library/tests/writing_style_validation.py -v"
+
+# 🚨 重要な依存関係・参照必須事項
+dependency_requirements: |
+  このスキーマを使用する前に、以下のスキーマを必ず作成・参照してください：
+  
+  【必須参照スキーマ】
+  ✅ overview_schema.yaml - 作品の基本設計
+     → central_theme（中心テーマ）と文体の関連性を確保
+     → target_length（目標文字数）に応じた文体密度設計
+  
+  【後続スキーマでの活用注意事項】
+  ⚠️  style_schema.yaml作成時は必ず以下を参照
+     → prose_technique（文章技法）を技術的設定に反映
+     → linguistic_register（言語レジスター）をtextlintルール選択に活用
+  
+  ⚠️  scene_schema.yaml作成時は以下を具体化
+     → dialogue_technique（対話技法）を台詞表現に適用
+     → narrative_technique（語り手技法）を地の文表現に反映
+     → atmosphere_creation（雰囲気作り）を感覚描写に活用
+
+# 作成ガイダンス
+guidance: |
+  小説執筆における具体的な文章技法と表現手法を定義します。
+  作家の人格ではなく、「どのように文章を書くか」「どのような表現を使うか」
+  「どのような文体で物語を綴るか」に焦点を当ててください。
+  
+  読者が実際に執筆する際の具体的な指針となるよう、
+  実用的で適用可能な技法を中心に設計してください。
+
+# 必須フィールド定義
+required_fields:
+  style_identification:
+    style_name:
+      type: "string"
+      min_length: 5
+      max_length: 50
+      description: "文体スタイルの名称"
+      examples:
+        - "叙情的描写重視型"
+        - "会話中心テンポ型"
+        - "詳細情景描写型"
+        - "内面心理探求型"
+    
+    style_category:
+      type: "string"
+      allowed_values: ["古典的文語調", "現代標準語調", "口語的親近調", "詩的叙情調", "簡潔実用調"]
+      description: "基本的な文体カテゴリ"
+      examples:
+        - "詩的叙情調"
+        - "現代標準語調"
+        - "口語的親近調"
+    
+    target_effect:
+      type: "string"
+      min_length: 30
+      max_length: 150
+      description: "この文体で目指す読者への効果"
+      examples:
+        - "読者の心に静かに響く余韻と美的感動を与える"
+        - "親しみやすさとテンポの良さで最後まで楽しく読ませる"
+        - "映像的な描写で読者の想像力を刺激し没入感を高める"
+
+  prose_technique:
+    sentence_structure:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "文の構造・長さ・リズムの特徴"
+      examples:
+        - "短文と長文を効果的に組み合わせ、緩急のあるリズムを作る。重要な場面では短文で緊張感を、情景描写では長文で余韻を演出。句読点を意識的に配置し、読者の息遣いを調整する。"
+        - "シンプルで読みやすい短文を基調とし、テンポよく展開。複雑な修辞は避け、誰でも理解しやすい文構造を心がける。会話文を多用してスピード感を維持。"
+    
+    vocabulary_choice:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "語彙選択の方針・言葉の使い方"
+      examples:
+        - "季節感のある美しい日本語を重視し、古典的な表現も自然に織り込む。漢字とひらがなのバランスを考慮し、視覚的にも美しい文章を目指す。抽象的な感情表現に長けた語彙を選択。"
+        - "現代的で親しみやすい語彙を中心とし、専門用語や古語は避ける。読者が日常で使う言葉に近く、感情移入しやすい表現を選ぶ。比喩は身近なものを使用。"
+    
+    description_method:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "描写・表現の手法"
+      examples:
+        - "五感を活用した具体的な描写で場面を立体的に表現。色彩、音、香り、質感を丁寧に描き、読者の感覚に直接訴える。比喩や象徴を効果的に使い、深層的な意味を込める。"
+        - "簡潔で要点を押さえた描写を心がけ、読者の想像力に委ねる部分を作る。行動や表情を中心とした描写で、キャラクターの個性と感情を表現。過度な装飾は避ける。"
+
+  dialogue_technique:
+    conversation_style:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "対話・会話の書き方の基本方針"
+      examples:
+        - "言葉にならない感情や微妙なニュアンスを重視。会話タグは最小限に抑え、行動や表情、間合いで心情を表現。自然な日本語の流れを大切にし、キャラクターの個性が会話から浮かび上がるよう工夫。"
+        - "現代的で自然な会話を基調とし、読者が親近感を持てる語り口。テンポを重視し、会話のリズムで場面の緊張感や和やかさを演出。キャラクター間の関係性が会話から明確に伝わるよう配慮。"
+    
+    speech_characterization:
+      type: "string"
+      min_length: 80
+      max_length: 250
+      description: "キャラクターごとの話し方の差別化手法"
+      examples:
+        - "年齢、社会的立場、性格を反映した語尾や言葉選びで個性を表現。方言や敬語の使い分けも効果的に活用。一人称の使い分けでキャラクターの内面を示唆。"
+        - "話し方のテンポや語彙レベルでキャラクターを区別。感情表現の仕方や間の取り方で、それぞれの個性を明確化。読者がセリフだけでも話者を特定できるよう工夫。"
+    
+    emotional_expression:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "感情表現の技法・アプローチ"
+      examples:
+        - "直接的な感情表現は控えめにし、情景や行動を通じて内面を表現。読者の想像力と共感を促す余白を大切にする。感情の複雑さや矛盾も丁寧に描き、人間らしさを演出。"
+        - "分かりやすく率直な感情表現を用い、読者がキャラクターに共感しやすいよう配慮。内的独白を効果的に使い、登場人物の心の動きを明確に提示。感情の変化を段階的に描写。"
+
+  narrative_technique:
+    point_of_view:
+      type: "string"
+      min_length: 80
+      max_length: 200
+      description: "視点・語り手の設定と使い分け"
+      examples:
+        - "三人称限定視点を基調とし、特定キャラクターの内面に寄り添う。必要に応じて視点を切り替え、多角的な描写を実現。読者との距離感を調整し、適度な客観性を保つ。"
+        - "一人称視点で読者との親密感を重視。語り手の個性と感情がそのまま文体に反映される。読者が主人公と一体化しやすい没入感のある語り口。"
+    
+    pacing_control:
+      type: "string"
+      min_length: 80
+      max_length: 200
+      description: "テンポ・リズムのコントロール手法"
+      examples:
+        - "場面に応じて文の長さと密度を調整。緊張場面では短文で加速、余韻場面では長文でゆったりと。改行や空白も効果的に活用し、読者の心拍を調整。"
+        - "一定のテンポを保ちつつ、重要な場面で意図的にリズムを変化。読者が飽きないよう、描写と会話のバランスを工夫。読みやすさを最優先に調整。"
+    
+    atmosphere_creation:
+      type: "string"
+      min_length: 100
+      max_length: 250
+      description: "雰囲気・ムード作りの手法"
+      examples:
+        - "季節や時間帯、天候を効果的に使い、場面の感情的トーンを設定。色彩語や音響表現で空間を立体的に演出。読者の五感に訴えかけ、没入感を高める。"
+        - "キャラクター間の距離感や緊張感を空間配置で表現。簡潔な環境描写で必要十分な雰囲気を作り、読者の想像力を活用。過度な装飾は避け、要点を明確に。"
+
+# オプションフィールド定義
+optional_fields:
+  advanced_techniques:
+    figurative_language:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "比喩・隠喩・象徴などの修辞技法"
+      examples:
+        - "自然現象を人間の感情と重ねた比喩を多用。季節の変化や天候を心情の象徴として活用し、読者の感性に直接訴えかける表現を好む。古典的な日本の美意識を現代的にアレンジ。"
+        - "日常的な物事や現代的なアイテムを比喩に使い、読者が親しみやすく理解しやすい表現を心がける。抽象的な概念よりも具体的で視覚的なイメージを優先。簡潔でインパクトのある表現を目指す。"
+    
+    rhythm_musicality:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "文章の音響・リズム・音楽性"
+      examples:
+        - "日本語の音の美しさを意識し、漢字とひらがなの組み合わせで視覚的リズムを作る。句読点のタイミングや文の長短で呼吸を調整。繰り返しや類音を効果的に使い、読み手の耳に心地よい音楽を届ける。"
+        - "シンプルでリズミカルな文体を重視し、読みやすさを優先。文の長さや段落の区切りでテンポをコントロールし、読者がスムーズにページをめくれるよう調整。音読しても心地よい流れを目指す。"
+    
+    stylistic_consistency:
+      type: "string"
+      min_length: 80
+      max_length: 250
+      description: "文体の一貫性保持の手法"
+      examples:
+        - "作品全体を通して同じトーンと語彙レベルを維持。キャラクターごとの個性は保ちつつ、地の文のスタイルは統一する。情景描写、心理描写、会話のバランスを一定に保ち、読者に安定感を与える。"
+        - "機能的で読みやすい文体を基本とし、必要に応じて緊張感や余韻を演出。キャラクターの視点や感情状態に合わせて簡潔さを調整しつつ、全体の統一感は失わない。"
+
+  technical_specifications:
+    paragraph_structure:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "段落構成・改行・空白の使い方"
+      examples:
+        - "一段落一テーマを基本とし、情景描写、心理描写、会話をバランスよく配置。段落間の空白を効果的に使い、読者の精神的な休憩と情景の切り替えを表現。長い段落と短い段落を意識的に交互配置。"
+        - "簡潔で読みやすい段落を心がけ、一段落は３～５文程度に抑える。違う視点や場面では明確に改行し、読者が状況を把握しやすいよう配慮。テンポの変化を段落の長さで表現。"
+    
+    linguistic_register:
+      type: "string"
+      min_length: 80
+      max_length: 200
+      description: "語域・敷衍その他言葉のレベル設定"
+      examples:
+        - "標準的な書き言葉を基調とし、会話ではキャラクターに合わせた方言や口調を使い分ける。古語や漢語も適度に取り入れ、品格と深みを演出しつつ、現代の読者にも理解しやすいバランスを保つ。"
+        - "現代的で親しみやすい口語表現を中心とし、幅広い年齢層にアピールする。専門用語や難しい漢字は避け、中学生でも理解できる語彙レベルを目指す。"
+    
+    editing_approach:
+      type: "string"
+      min_length: 100
+      max_length: 250
+      description: "推敲・校正の方針と手法"
+      examples:
+        - "初稿完成後、一定期間置いてから客観的な視点で推敲。読み上げでリズムや音響をチェックし、不自然な表現や冗長な部分を削除。キャラクターの一貫性や情景描写の精度を重点的に確認。"
+        - "書きながら同時に簡単な推敲を繰り返し、大きな修正は避ける。読みやすさとテンポを最優先とし、複雑すぎる表現はシンプルに変更。他者の意見を積極的に取り入れる。"
+
+  application_examples:
+    sample_prose:
+      type: "string"
+      min_length: 200
+      max_length: 500
+      description: "文体スタイルを体現した地の文のサンプル"
+      examples:
+        - "桜の花びらが春風に舞い散る。彼女は古い写真を手に取り、色褪せた画像の中で微笑む人々を見つめていた。時の流れは残酷でありながら、同時に優しくもある。記憶の中でだけ、彼らは永遠に若いままでいられるのだから。"
+        - "「やばい、完全に遅刻だ！」私は駅へと走った。いつものように余裕ぶっていたら、こんなことになる。電車に飛び乗ると、同じように慌てふためいた顔をした人がちらほら。現代社会って、みんな忙しすぎるよね。"
+    
+    sample_dialogue:
+      type: "string"
+      min_length: 150
+      max_length: 400
+      description: "対話スタイルを示す会話のサンプル"
+      examples:
+        - "「また、ここで」\n「はい」\n「偶然ですね」\n「...偶然でしょうか」\n彼の言葉に微かな迷いが含まれていた。彼女はそれに気づかないふりをして、桜の木を見上げた。"
+        - "「えー、マジで？それはやばくない？」\n「やばいって、そんな大げさな」\n「いや、でも普通に考えて、それってかなりすごいことだよ」\n二人の会話は、いつものように他愛のないことから始まって、気づけば深い話になっていく。"
+
+  quality_control:
+    self_evaluation_criteria:
+      type: "string"
+      min_length: 100
+      max_length: 300
+      description: "文体品質の自己評価基準"
+      examples:
+        - "音読して自然なリズムかどうか、情景が明確に想像できるか、キャラクターの感情が伝わるかを重視。不必要な修辞や冗長な表現がないか、語彙選択が作品のトーンに合っているかをチェック。"
+        - "読者がスムーズに読めるか、会話が自然か、キャラクターの個性が区別できるかを基準とする。読者が途中で飽きないテンポか、最後まで楽しめる構成かを重視。簡潔さと情報量のバランスを特に意識。"
+    
+    adaptation_flexibility:
+      type: "string"
+      min_length: 80
+      max_length: 200
+      description: "ジャンルや状況に応じた文体調整の柔軟性"
+      examples:
+        - "シリアスな場面では簡潔で直接的な表現に、ロマンチックな場面では詩的で情緒的な表現に調整。読者層や作品のジャンルに合わせて語彙レベルを変更。"
+        - "アクションシーンでは短文でスピード感を、情景描写では長文で余韻を演出するなど、必要に応じて文体を柔軟に変化。基本的なスタイルは保ちつつ、場面に最適化。"

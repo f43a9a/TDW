@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Comedy × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Comedy × Emotional"
+  pattern_id: "comedy_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Comedy"  # 喜劇
+    message_type: "感情的"  # Emotional
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "comedy"
+    - "emotional"
+    - "heartwarming_comedy"
+    - "emotional_healing"
+    - "laughter_therapy"
+    - "feelings_discovery"
+
+# パターン概要
+concept: "感情的な傷や心の重荷を抱えた登場人物が、笑いとコメディ的な出来事を通じて感情的な癒しと成長を体験し、最終的には心の傷が癒されて新しい感情的平和を見つける心温まる物語"
+
+central_theme: "感情的癒し、笑いの治療効果、心の重荷の解放、感情的成長"
+
+target_message: "笑いは心の最も優れた薬。どんなに深い感情的な傷や悲しみも、愛に満ちた笑いと温かい人とのつながりによって癒すことができる。真の癒しは時間ではなく、愛情深い関係と心からの笑いによってもたらされる"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "感情的な傷や悲しみ vs 癒しをもたらす笑いと愛情"
+    secondary: "孤立と防御 vs 他者との温かいつながり"
+  
+  internal_conflict:
+    primary: "心を閉ざすことによる安全 vs 開放することによる治癒（物語の核）"
+    secondary: "感情的な痛みへの執着 vs 笑いと癒しへの受容"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "感情的な傷や心の重荷を抱えた初期状況"
+    pattern_role: ["【Comedy】感情的に重い設定の登場人物", "【Emotional】感情的問題の提示"]
+    key_events:
+      - "過去の失恋、失敗、喪失、裏切りなどで深く傷ついた心"
+      - "感情的に閉ざされ、笑いや喜びを拒絶する防御的態度"
+      - "孤立し、他者との深いつながりを避ける生活"
+    character_dynamics: "主人公 ⚔️ 感情的開放（心の防御）、過去の傷 → 現在の孤立（感情的閉鎖）"
+    conflict_state: "感情的防御 ⚔️ 治癒への可能性、孤立 ⚔️ つながりへの渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "偶然の笑いや温かいつながりとの出会い"
+    pattern_role: ["【Comedy】コメディ的な出会いと癒し", "【Emotional】感情的氷解の始まり"]
+    key_events:
+      - "予期しないコメディ的状況や愛情深い人々との出会い"
+      - "心の防御が少しずつ緩み、小さな笑顔や安らぎを体験"
+      - "自分も感情的な温かさや喜びを感じられることを再発見"
+    character_dynamics: "主人公 🤝 温かい出会い（感情的解氷）、笑い → 心の軽さ（癒しの始まり）"
+    conflict_state: "心の開放 🤝 小さな癒し、笑い → 感情的温かさ"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "感情的な脆弱性と再び傷つくことへの恐怖"
+    pattern_role: ["【Comedy】コメディ的な感情的困難", "【Emotional】感情的脆弱性の露呈"]
+    key_events:
+      - "心を開いたことで新たな感情的リスクや脆弱性に直面"
+      - "再び傷つくことへの恐怖で心を閉ざそうとする衝動"
+      - "笑いや愛情への不信や、癒しのプロセスへの抵抗"
+    character_dynamics: "感情的脆弱性 ⚔️ 主人公（癒しへの抵抗）、恐怖 ⚔️ 愛情への信頼（開放性の危機）"
+    conflict_state: "癒し ⚔️ 再創傷への恐怖、開放性 ⚔️ 安全への逃避"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "最大の感情的危機と完全な心の閉鎖"
+    pattern_role: ["【Comedy】最大のコメディ的感情的混乱", "【Emotional】感情的絶望の頂点"]
+    key_events:
+      - "感情的な混乱で愛情深い関係が破綻し、最大の孤立状態"
+      - "過去の傷がより深く感じられ、笑いや喜びを完全に拒絶"
+      - "癒しや愛情への最後の希望も失われたと感じる絶望的状況"
+    character_dynamics: "感情的絶望 ⚔️ 主人公（最深の孤立）、愛情 ⚔️ 拒絶（関係の危機）"
+    conflict_state: "絶望 ⚔️ 希望の完全な喪失、孤立 ⚔️ 愛への最後の渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "愛情と笑いによる完全な感情的癒しと新しい人生"
+    pattern_role: ["【Comedy】ハッピーエンド", "【Emotional】感情的癒しの完成"]
+    key_events:
+      - "真の愛情と理解によって心の傷が完全に癒される"
+      - "笑いと喜びが自然に心に戻り、感情的な豊かさを回復"
+      - "癒された心で他者との深い愛情的つながりを築く新しい人生"
+    character_dynamics: "主人公 🤝 完全な感情的癒し（愛情による調和）、癒された心 → 他者への愛情（愛の循環）"
+    conflict_state: "愛情 🤝 完全な癒し（感情的平和）、笑い → 心の豊かさ"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "深い感情的な傷を抱えているが、本来は愛情深い心を持つ人物"
+  healing_comedy: "笑いと温かさで人の心を癒す愛情深いコメディアン"
+  emotional_support: "無条件の愛情と理解を提供する支援的な人物"
+  fellow_wounded: "同じく感情的な傷を抱え、共に癒しを求める仲間"
+  love_catalyst: "主人公の心を開かせる決定的な愛情をもたらす人物"
+
+object_types:
+  healing_laughter: "心を癒す特別な笑いや温かいユーモア"
+  emotional_barriers: "心を閉ざすために築いた感情的な防御"
+  love_tokens: "愛情や理解を示すシンボルや贈り物"
+
+location_functions:
+  isolation_space: "感情的に閉ざされた孤立の場"
+  healing_community: "笑いと愛情に満ちた癒しの共同体"
+  vulnerability_crossroads: "感情的脆弱性と向き合う試練の場"
+  love_sanctuary: "完全な愛情と癒しに包まれた安らぎの聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "感情的な傷を深く共感できるようにリアルに描く"
+    - "笑いが癒しをもたらすプロセスを自然に表現"
+    - "愛情の力が心を変える過程を感動的に描写"
+    - "読者の心も癒されるような温かい結末"
+  
+  common_pitfalls:
+    - "感情的な問題を軽視してコメディで軽く扱う"
+    - "癒しのプロセスが非現実的に簡単すぎる"
+    - "感情的描写が過度に重くコメディの軽やかさを損なう"
+    - "愛情の表現がクリーシェで陳腐"
+  
+  success_keys:
+    - "読者が心から共感できる感情的な痛み"
+    - "自然で心温まる笑いと愛情の表現"
+    - "段階的で納得できる感情的癒しの過程"
+    - "希望と愛に満ちた心に響く結末"
+
+# 参考事例
+reference_examples:
+  literary: "『アバウト・ア・ボーイ』（ニック・ホーンビィ）"
+  modern: "『500日のサマー』（失恋からの感情的癒しと成長）"
+  case_study: "笑いと愛情を通じた感情的な傷の癒しと心の回復物語パターン"

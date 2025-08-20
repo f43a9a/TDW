@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Tragedy × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Tragedy × Emotional"
+  pattern_id: "tragedy_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "Tragedy"  # 悲劇
+    message_type: "感情的"  # Emotional
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "tragedy"
+    - "emotional"
+    - "emotional_excess"
+    - "love_tragedy"
+    - "emotional_destruction"
+    - "passion_downfall"
+
+# パターン概要
+concept: "感情の暴走や過度な情熱が原因で、主人公が愛情や感情への執着によって理性を失い、最終的には大切な人や関係を破壊してしまい、真の愛情の意味と感情の制御の重要性を悲劇的に学ぶ物語"
+
+central_theme: "感情の暴走、愛情の執着、情熱の破壊力、真の愛の意味"
+
+target_message: "真の愛情は相手を支配するものではなく解放するもの。過度な情熱や感情的執着は愛する人を傷つけ、最も大切な関係を破壊する。健全な愛には理性と配慮、そして時には手放す勇気が必要"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "感情的執着 vs 相手の自由や幸福"
+    secondary: "情熱的愛情 vs 理性的判断や社会的配慮"
+  
+  internal_conflict:
+    primary: "感情の暴走 vs 理性的な自制（物語の核）"
+    secondary: "所有欲への執着 vs 真の愛情への理解"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "深い愛情と感情的執着の始まり"
+    pattern_role: ["【Tragedy】感情的野心を持つ主人公", "【Emotional】強い愛情の発生"]
+    key_events:
+      - "運命的な出会いや深い愛情により、相手への強い感情的執着"
+      - "相手を愛しているからこそ完全に自分のものにしたいという欲望"
+      - "感情の力強さに陶酔し、理性的判断を軽視し始める傾向"
+    character_dynamics: "主人公 → 深い愛情（感情的執着）、愛情 → 所有欲（執着の芽生え）"
+    conflict_state: "愛情 🤝 執着の始まり、情熱 → 感情的動機"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "感情的愛情の絶頂と幸福な時期"
+    pattern_role: ["【Tragedy】愛情の絶頂期", "【Emotional】感情的充足の達成"]
+    key_events:
+      - "相互の愛情で幸福な関係を築き、感情的に最も満たされた時期"
+      - "自分の愛情が相手を幸せにしていると確信し、感情的自信が最高潮"
+      - "愛情の力で全てが解決できるという楽観的な錯覚"
+    character_dynamics: "主人公 🤝 愛情の成功（感情的絶頂）、情熱 → 自信（執着の強化）"
+    conflict_state: "愛情 🤝 幸福、情熱 → 感情的確信"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "感情的執着による関係の歪みと圧迫"
+    pattern_role: ["【Tragedy】愛情の歪みの露呈", "【Emotional】感情的圧迫の発生"]
+    key_events:
+      - "愛情が執着に変わり、相手の自由や意志を制限し始める"
+      - "感情的な嫉妬、独占欲、支配欲で相手を束縛し、関係が重くなる"
+      - "相手が息苦しさを感じ、距離を置こうとすることで更に執着が強まる"
+    character_dynamics: "執着 ⚔️ 相手の自由（愛情の歪み）、感情的圧迫 ⚔️ 健全な関係（関係の悪化）"
+    conflict_state: "執着 ⚔️ 自由の尊重、感情的支配 ⚔️ 愛情の純粋さ"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "感情的暴走による決定的な関係破綻"
+    pattern_role: ["【Tragedy】悲劇的破滅", "【Emotional】感情的破壊の完成"]
+    key_events:
+      - "感情的執着が暴走し、愛する人を完全に失うか深く傷つける"
+      - "自分の感情的行動が相手の幸福を破壊したことを痛烈に実感"
+      - "愛していたはずの関係が憎しみや苦痛に変わった絶望的状況"
+    character_dynamics: "感情的暴走 ⚔️ 愛する人（決定的破綻）、執着 ⚔️ 愛情の本質（破壊的覚醒）"
+    conflict_state: "破壊 ⚔️ 愛情への後悔、暴走 ⚔️ 理性への渇望"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の愛情の理解と感情制御の重要性"
+    pattern_role: ["【Tragedy】悲劇的カタルシス", "【Emotional】感情的成熟の獲得"]
+    key_events:
+      - "自分の感情的執着が愛ではなく自己中心的欲望だったと深く理解"
+      - "真の愛情は相手を解放し、幸福を支援することだと悲劇的に学習"
+      - "感情的成熟を得て関係を修復するか、悲劇的教訓を残して終わる"
+    character_dynamics: "主人公 🤝 感情的成熟（悲劇的知恵）、真の愛情 → 解放（愛のカタルシス）"
+    conflict_state: "成熟 🤝 真の愛情（悲劇的調和）、理解 → 感情的知恵"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "深く愛する能力を持つが感情的執着になりやすい人物"
+  beloved_object: "主人公に愛され、執着の対象となる相手"
+  mature_lover: "健全で成熟した愛情を示す対比的存在"
+  emotional_enablers: "主人公の感情的行動を助長する取り巻き"
+  wisdom_bearer: "真の愛情の意味を理解し、警告を与える賢者的人物"
+
+object_types:
+  love_symbols: "愛情を象徴するが執着の道具となってしまう物"
+  emotional_chains: "感情的執着により作られた束縛の象徴"
+  liberation_keys: "真の愛情による解放を象徴する鍵"
+
+location_functions:
+  passion_palace: "感情的愛情が最高潮に達する場"
+  suffocating_chamber: "執着により息苦しくなった関係の場"
+  destruction_arena: "感情的暴走により関係が破綻する場"
+  understanding_sanctuary: "真の愛情の意味を理解する成熟の聖域"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "愛情の美しさと執着の危険性を両面的に描く"
+    - "感情的暴走を共感できる形で段階的に表現"
+    - "真の愛情の定義を感動的かつ説得力を持って示す"
+    - "関係の破綻を読者の心に刻む形で描写"
+  
+  common_pitfalls:
+    - "愛情や情熱を一方的に否定する"
+    - "主人公の行動が極端すぎて共感できない"
+    - "感情的場面が過度でメロドラマ的"
+    - "教訓が説教臭く自然さに欠ける"
+  
+  success_keys:
+    - "読者が共感できる深い愛情の描写"
+    - "執着への変化を自然で説得力ある形で表現"
+    - "感情的成熟への過程を感動的に描く"
+    - "真の愛情への深い洞察と希望"
+
+# 参考事例
+reference_examples:
+  literary: "『嵐が丘』（エミリー・ブロンテ）- 情熱的愛情の破壊力"
+  modern: "『ファタル・アトラクション』（執着愛の恐怖）"
+  case_study: "感情的執着により愛する関係を破壊し、真の愛情の意味を悲劇的に学ぶ愛情成熟物語パターン"

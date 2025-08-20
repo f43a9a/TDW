@@ -1,0 +1,180 @@
+# 基本メッセージパターン: Moral (道徳的)
+# TDWストーリーパターン体系
+
+# メタデータ
+metadata:
+  pattern_name: "Moral"
+  pattern_id: "moral"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "message_pattern"
+  category: "basic_message"
+  
+  # 分類情報
+  classification:
+    message_family: "Value-based"
+    complexity: "medium"
+    validation_status: "reference"
+    
+  # タグ
+  tags:
+    - "moral"
+    - "ethics"
+    - "right_wrong"
+    - "moral_lesson"
+    - "virtue"
+    - "character_building"
+
+# メッセージ概要
+concept: "善悪の判断、道徳的な選択、正しい行いの重要性を伝える物語メッセージ。登場人物の行動を通じて道徳的価値観を示し、読者に倫理的な教訓や人格向上のヒントを提供する"
+
+central_theme: "善悪の判断、道徳的成長、正義の追求、倫理的選択、人格の向上"
+
+# 基本要素
+core_elements:
+  moral_conflict:
+    description: "善悪、正邪が明確に対立する状況"
+    purpose: "道徳的選択の重要性を強調"
+    examples:
+      - "正直さ vs 利己的な利益"
+      - "勇気 vs 保身"
+      - "慈悲 vs 復讐"
+  
+  ethical_choice:
+    description: "登場人物が直面する重要な道徳的決断"
+    purpose: "価値観の実践を具体的に示す"
+    examples:
+      - "困っている人を助けるかどうか"
+      - "真実を話すか嘘をつくか"
+      - "誘惑に負けるか正しい道を歩むか"
+  
+  consequence_demonstration:
+    description: "道徳的選択の結果を明確に示す"
+    purpose: "行動の道徳的意味を教える"
+    examples:
+      - "善行の報い"
+      - "悪行の代償"
+      - "正しい選択の困難さと価値"
+
+# メッセージ伝達の仕組み
+delivery_mechanisms:
+  role_model:
+    description: "理想的な道徳的行動を示すキャラクター"
+    function: "読者が模範とすべき行動パターンの提示"
+    
+  negative_example:
+    description: "道徳的に問題のある行動とその結果"
+    function: "避けるべき行動パターンの警告"
+    
+  moral_choice_moment:
+    description: "道徳的判断が試される決定的瞬間"
+    function: "価値観を実践する機会の重要性を示す"
+    
+  community_reflection:
+    description: "社会や共同体における道徳の影響"
+    function: "個人の道徳性が社会に与える影響の描写"
+
+# 対象となる道徳的価値
+moral_values:
+  fundamental_virtues:
+    - "正直さ・誠実さ"
+    - "勇気・正義感"
+    - "慈悲・思いやり"
+    - "責任感・信頼性"
+    - "謙虚さ・自制心"
+  
+  social_ethics:
+    - "公正さ・平等"
+    - "協力・共助"
+    - "尊重・寛容"
+    - "感謝・恩返し"
+    - "社会的責任"
+  
+  personal_development:
+    - "自己改善への努力"
+    - "困難への立ち向かい方"
+    - "失敗からの学習"
+    - "他者への奉仕"
+    - "内面的成長"
+
+# プロットパターンとの相性
+plot_compatibility:
+  high_compatibility:
+    - "quest": "正義の探求として"
+    - "overcoming_the_monster": "善悪の明確な対立として"
+    - "rebirth": "道徳的再生として"
+  
+  medium_compatibility:
+    - "rags_to_riches": "道徳的向上を伴う成功として"
+    - "tragedy": "道徳的堕落の警告として"
+  
+  creative_challenge:
+    - "comedy": "軽やかな道徳教育として"
+    - "voyage_and_return": "道徳的発見の旅として"
+
+# 実用ガイダンス
+writing_guidance:
+  strengths:
+    - "明確で普遍的な価値観"
+    - "行動指針としての具体性"
+    - "社会的意義の大きさ"
+    - "教育的価値の高さ"
+  
+  challenges:
+    - "説教臭さを避ける"
+    - "現実の複雑さとのバランス"
+    - "多様な価値観への配慮"
+    - "押し付けがましさの回避"
+  
+  effective_techniques:
+    - "行動を通じた価値観の表現"
+    - "ジレンマを通じた深い考察"
+    - "複数の視点からの道徳的問題の検討"
+    - "読者自身の判断を促す余地の確保"
+
+# 避けるべき落とし穴
+common_pitfalls:
+  preaching: "一方的な道徳の押し付け"
+  oversimplification: "複雑な問題の単純化"
+  black_white_thinking: "極端な善悪二元論"
+  cultural_insensitivity: "特定文化の価値観の絶対視"
+  unrealistic_scenarios: "現実離れした道徳的状況"
+
+# 成功要因
+success_factors:
+  relatable_situations: "読者が共感できる現実的な道徳的状況"
+  complex_characters: "完璧ではない、人間的な登場人物"
+  meaningful_consequences: "選択の結果が自然で説得力がある"
+  balanced_perspective: "多面的で偏りのない価値観の提示"
+  emotional_resonance: "感情に訴える道徳的メッセージ"
+
+# 応用例と参考事例
+example_applications:
+  children_literature: "『桃太郎』『金太郎』などの昔話"
+  classical_works: "『レ・ミゼラブル』『アンクル・トムの小屋』"
+  modern_stories: "『アルジャーノンに花束を』『チョコレート工場の秘密』"
+  contemporary_media: "道徳的ジレンマを扱う現代ドラマ"
+
+# 創作支援情報
+creation_support:
+  key_questions:
+    - "どんな道徳的価値を伝えたいか？"
+    - "読者にどんな行動を促したいか？"
+    - "価値観の対立をどう描くか？"
+    - "現代社会にどう関連づけるか？"
+  
+  development_process:
+    1. "核となる道徳的テーマの選定"
+    2. "具体的な道徳的ジレンマの設計"
+    3. "登場人物の価値観設定"
+    4. "選択の結果と影響の計画"
+    5. "読者への自然な伝達方法の検討"
+  
+  evaluation_criteria:
+    - "メッセージの明確性"
+    - "状況の現実性と共感性"
+    - "押し付けがましさの回避"
+    - "複数視点の公平な描写"
+    - "読者の思考を促す余地"

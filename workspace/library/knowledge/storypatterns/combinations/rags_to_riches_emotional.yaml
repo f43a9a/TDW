@@ -1,0 +1,147 @@
+# ストーリーパターン組み合わせ: Rags to Riches × Emotional
+# クリストファー・ブッカー「7つの基本プロット」準拠
+
+# メタデータ
+metadata:
+  pattern_name: "Rags to Riches × Emotional"
+  pattern_id: "rags_to_riches_emotional"
+  version: "1.0.0"
+  created_date: "2025-08-19"
+  last_updated: "2025-08-19"
+  author: "TDW Team"
+  file_type: "story_pattern"
+  category: "draft_pattern"
+  
+  # 分類情報
+  classification:
+    plot_type: "RagsToRiches"  # 立身出世
+    message_type: "感情的"  # Emotional
+    validation_status: "draft"
+    
+  # タグ
+  tags:
+    - "rags_to_riches"
+    - "emotional"
+    - "heart_over_success"
+    - "human_connections"
+    - "emotional_wealth"
+    - "family_love"
+
+# パターン概要
+concept: "物質的な貧困から始まり、人との絆や愛情を通じて真の豊かさを発見する感動的な成長物語。成功よりも人間関係、愛情こそが最も大切な富であることを示す"
+
+central_theme: "人間的絆の価値、愛情の力、家族愛、感情的成長"
+
+target_message: "真の富は物質的なものではなく、愛し合い、支え合い、共に笑い合える人たちとの関係にある。心の豊かさこそが人生の真の成功"
+
+# 対立構造
+conflict_structure:
+  external_conflict:
+    primary: "愛情や絆を大切にする心 vs 物質的成功を重視する社会"
+    secondary: "人間関係への投資 vs 経済的リターンへの期待"
+  
+  internal_conflict:
+    primary: "愛情への渇望 vs 孤独や裏切りへの恐怖（軽微）"
+    secondary: "素直な感情表現 vs 社会的体裁への配慮"
+
+# 5段階フェーズ構造
+phase_structure:
+  - phase_number: 1
+    phase_name: "予兆"
+    purpose: "物質的貧困と感情的渇望の確立"
+    pattern_role: ["【Rags to Riches】貧しい環境の描写", "【Emotional】愛情への渇望"]
+    key_events:
+      - "物質的に恵まれない環境での孤独な生活"
+      - "家族、友人、恋人などへの強い愛情と絆への渇望"
+      - "貧困の中でも人との絆を大切にする温かい心"
+    character_dynamics: "主人公 ⚔️ 物質的貧困（孤立への抵抗）、愛情への渇望 → 主人公（心の動機）"
+    conflict_state: "物質の不足 ⚔️ 心の豊かさ、孤独 ⚔️ 絆への渇望"
+
+  - phase_number: 2
+    phase_name: "夢"
+    purpose: "愛情と人間関係の深まり"
+    pattern_role: ["【Rags to Riches】関係性の成長", "【Emotional】感情の充実"]
+    key_events:
+      - "真の友情、家族愛、恋愛などの深い絆の形成"
+      - "人のために尽くし、支え合う喜びの体験"
+      - "物質的なものでは得られない心の満足感"
+    character_dynamics: "主人公 🤝 大切な人たち（深い絆）、愛情 → 幸福感（心の豊かさ）"
+    conflict_state: "愛情 🤝 心の平和、人間関係 → 感情的成長"
+
+  - phase_number: 3
+    phase_name: "挫折"
+    purpose: "関係の困難と感情的試練"
+    pattern_role: ["【Rags to Riches】人間関係の困難", "【Emotional】感情の試練"]
+    key_events:
+      - "誤解、平行線、価値観の違いなどで関係が悪化"
+      - "大切な人との句祭や距離、感情的な失失"
+      - "愛情や絆のもろさと努力だけではどうにもならない現実"
+    character_dynamics: "関係の複雑さ ⚔️ 主人公の善意（感情の挫折）、失失 → 心の痛み（深い悲しみ）"
+    conflict_state: "感情 ⚔️ 現実の複雑さ、愛情 ⚔️ 失失の痛み"
+
+  - phase_number: 4
+    phase_name: "悪夢"
+    purpose: "感情的孤立と愛情の意味への疑問"
+    pattern_role: ["【Rags to Riches】感情的貧困", "【Emotional】愛情への絶望"]
+    key_events:
+      - "大切な人たちを失い、完全な孤立状態に陥る"
+      - "愛すること、信じることの意味への最大の疑問"
+      - "感情的なつながりの無意味さや虚無感を感じる"
+    character_dynamics: "孤立 ⚔️ 主人公（心の闇）、主人公 ⚔️ 愛情の意味（最深の疑問）"
+    conflict_state: "孤立 ⚔️ 絆への渇望、絶望 ⚔️ 愛情への信念"
+
+  - phase_number: 5
+    phase_name: "解決"
+    purpose: "真の愛情の発見と心の豊かさの実現"
+    pattern_role: ["【Rags to Riches】感情的な富の達成", "【Emotional】愛情の勝利"]
+    key_events:
+      - "無条件の愛情や許し、受容の経験"
+      - "真の家族、友人、恋人との深い絆の再構築"
+      - "愛情こそが最も大切な富であることを実感"
+    character_dynamics: "主人公 🤝 真の愛情（最終的調和）、心の豊かさ → 他者への恩恵（感情の循環）"
+    conflict_state: "愛情 🤝 心の平和（感情的完成）、真の富 → 幸福な未来"
+
+# 登場要素テンプレート
+character_archetypes:
+  protagonist: "物質よりも人との絆を大切にする温かい心の人"
+  beloved_family: "主人公を深く愛し支える家族たち"
+  true_friends: "利害を超えて絆で結ばれた真の友人"
+  soulmate: "心から愛し合える運命の相手"
+  materialistic_foil: "物質的成功しか信じない対照的人物"
+
+object_types:
+  heartfelt_gifts: "心を込めた手作りの贈り物"
+  family_treasures: "代々受け継がれた家族の宝物"
+  love_letters: "愛情を込めた手紙やメッセージ"
+
+location_functions:
+  humble_home: "簡素だが愛情に満ちた家庭"
+  gathering_place: "大切な人たちが集まる温かい場所"
+  separation_ground: "別れや失失の悲しみの場"
+  reunion_sanctuary: "愛情が再生し結ばれる聖なる場所"
+
+# 実用ガイダンス
+writing_guidance:
+  focus_points:
+    - "人間関係の美しさと複雑さを細かく描写"
+    - "感情の起伏や変化を丁寧に表現"
+    - "物質と精神の価値の違いを自然に示す"
+    - "読者が感情移入できるキャラクターづくり"
+  
+  common_pitfalls:
+    - "感情表現が陳腐で顧みがない"
+    - "人間関係が理想化されすぎる"
+    - "物質的なものを一方的に悪者扱いする"
+    - "結末が甘すぎて現実味がない"
+  
+  success_keys:
+    - "読者が体験したことのある普遍的な感情"
+    - "リアルで立体的な人間関係の描写"
+    - "段階的で納得できる感情的成長"
+    - "心から温かくなる結末"
+
+# 参考事例
+reference_examples:
+  literary: "クリスマス・キャロル（スクルージの心の変化）"
+  modern: "フォレスト・ガンプ（愛情と友情の力）"
+  case_study: "人間関係と愛情を通じた真の豊かさの発見物語パターン"
